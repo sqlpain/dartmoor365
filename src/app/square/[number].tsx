@@ -1,14 +1,14 @@
 import { Stack, router, useLocalSearchParams } from 'expo-router';
 import * as ImagePicker from 'expo-image-picker';
 import { useCallback, useEffect, useState } from 'react';
-import { Alert, Image, Platform, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import { Alert, Image, Linking, Platform, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 
 import { Button } from '@/components/ui';
 import { color, font, radius, space, type } from '@/theme';
 
 import { useSession } from '@/lib/session';
 import { resizeForUpload } from '@/lib/images';
-import { supabase, type Photo, type Square } from '@/lib/supabase';
+import { supabase, type Photo, type Square, type Walk } from '@/lib/supabase';
 
 type ShownPhoto = Photo & { url?: string | null; author?: string | null };
 
@@ -18,6 +18,7 @@ export default function SquareScreen() {
   const [square, setSquare] = useState<Square | null>(null);
   const [visited, setVisited] = useState(false);
   const [photos, setPhotos] = useState<ShownPhoto[]>([]);
+  const [walks, setWalks] = useState<Walk[]>([]);
   const [makePublic, setMakePublic] = useState(true);
 
   const load = useCallback(async () => {
@@ -27,6 +28,8 @@ export default function SquareScreen() {
       const v = await supabase.from('visits').select('square_number').eq('square_number', n);
       setVisited((v.data?.length ?? 0) > 0);
     } else setVisited(false);
+    const w = await supabase.from('walk_squares').select('walks(*)').eq('square_number', n);
+    setWalks(((w.data ?? []) as unknown as { walks: Walk | null }[]).flatMap((r) => (r.walks ? [r.walks] : [])));
     // RLS returns public photos plus the signed-in user's own private ones.
     const p = await supabase.from('photos').select('*').eq('square_number', n).order('created_at', { ascending: false });
     const rows = (p.data as Photo[]) ?? [];
@@ -100,6 +103,23 @@ export default function SquareScreen() {
       ) : null}
       <Button title={visited ? 'Undo visited' : 'Mark as visited'} variant={visited ? 'secondary' : 'primary'} onPress={toggleVisit} />
 
+      {walks.length ? (
+        <View style={s.section}>
+          <Text style={type.heading} accessibilityRole="header">Suggested walks</Text>
+          {walks.map((w) => (
+            <View key={w.id} style={s.walk}>
+              <Text style={s.walkName}>{w.name}</Text>
+              <Text style={type.small}>
+                {[w.distance_km ? `${w.distance_km} km` : null, w.difficulty, w.start_name ? `start: ${w.start_name}${w.start_ref ? ` (${w.start_ref})` : ''}` : null].filter(Boolean).join(', ')}
+              </Text>
+              <Text style={type.body}>{w.summary}</Text>
+              <Text style={s.link} accessibilityRole="link" onPress={() => Linking.openURL(w.source_url)}>Source: {w.source}</Text>
+            </View>
+          ))}
+          <Text style={type.small}>Routes are suggestions from published sources; which squares each walk crosses is inferred. Check the route and access before you go.</Text>
+        </View>
+      ) : null}
+
       <View style={s.section}>
         <Text style={type.heading} accessibilityRole="header">Photos</Text>
         <View style={s.row}>
@@ -138,4 +158,7 @@ const s = StyleSheet.create({
   photo: { width: 168, gap: space.xs },
   img: { width: 168, height: 168, borderRadius: radius.md, backgroundColor: color.line },
   small: { minHeight: 36, paddingHorizontal: space.md },
+  walk: { gap: space.xs, paddingVertical: space.md, borderTopWidth: 1, borderTopColor: color.line },
+  walkName: { fontFamily: font.display, fontSize: 18, color: color.ink },
+  link: { ...type.small, color: color.moss, textDecorationLine: 'underline' },
 });
