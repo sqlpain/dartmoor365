@@ -1,5 +1,13 @@
 // Copy of data/squares.geojson (Metro only bundles .json); keep in sync when the data is rebuilt.
+import facilities from '../lib/facilities.json';
 import squares from '../lib/squares-geo.json';
+
+const carParks = {
+  type: 'FeatureCollection',
+  features: (facilities as { kind: string; name: string | null; lat: number; lng: number; fee: string | null }[])
+    .filter((f) => f.kind === 'car_park')
+    .map((f) => ({ type: 'Feature', properties: { name: f.name ?? 'Car park', fee: f.fee ?? '' }, geometry: { type: 'Point', coordinates: [f.lng, f.lat] } })),
+};
 
 // Self-contained Mapbox GL JS page. Talks to the host via postMessage:
 //   page -> host: {type:'select', label}
@@ -13,6 +21,7 @@ export function buildMapHtml(token: string): string {
 <body><div id="map"></div><script>
 mapboxgl.accessToken = ${JSON.stringify(token)};
 var data = ${JSON.stringify(squares)};
+var carParks = ${JSON.stringify(carParks)};
 var map = new mapboxgl.Map({container:'map', style:'mapbox://styles/mapbox/outdoors-v12',
   bounds:[-4.2,50.42,-3.68,50.78], fitBoundsOptions:{padding:20}});
 map.addControl(new mapboxgl.NavigationControl({showCompass:false}));
@@ -32,6 +41,12 @@ map.on('load', function(){
   map.addLayer({id:'sq-line',type:'line',source:'sq',paint:{'line-color':'#234','line-width':0.8}});
   map.addLayer({id:'sq-label',type:'symbol',source:'sq',minzoom:10,
     layout:{'text-field':['get','label'],'text-size':12},paint:{'text-color':'#123','text-halo-color':'#fff','text-halo-width':1.2}});
+  map.addSource('parking',{type:'geojson',data:carParks});
+  map.addLayer({id:'parking',type:'circle',source:'parking',minzoom:9,paint:{'circle-radius':['interpolate',['linear'],['zoom'],9,3,14,8],
+    'circle-color':'#1b5fbf','circle-stroke-color':'#fff','circle-stroke-width':1.5}});
+  map.addLayer({id:'parking-label',type:'symbol',source:'parking',minzoom:12,layout:{'text-field':'P','text-size':11},paint:{'text-color':'#fff'}});
+  map.on('click','parking',function(e){ var p=e.features[0].properties;
+    new mapboxgl.Popup().setLngLat(e.features[0].geometry.coordinates).setText(p.name+(p.fee==='yes'?' (pay)':p.fee==='no'?' (free)':'')).addTo(map); });
   map.on('click','sq-fill',function(e){ send({type:'select',label:e.features[0].properties.label}); });
   map.on('mouseenter','sq-fill',function(){map.getCanvas().style.cursor='pointer';});
   map.on('mouseleave','sq-fill',function(){map.getCanvas().style.cursor='';});
