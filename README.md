@@ -1,8 +1,17 @@
-# Dartmoor 365 companion
+# Dartmoor 365
 
-- `data/site-refs.csv` – per-square reference point (public list), input to the grid fit
-- `scripts/build_squares.py` – builds `data/squares.json` and `web/squares.geojson` (needs `pyproj`)
-- `data/squares.json` – label, SW corner grid ref, bounding boxes (OSGB + WGS84), bonus flag
-- `web/index.html` – Leaflet/OSM map prototype; serve with `python3 -m http.server -d web`
+Companion app (web, iOS, Android) for the book *Dartmoor 365*. One Expo (React Native) codebase, Supabase backend.
 
-The one-mile grid origin is fitted from the reference points, not taken from the book: verify it.
+## Setup
+1. Create a Supabase project, then run `supabase/migrations/0001_init.sql`, `0002_real_squares.sql` and `supabase/seed.sql`.
+2. `cp .env.example .env` and fill in the project URL and publishable key.
+3. `npm install && npx expo start` (press `w` for web).
+
+## Squares data
+- `data/site-refs.csv`: one public reference point per square (input).
+- `scripts/build_squares.py` (needs `pyproj`): builds `data/squares.json`, `data/squares.geojson` and `supabase/seed.sql`.
+- The one-mile grid origin is **fitted** from those points, not taken from the book, so edges are approximate. 372 labels came out, not 365 plus bonuses; needs checking against the book.
+- Summaries in `squares.summary` are empty until the original summaries are loaded.
+
+## Privacy
+Photos live in a private bucket; row-level security shows public photos to everyone and private ones only to the owner. Images are served via signed URLs.

@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Dartmoor 365",
+    "slug": "dartmoor365",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "dartmoor365",
+    "userInterfaceStyle": "automatic",
+    "ios": { "bundleIdentifier": "uk.co.dartmoor365.app", "supportsTablet": true },
+    "android": { "package": "uk.co.dartmoor365.app" },
+    "web": { "output": "single", "favicon": "./assets/images/favicon.png" },
+    "plugins": [
+      "expo-router",
+      ["expo-image-picker", { "photosPermission": "Allow Dartmoor 365 to access your photos so you can upload them to squares." }]
+    ],
+    "experiments": { "typedRoutes": true }
+  }
+}
