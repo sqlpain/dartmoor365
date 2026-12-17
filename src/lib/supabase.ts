@@ -19,6 +19,8 @@ export type Square = {
   number: number; name: string; grid_ref: string | null;
   col: number; row: number; lat: number; lng: number; summary: string;
   label: string | null; bonus: boolean;
+  title: string | null; confidence: 'verified' | 'inferred' | 'guess' | null;
+  summary_status: 'draft' | 'reviewed' | null;
 };
 export type Photo = {
   id: string; user_id: string; square_number: number; storage_path: string;
