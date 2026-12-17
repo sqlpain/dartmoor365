@@ -4,7 +4,7 @@
   "sources": "Site per square and its OS ref come from the community Dartmoor 365 log book (Facebook group resource). Summary wording is original, written from general knowledge; no text from the book or the cards was used.",
   "caveat": "No entry has been checked against an authoritative record yet. 'inferred' means the site is well known and the description is from general knowledge; 'guess' means little is known about the site beyond its name. Needs review before publishing.",
   "count": 369,
-  "verification": "A9, B8, B11, I5, J3, C5, C18, C19, D5, D13 checked by web search or Dartefacts (names/locations only). Many Dartefacts pages hide detail behind a subscription."
+  "verification": "A9, B8, B11, I5, J3, C5, C18, C19, D5, D13 checked by web search or Dartefacts (names/locations only). Many Dartefacts pages hide detail behind a subscription. Eighteen entries gained a listing fact from Historic England's National Heritage List open data (name match within 600 m of the site grid reference)."
  },
  "summaries": [
   {
@@ -177,14 +177,15 @@
   {
    "label": "B13",
    "title": "Addiscott Cross",
-   "summary": "A wayside cross at a lane junction in enclosed farmland on the northern boundary. One of many small crosses marking old routes around the moor.",
+   "summary": "A wayside cross at a lane junction in enclosed farmland on the northern boundary. One of many small crosses marking old routes around the moor. Historic England lists Addiscott Cross (Grade II).",
    "features": [
     "Addiscott Cross"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX667933"
+   "site_ref": "SX667933",
+   "heritage_list_entry": 1170174
   },
   {
    "label": "B18",
@@ -474,14 +475,15 @@
   {
    "label": "D12",
    "title": "Higher Shilstone",
-   "summary": "A farm and moorland-edge place above Throwleigh with a granite stone nearby. Fields give way to open common.",
+   "summary": "A farm and moorland-edge place above Throwleigh with a granite stone nearby. Fields give way to open common. Historic England lists Higher Shilstone Farmhouse (Grade I).",
    "features": [
     "Higher Shilstone"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX660901"
+   "site_ref": "SX660901",
+   "heritage_list_entry": 1307205
   },
   {
    "label": "D13",
@@ -510,16 +512,17 @@
   {
    "label": "D15",
    "title": "Dogmarsh Bridge to Rushford Mill",
-   "summary": "A short riverside stretch of the Teign, crossing near Rushford Mill and Dogmarsh Bridge. A walk through wooded river meadows.",
+   "summary": "A short riverside stretch of the Teign, crossing near Rushford Mill and Dogmarsh Bridge. A walk through wooded river meadows. Historic England lists Dogmarsh Bridge (Grade II).",
    "features": [
     "Dogmarsh Bridge",
     "Rushford Mill",
     "River Teign"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX713893"
+   "site_ref": "SX713893",
+   "heritage_list_entry": 1165946
   },
   {
    "label": "D16",
@@ -744,14 +747,15 @@
   {
    "label": "E16",
    "title": "Drewston",
-   "summary": "A farmland area on the lanes beside the Teign and Chagford. Small fields and stone bridges.",
+   "summary": "A farmland area on the lanes beside the Teign and Chagford. Small fields and stone bridges. Historic England lists Middle Drewston Farmhouse (Grade II).",
    "features": [
     "Drewston"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX726873"
+   "site_ref": "SX726873",
+   "heritage_list_entry": 1106196
   },
   {
    "label": "E17",
@@ -926,14 +930,15 @@
   {
    "label": "F12",
    "title": "The Teign Tolmen",
-   "summary": "A holed granite boulder in the River Teign, with a hole worn by water. A natural curiosity beside the stream.",
+   "summary": "A holed granite boulder in the River Teign, with a hole worn by water. A natural curiosity beside the stream. Historic England lists Teign-E-Ver Clapper Bridge (Grade II).",
    "features": [
     "Teign Tolmen"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX655871"
+   "site_ref": "SX655871",
+   "heritage_list_entry": 1147687
   },
   {
    "label": "F13",
@@ -950,14 +955,15 @@
   {
    "label": "F14",
    "title": "Hole Farm",
-   "summary": "A farm and farmland on the lanes between Chagford and Gidleigh. Quiet hedged fields.",
+   "summary": "A farm and farmland on the lanes between Chagford and Gidleigh. Quiet hedged fields. Historic England lists Hole Farmhouse (Grade I).",
    "features": [
     "Hole Farm"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX685861"
+   "site_ref": "SX685861",
+   "heritage_list_entry": 1106187
   },
   {
    "label": "F15",
@@ -986,14 +992,15 @@
   {
    "label": "F17",
    "title": "Sloncombe",
-   "summary": "A hamlet and farm east of the high moor near Moretonhampstead. A mix of fields and hedgebanks.",
+   "summary": "A hamlet and farm east of the high moor near Moretonhampstead. A mix of fields and hedgebanks. Historic England lists Great Sloncombe Farmhouse (Grade II).",
    "features": [
     "Sloncombe"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX737862"
+   "site_ref": "SX737862",
+   "heritage_list_entry": 1147855
   },
   {
    "label": "F18",
@@ -1206,14 +1213,15 @@
   {
    "label": "G14",
    "title": "Jurston",
-   "summary": "A farm hamlet near Chagford on lanes below the moor. Granite farm buildings and hedged fields.",
+   "summary": "A farm hamlet near Chagford on lanes below the moor. Granite farm buildings and hedged fields. Historic England lists Lower Jurston Farmhouse (Grade II*).",
    "features": [
     "Jurston"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX696844"
+   "site_ref": "SX696844",
+   "heritage_list_entry": 1166337
   },
   {
    "label": "G15",
@@ -1266,14 +1274,15 @@
   {
    "label": "G19",
    "title": "Wray Barton",
-   "summary": "A farm on the lanes near Moretonhampstead. A pastoral square.",
+   "summary": "A farm on the lanes near Moretonhampstead. A pastoral square. Historic England lists Wray Barton (Grade II).",
    "features": [
     "Wray Barton"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX770846"
+   "site_ref": "SX770846",
+   "heritage_list_entry": 1097202
   },
   {
    "label": "G20",
@@ -1495,14 +1504,15 @@
   {
    "label": "H16",
    "title": "Barramoor",
-   "summary": "A farm and lane location near the eastern moor. Pastoral ground.",
+   "summary": "A farm and lane location near the eastern moor. Pastoral ground. Historic England lists Barramoor Farmhouse (Grade II).",
    "features": [
     "Barramoor"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX717834"
+   "site_ref": "SX717834",
+   "heritage_list_entry": 1097192
   },
   {
    "label": "H17",
@@ -1519,14 +1529,15 @@
   {
    "label": "H18",
    "title": "Neadon",
-   "summary": "A hamlet in farmland between North Bovey and Manaton. Quiet lanes.",
+   "summary": "A hamlet in farmland between North Bovey and Manaton. Quiet lanes. Historic England lists Neadon Upper Hall (Grade I).",
    "features": [
     "Neadon"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX751824"
+   "site_ref": "SX751824",
+   "heritage_list_entry": 1097260
   },
   {
    "label": "H19",
@@ -2507,26 +2518,28 @@
   {
    "label": "L15",
    "title": "Langworthy",
-   "summary": "A farm hamlet on lanes near Widecombe. A pastoral square.",
+   "summary": "A farm hamlet on lanes near Widecombe. A pastoral square. Historic England lists Langworthy Farmhouse, (Grade II).",
    "features": [
     "Langworthy"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX702771"
+   "site_ref": "SX702771",
+   "heritage_list_entry": 1260300
   },
   {
    "label": "L16",
    "title": "Southcombe Cross",
-   "summary": "A wayside cross in the lanes near Widecombe. A quiet granite marker.",
+   "summary": "A wayside cross in the lanes near Widecombe. A quiet granite marker. Historic England lists Southcombe Farmhouse (Grade II).",
    "features": [
     "Southcombe Cross"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX716765"
+   "site_ref": "SX716765",
+   "heritage_list_entry": 1242055
   },
   {
    "label": "L17",
@@ -2639,14 +2652,15 @@
   {
    "label": "M7",
    "title": "Fice's Well",
-   "summary": "A spring and stone well at the edge of the moor. A small historic water source.",
+   "summary": "A spring and stone well at the edge of the moor. A small historic water source. Historic England lists Fice's Well (Grade II).",
    "features": [
     "Fice's Well"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX577759"
+   "site_ref": "SX577759",
+   "heritage_list_entry": 1170584
   },
   {
    "label": "M8",
@@ -3216,14 +3230,15 @@
   {
    "label": "O16",
    "title": "Buckland Bridge",
-   "summary": "A bridge over the Webburn in the wooded valley near Buckland. A pretty crossing.",
+   "summary": "A bridge over the Webburn in the wooded valley near Buckland. A pretty crossing. Historic England lists Buckland Bridge (Grade II).",
    "features": [
     "Buckland Bridge"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX719719"
+   "site_ref": "SX719719",
+   "heritage_list_entry": 1334228
   },
   {
    "label": "O17",
@@ -3240,14 +3255,15 @@
   {
    "label": "O18",
    "title": "Belford Mill",
-   "summary": "A restored mill on the lanes near Ashburton. Old stonework by a stream.",
+   "summary": "A restored mill on the lanes near Ashburton. Old stonework by a stream. Historic England lists Belford Mill And Belford Mill Cottage (Grade II).",
    "features": [
     "Belford Mill"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX754715"
+   "site_ref": "SX754715",
+   "heritage_list_entry": 1282905
   },
   {
    "label": "O19",
@@ -3830,14 +3846,15 @@
   {
    "label": "R16",
    "title": "Stumpy Oak and Hawson Cross",
-   "summary": "An old oak and cross in the lanes near Buckfast. A roadside marker.",
+   "summary": "An old oak and cross in the lanes near Buckfast. A roadside marker. Historic England lists Hawson Cross (Grade II).",
    "features": [
     "Hawson Cross"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX710682"
+   "site_ref": "SX710682",
+   "heritage_list_entry": 1168466
   },
   {
    "label": "R17",
@@ -4359,14 +4376,15 @@
   {
    "label": "V14",
    "title": "Lydia Bridge",
-   "summary": "A bridge near South Brent over the Avon. A quiet crossing.",
+   "summary": "A bridge near South Brent over the Avon. A quiet crossing. Historic England lists Lydia Bridge (Grade II).",
    "features": [
     "Lydia Bridge"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX696606"
+   "site_ref": "SX696606",
+   "heritage_list_entry": 1307206
   },
   {
    "label": "V15",
