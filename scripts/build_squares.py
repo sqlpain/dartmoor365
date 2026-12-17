@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build data/squares.json, data/squares.geojson and supabase/seed.sql from data/site-refs.csv.
+"""Build data/squares.json, data/squares.geo.json and supabase/seed.sql from data/site-refs.csv.
 
 Grid model (FITTED, not official): the book's squares form a regular one-mile
 grid. Letter = row (A northmost), number = column (west to east). The origin
@@ -55,7 +55,7 @@ json.dump({"type": "FeatureCollection", "features": [
     {"type": "Feature", "id": q["label"],
      "properties": {k: q[k] for k in ("label", "bonus", "sw_grid_ref", "centre", "site_inside_square")},
      "geometry": {"type": "Polygon", "coordinates": [q["polygon"]]}} for q in rows]},
-    open("data/squares.geojson", "w"))
+    open("data/squares.geo.json", "w"))
 print(len(rows), "squares;", sum(not q["site_inside_square"] for q in rows), "ref points outside own square")
 
 # Seed for the app: number = order by row then column; name = label. Summaries are filled by a separate step.
