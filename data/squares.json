@@ -3,7 +3,7 @@
   "grid": "regular 1 mile, fitted (see scripts/build_squares.py)",
   "origin_sx_e": 45550,
   "origin_sx_n_top": 95300,
-  "count": 372
+  "count": 370
  },
  "squares": [
   {
@@ -1816,31 +1816,31 @@
    "site_inside_square": true
   },
   {
-   "label": "F2",
+   "label": "F4",
    "row": "F",
-   "col": 2,
+   "col": 4,
    "bonus": false,
-   "sw_grid_ref": "SX 48769 85644",
-   "sw_easting": 48769,
+   "sw_grid_ref": "SX 51987 85644",
+   "sw_easting": 51987,
    "sw_northing": 85644,
    "bbox_osgb": [
-    48769,
+    51987,
     85644,
-    50378,
+    53597,
     87253
    ],
    "bbox_wgs84": [
-    -4.140605,
-    50.650795,
-    -4.118507,
-    50.665673
+    -4.095108,
+    50.651622,
+    -4.072995,
+    50.666492
    ],
    "centre": [
-    -4.129558,
-    50.658234
+    -4.084053,
+    50.659057
    ],
    "site_ref": "SX532857",
-   "site_inside_square": false
+   "site_inside_square": true
   },
   {
    "label": "F5",
@@ -9347,60 +9347,6 @@
    ],
    "site_ref": "SX543631",
    "site_inside_square": true
-  },
-  {
-   "label": "U6",
-   "row": "U",
-   "col": 6,
-   "bonus": false,
-   "sw_grid_ref": "SX 55206 61504",
-   "sw_easting": 55206,
-   "sw_northing": 61504,
-   "bbox_osgb": [
-    55206,
-    61504,
-    56815,
-    63113
-   ],
-   "bbox_wgs84": [
-    -4.040221,
-    50.435479,
-    -4.01819,
-    50.450338
-   ],
-   "centre": [
-    -4.029207,
-    50.442909
-   ],
-   "site_ref": "SX555640",
-   "site_inside_square": false
-  },
-  {
-   "label": "U7",
-   "row": "U",
-   "col": 7,
-   "bonus": false,
-   "sw_grid_ref": "SX 56815 61504",
-   "sw_easting": 56815,
-   "sw_northing": 61504,
-   "bbox_osgb": [
-    56815,
-    61504,
-    58425,
-    63113
-   ],
-   "bbox_wgs84": [
-    -4.017574,
-    50.435874,
-    -3.995536,
-    50.450729
-   ],
-   "centre": [
-    -4.006557,
-    50.443302
-   ],
-   "site_ref": "SX570640",
-   "site_inside_square": false
   },
   {
    "label": "U8",
