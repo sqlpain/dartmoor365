@@ -1,12 +1,12 @@
 import { Stack, router, useLocalSearchParams } from 'expo-router';
 import * as ImagePicker from 'expo-image-picker';
 import { useCallback, useEffect, useState } from 'react';
-import { Alert, Button, Image, Platform, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import { Alert, Button, Image, Linking, Platform, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 
 import { directionsUrl, formatDistance, nearestFacilities, openUrl, torsNear, w3wUrl, type Facility, type Kind } from '@/lib/nearby';
 import { useSession } from '@/lib/session';
 import { resizeForUpload } from '@/lib/images';
-import { supabase, type Photo, type Square } from '@/lib/supabase';
+import { supabase, type Photo, type Square, type Walk } from '@/lib/supabase';
 
 const SECTIONS: { kind: Kind; title: string; empty: string }[] = [
   { kind: 'car_park', title: 'Nearest car parks', empty: 'No mapped car parks.' },
@@ -74,6 +74,7 @@ export default function SquareScreen() {
   const [square, setSquare] = useState<Square | null>(null);
   const [visited, setVisited] = useState(false);
   const [photos, setPhotos] = useState<ShownPhoto[]>([]);
+  const [walks, setWalks] = useState<Walk[]>([]);
   const [makePublic, setMakePublic] = useState(true);
 
   const load = useCallback(async () => {
@@ -83,6 +84,8 @@ export default function SquareScreen() {
       const v = await supabase.from('visits').select('square_number').eq('square_number', n);
       setVisited((v.data?.length ?? 0) > 0);
     } else setVisited(false);
+    const w = await supabase.from('walk_squares').select('walks(*)').eq('square_number', n);
+    setWalks(((w.data ?? []) as unknown as { walks: Walk | null }[]).flatMap((r) => (r.walks ? [r.walks] : [])));
     // RLS returns public photos plus the signed-in user's own private ones.
     const p = await supabase.from('photos').select('*').eq('square_number', n).order('created_at', { ascending: false });
     const rows = (p.data as Photo[]) ?? [];
@@ -151,6 +154,22 @@ export default function SquareScreen() {
         </Text>
       ) : null}
       {square ? <Nearby lat={square.lat} lng={square.lng} /> : null}
+      {walks.length ? (
+        <View style={s.walks}>
+          <Text style={s.title}>Suggested walks</Text>
+          {walks.map((w) => (
+            <View key={w.id} style={s.walk}>
+              <Text style={s.walkName}>{w.name}</Text>
+              <Text style={s.tag}>
+                {[w.distance_km ? `${w.distance_km} km` : null, w.difficulty, w.start_name ? `start: ${w.start_name}${w.start_ref ? ` (${w.start_ref})` : ''}` : null].filter(Boolean).join(' · ')}
+              </Text>
+              <Text style={s.sum}>{w.summary}</Text>
+              <Text style={s.link} onPress={() => Linking.openURL(w.source_url)}>Source: {w.source}</Text>
+            </View>
+          ))}
+          <Text style={s.tag}>Routes are suggestions from published sources; which squares each walk crosses is inferred. Check the route and access before you go.</Text>
+        </View>
+      ) : null}
       <Button title={visited ? '✓ Visited (tap to undo)' : 'Mark as visited'} onPress={toggleVisit} />
       <View style={s.row}>
         <Text>Make new photo public</Text>
@@ -187,6 +206,9 @@ const s = StyleSheet.create({
   place: { gap: 2 },
   placeName: { fontSize: 15 },
   linkRow: { flexDirection: 'row', gap: 16 },
-  link: { color: '#1b5fbf', fontSize: 13 },
+  walks: { gap: 8 },
+  walk: { gap: 4, paddingVertical: 8, borderTopWidth: StyleSheet.hairlineWidth, borderColor: '#ccc' },
+  walkName: { fontSize: 16, fontWeight: '600' },
+  link: { fontSize: 13, color: '#1a5fb4', textDecorationLine: 'underline' },
   tag: { fontSize: 11, color: '#666' },
 });
