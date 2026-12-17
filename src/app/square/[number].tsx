@@ -3,6 +3,7 @@ import * as ImagePicker from 'expo-image-picker';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Alert, Image, Linking, Platform, ScrollView, StyleSheet, Switch, Text, useWindowDimensions, View } from 'react-native';
 
+import { Gallery } from '@/components/gallery';
 import { MiniMap } from '@/components/mini-map';
 import { Button } from '@/components/ui';
 import { directionsUrl, formatDistance, nearestFacilities, openUrl, torsNear, w3wUrl, type Facility, type Kind } from '@/lib/nearby';
@@ -231,6 +232,11 @@ export default function SquareScreen() {
         </View>
         <Button title={visited ? 'Undo visited' : 'Mark as visited'} variant={visited ? 'secondary' : 'primary'} onPress={toggleVisit} />
       </View>
+
+      <Gallery
+        items={photos.filter((p) => p.url && !p.hidden).map((p) => ({ id: p.id, url: p.url, caption: `${p.is_public ? 'Public' : 'Private'}${p.author && p.user_id !== session?.user.id ? `, by ${p.author}` : ''}` }))}
+        onAdd={upload} emptyText="Tap to add the first one. Photos you upload appear here and can be swiped through."
+      />
 
       <View style={s.map}>
         {MAPBOX_TOKEN && geo
