@@ -4,7 +4,7 @@
   "sources": "Site per square and its OS ref come from the community Dartmoor 365 log book (Facebook group resource). Summary wording is original, written from general knowledge; no text from the book or the cards was used.",
   "caveat": "No entry has been checked against an authoritative record yet. 'inferred' means the site is well known and the description is from general knowledge; 'guess' means little is known about the site beyond its name. Needs review before publishing.",
   "count": 369,
-  "verification": "B8, B11, J3, I5 checked by web search (names/locations only). Others unchanged."
+  "verification": "A9, B8, B11, J3, I5 checked by web search (names/locations only). Others unchanged."
  },
  "summaries": [
   {
@@ -34,12 +34,14 @@
   },
   {
    "label": "A9",
-   "title": "Crossing the East Okement",
-   "summary": "A quiet crossing of the East Okement river on the moor-edge fringe east of Okehampton, reached by a dead-end lane. Streamside walking in a small valley between farmland and rising ground.",
+   "title": "Fatherford Viaduct and the East Okement",
+   "summary": "A railway viaduct carrying the old Okehampton line over the East Okement river, with a footbridge crossing beside it. Reached by a dead-end lane east of the town.",
    "features": [
-    "East Okement River"
+    "Fatherford Viaduct",
+    "East Okement River",
+    "Charlotte's Bridge"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
    "site_ref": "SX603947"
@@ -148,7 +150,7 @@
   {
    "label": "B11",
    "title": "Foxes' Holt",
-   "summary": "A moorland-edge spot above South Tawton with two prehistoric hut circles and a small cave or rock shelter that gives the place its name. A quiet corner of old settlement.",
+   "summary": "A moorland-edge area above South Tawton with two prehistoric hut circles. The Foxes' Holt of the name is a clitter slope or rock shelter whose exact position sources disagree on.",
    "features": [
     "Foxes' Holt",
     "hut circles",
