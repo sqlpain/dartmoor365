@@ -1,13 +1,14 @@
 import { Link, router } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
-import { Button, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { ProgressBar } from '@/components/progress-bar';
+import { Button, ProgressBar } from '@/components/ui';
 import { SquareMap } from '@/components/square-map';
 import { useSession } from '@/lib/session';
 import { supabase, type Square } from '@/lib/supabase';
+import { color, font, space, type } from '@/theme';
 
-const CELL = 34;
+const CELL = 36;
 const MAPBOX_TOKEN = process.env.EXPO_PUBLIC_MAPBOX_TOKEN;
 
 // First version: a schematic grid of the squares (no tile map yet).
@@ -37,20 +38,22 @@ export default function Home() {
   const maxRow = Math.max(0, ...squares.map((q) => q.row));
 
   const bar = (
-      <View style={s.bar}>
+    <View style={s.bar}>
+      <View style={{ flex: 1 }}>
         {session
-          ? <View style={{ flex: 1, marginRight: 12 }}><ProgressBar done={visited.size} total={squares.length || 365} /></View>
-          : <Text style={s.count}>Browse the squares</Text>}
-        {session
-          ? <Link href="/profile" asChild><Button title="Profile" /></Link>
-          : <Link href="/login" asChild><Button title="Sign in" /></Link>}
+          ? <ProgressBar done={visited.size} total={squares.length || 365} compact />
+          : <Text style={type.label}>Tap a square to read about it</Text>}
       </View>
+      {session
+        ? <Link href="/profile" asChild><Button title="Profile" variant="secondary" style={s.barBtn} /></Link>
+        : <Link href="/login" asChild><Button title="Sign in" style={s.barBtn} /></Link>}
+    </View>
   );
 
   if (MAPBOX_TOKEN) {
     return (
       <View style={{ flex: 1 }}>
-        <View style={{ padding: 12 }}>{bar}</View>
+        <View style={s.barWrap}>{bar}</View>
         <SquareMap token={MAPBOX_TOKEN} visitedLabels={visitedLabels} onSelect={onSelect} />
       </View>
     );
@@ -59,13 +62,13 @@ export default function Home() {
   // Fallback without a Mapbox token: schematic grid.
   return (
     <ScrollView contentContainerStyle={s.page}>
-      {bar}
-      <ScrollView horizontal>
+      <View style={s.barWrap}>{bar}</View>
+      <ScrollView horizontal contentContainerStyle={{ padding: space.lg }}>
         <View style={{ width: (maxCol + 1) * CELL, height: (maxRow + 1) * CELL }}>
           {squares.map((q) => (
-            <Pressable key={q.number} onPress={() => router.push(`/square/${q.number}`)}
+            <Pressable key={q.number} accessibilityLabel={`Square ${q.label ?? q.number}`} onPress={() => router.push(`/square/${q.number}`)}
               style={[s.cell, { left: q.col * CELL, top: q.row * CELL }, q.bonus && s.bonus, visited.has(q.number) && s.done]}>
-              <Text style={s.n}>{q.label ?? q.number}</Text>
+              <Text style={[s.n, visited.has(q.number) && { color: color.onMoss }]}>{q.label ?? q.number}</Text>
             </Pressable>
           ))}
         </View>
@@ -74,11 +77,12 @@ export default function Home() {
   );
 }
 const s = StyleSheet.create({
-  page: { padding: 12, gap: 12 },
-  bar: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  count: { fontSize: 16, fontWeight: '600' },
-  cell: { position: 'absolute', width: CELL - 2, height: CELL - 2, backgroundColor: '#dfe8d6', alignItems: 'center', justifyContent: 'center', borderRadius: 3 },
-  bonus: { backgroundColor: '#f0e2b8' },
-  done: { backgroundColor: '#4c9a3f' },
-  n: { fontSize: 9 },
+  page: { paddingBottom: space.xl },
+  barWrap: { paddingHorizontal: space.lg, paddingVertical: space.md, borderBottomWidth: 1, borderBottomColor: color.line },
+  bar: { flexDirection: 'row', alignItems: 'center', gap: space.lg },
+  barBtn: { minHeight: 40, paddingHorizontal: space.lg },
+  cell: { position: 'absolute', width: CELL - 3, height: CELL - 3, backgroundColor: color.surface, borderWidth: 1, borderColor: color.line, alignItems: 'center', justifyContent: 'center', borderRadius: 4 },
+  bonus: { backgroundColor: color.gorseSoft, borderColor: color.gorse },
+  done: { backgroundColor: color.visited, borderColor: color.visited },
+  n: { fontFamily: font.bodyMedium, fontSize: 10, color: color.ink },
 });

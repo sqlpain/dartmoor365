@@ -27,11 +27,11 @@ function setVisited(labels){
 map.on('load', function(){
   map.addSource('sq',{type:'geojson',data:data});
   map.addLayer({id:'sq-fill',type:'fill',source:'sq',paint:{
-    'fill-color':['case',['get','visited'],'#2f8f3a',['get','bonus'],'#e0a82e','#3b6ea8'],
+    'fill-color':['case',['get','visited'],'#4E8B43',['get','bonus'],'#B97C12','#35603A'],
     'fill-opacity':['case',['get','visited'],0.55,0.2]}});
-  map.addLayer({id:'sq-line',type:'line',source:'sq',paint:{'line-color':'#234','line-width':0.8}});
+  map.addLayer({id:'sq-line',type:'line',source:'sq',paint:{'line-color':'#27472B','line-width':0.8}});
   map.addLayer({id:'sq-label',type:'symbol',source:'sq',minzoom:10,
-    layout:{'text-field':['get','label'],'text-size':12},paint:{'text-color':'#123','text-halo-color':'#fff','text-halo-width':1.2}});
+    layout:{'text-field':['get','label'],'text-size':12},paint:{'text-color':'#1E2A21','text-halo-color':'#fff','text-halo-width':1.2}});
   map.on('click','sq-fill',function(e){ send({type:'select',label:e.features[0].properties.label}); });
   map.on('mouseenter','sq-fill',function(){map.getCanvas().style.cursor='pointer';});
   map.on('mouseleave','sq-fill',function(){map.getCanvas().style.cursor='';});

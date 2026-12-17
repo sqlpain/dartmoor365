@@ -1,7 +1,10 @@
 import { Stack, router, useLocalSearchParams } from 'expo-router';
 import * as ImagePicker from 'expo-image-picker';
 import { useCallback, useEffect, useState } from 'react';
-import { Alert, Button, Image, Platform, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import { Alert, Image, Platform, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+
+import { Button } from '@/components/ui';
+import { color, font, radius, space, type } from '@/theme';
 
 import { useSession } from '@/lib/session';
 import { resizeForUpload } from '@/lib/images';
@@ -84,42 +87,55 @@ export default function SquareScreen() {
   return (
     <ScrollView contentContainerStyle={s.page}>
       <Stack.Screen options={{ title: square?.name ?? `Square ${n}` }} />
-      {square?.title ? <Text style={s.title}>{square.title}</Text> : null}
+      <View style={s.head}>
+        {square?.grid_ref ? <Text style={type.label}>{square.grid_ref}</Text> : null}
+        {square?.title ? <Text style={type.title} accessibilityRole="header">{square.title}</Text> : null}
+        {visited ? <Text style={s.badge}>Visited</Text> : null}
+      </View>
       <Text style={s.sum}>{square?.summary || 'Summary coming soon.'}</Text>
       {square?.summary && square.summary_status !== 'reviewed' ? (
-        <Text style={s.tag}>
-          Draft summary{square.confidence === 'guess' ? ' (little is known about this site)' : ''}: not yet checked.
+        <Text style={type.small}>
+          Draft summary{square.confidence === 'guess' ? ', little is known about this site' : ''}. Not yet checked.
         </Text>
       ) : null}
-      <Button title={visited ? '✓ Visited (tap to undo)' : 'Mark as visited'} onPress={toggleVisit} />
-      <View style={s.row}>
-        <Text>Make new photo public</Text>
-        <Switch value={makePublic} onValueChange={setMakePublic} />
-      </View>
-      <Button title="Upload a photo" onPress={upload} />
-      <View style={s.grid}>
-        {photos.map((p) => (
-          <View key={p.id}>
-            {p.url ? <Image source={{ uri: p.url }} style={s.img} /> : null}
-            <Text style={s.tag}>
-              {p.hidden ? 'Hidden after reports' : p.is_public ? 'Public' : 'Private'}
-              {p.author && p.user_id !== session?.user.id ? ` · ${p.author}` : ''}
-            </Text>
-            {p.user_id === session?.user.id
-              ? <Button title="Delete" color="#b00020" onPress={() => confirmRemove(p)} />
-              : <Button title="Report" color="#888" onPress={() => report(p)} />}
-          </View>
-        ))}
+      <Button title={visited ? 'Undo visited' : 'Mark as visited'} variant={visited ? 'secondary' : 'primary'} onPress={toggleVisit} />
+
+      <View style={s.section}>
+        <Text style={type.heading} accessibilityRole="header">Photos</Text>
+        <View style={s.row}>
+          <Text style={type.body}>Make new photos public</Text>
+          <Switch value={makePublic} onValueChange={setMakePublic}
+            trackColor={{ true: color.visited, false: color.line }} thumbColor={color.surface} {...({ activeThumbColor: color.surface } as object)} />
+        </View>
+        <Button title="Upload a photo" variant="secondary" onPress={upload} />
+        {photos.length === 0 ? <Text style={type.small}>No photos for this square yet. Be the first.</Text> : null}
+        <View style={s.grid}>
+          {photos.map((p) => (
+            <View key={p.id} style={s.photo}>
+              {p.url ? <Image source={{ uri: p.url }} style={s.img} /> : <View style={s.img} />}
+              <Text style={type.small}>
+                {p.hidden ? 'Hidden after reports' : p.is_public ? 'Public' : 'Private'}
+                {p.author && p.user_id !== session?.user.id ? `, by ${p.author}` : ''}
+              </Text>
+              {p.user_id === session?.user.id
+                ? <Button title="Delete" variant="danger" style={s.small} onPress={() => confirmRemove(p)} />
+                : <Button title="Report" variant="quiet" style={s.small} onPress={() => report(p)} />}
+            </View>
+          ))}
+        </View>
       </View>
     </ScrollView>
   );
 }
 const s = StyleSheet.create({
-  page: { padding: 16, gap: 12, maxWidth: 700, width: '100%', alignSelf: 'center' },
-  title: { fontSize: 20, fontWeight: '600' },
-  sum: { fontSize: 16, lineHeight: 22 },
-  row: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  img: { width: 150, height: 150, borderRadius: 6 },
-  tag: { fontSize: 11, color: '#666' },
+  page: { padding: space.lg, gap: space.lg, maxWidth: 700, width: '100%', alignSelf: 'center', paddingBottom: space.xxl },
+  head: { gap: space.xs },
+  badge: { alignSelf: 'flex-start', marginTop: space.sm, paddingHorizontal: space.md, paddingVertical: space.xs, borderRadius: radius.pill, backgroundColor: color.visitedSoft, color: color.moss, fontFamily: font.bodyStrong, fontSize: 13 },
+  sum: { ...type.body, fontSize: 17, lineHeight: 27, maxWidth: 620 },
+  section: { gap: space.md, marginTop: space.lg, paddingTop: space.xl, borderTopWidth: 1, borderTopColor: color.line },
+  row: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: space.md },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.md, marginTop: space.sm },
+  photo: { width: 168, gap: space.xs },
+  img: { width: 168, height: 168, borderRadius: radius.md, backgroundColor: color.line },
+  small: { minHeight: 36, paddingHorizontal: space.md },
 });
