@@ -1,98 +1,81 @@
-import * as Device from 'expo-device';
-import { Platform, StyleSheet } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { Link, router } from 'expo-router';
+import { useCallback, useEffect, useState } from 'react';
+import { Button, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { AnimatedIcon } from '@/components/animated-icon';
-import { HintRow } from '@/components/hint-row';
-import { ThemedText } from '@/components/themed-text';
-import { ThemedView } from '@/components/themed-view';
-import { WebBadge } from '@/components/web-badge';
-import { BottomTabInset, MaxContentWidth, Spacing } from '@/constants/theme';
+import { SquareMap } from '@/components/square-map';
+import { useSession } from '@/lib/session';
+import { supabase, type Square } from '@/lib/supabase';
 
-function getDevMenuHint() {
-  if (Platform.OS === 'web') {
-    return <ThemedText type="small">use browser devtools</ThemedText>;
-  }
-  if (Device.isDevice) {
+const CELL = 34;
+const MAPBOX_TOKEN = process.env.EXPO_PUBLIC_MAPBOX_TOKEN;
+
+// First version: a schematic grid of the squares (no tile map yet).
+export default function Home() {
+  const { session } = useSession();
+  const [squares, setSquares] = useState<Square[]>([]);
+  const [visited, setVisited] = useState<Set<number>>(new Set());
+
+  const load = useCallback(async () => {
+    const { data } = await supabase.from('squares').select('*').order('number');
+    setSquares((data as Square[]) ?? []);
+    if (session) {
+      const v = await supabase.from('visits').select('square_number');
+      setVisited(new Set((v.data ?? []).map((r) => r.square_number)));
+    } else setVisited(new Set());
+  }, [session]);
+  useEffect(() => { load(); }, [load]);
+
+  const labelToNumber = new Map(squares.map((q) => [q.label, q.number]));
+  const visitedLabels = squares.filter((q) => visited.has(q.number)).map((q) => q.label!);
+  const onSelect = useCallback(
+    (label: string) => { const n = labelToNumber.get(label); if (n) router.push(`/square/${n}`); },
+    [squares], // eslint-disable-line react-hooks/exhaustive-deps
+  );
+
+  const maxCol = Math.max(0, ...squares.map((q) => q.col));
+  const maxRow = Math.max(0, ...squares.map((q) => q.row));
+
+  const bar = (
+      <View style={s.bar}>
+        <Text style={s.count}>{session ? `${visited.size} / ${squares.length || 365} visited` : 'Browse the squares'}</Text>
+        {session
+          ? <Button title="Sign out" onPress={() => supabase.auth.signOut()} />
+          : <Link href="/login" asChild><Button title="Sign in" /></Link>}
+      </View>
+  );
+
+  if (MAPBOX_TOKEN) {
     return (
-      <ThemedText type="small">
-        shake device or press <ThemedText type="code">m</ThemedText> in terminal
-      </ThemedText>
+      <View style={{ flex: 1 }}>
+        <View style={{ padding: 12 }}>{bar}</View>
+        <SquareMap token={MAPBOX_TOKEN} visitedLabels={visitedLabels} onSelect={onSelect} />
+      </View>
     );
   }
-  const shortcut = Platform.OS === 'android' ? 'cmd+m (or ctrl+m)' : 'cmd+d';
+
+  // Fallback without a Mapbox token: schematic grid.
   return (
-    <ThemedText type="small">
-      press <ThemedText type="code">{shortcut}</ThemedText>
-    </ThemedText>
+    <ScrollView contentContainerStyle={s.page}>
+      {bar}
+      <ScrollView horizontal>
+        <View style={{ width: (maxCol + 1) * CELL, height: (maxRow + 1) * CELL }}>
+          {squares.map((q) => (
+            <Pressable key={q.number} onPress={() => router.push(`/square/${q.number}`)}
+              style={[s.cell, { left: q.col * CELL, top: q.row * CELL }, q.bonus && s.bonus, visited.has(q.number) && s.done]}>
+              <Text style={s.n}>{q.label ?? q.number}</Text>
+            </Pressable>
+          ))}
+        </View>
+      </ScrollView>
+    </ScrollView>
   );
 }
-
-export default function HomeScreen() {
-  return (
-    <ThemedView style={styles.container}>
-      <SafeAreaView style={styles.safeArea}>
-        <ThemedView style={styles.heroSection}>
-          <AnimatedIcon />
-          <ThemedText type="title" style={styles.title}>
-            Welcome to&nbsp;Expo
-          </ThemedText>
-        </ThemedView>
-
-        <ThemedText type="code" style={styles.code}>
-          get started
-        </ThemedText>
-
-        <ThemedView type="backgroundElement" style={styles.stepContainer}>
-          <HintRow
-            title="Try editing"
-            hint={<ThemedText type="code">src/app/index.tsx</ThemedText>}
-          />
-          <HintRow title="Dev tools" hint={getDevMenuHint()} />
-          <HintRow
-            title="Fresh start"
-            hint={<ThemedText type="code">npm run reset-project</ThemedText>}
-          />
-        </ThemedView>
-
-        {Platform.OS === 'web' && <WebBadge />}
-      </SafeAreaView>
-    </ThemedView>
-  );
-}
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    flexDirection: 'row',
-  },
-  safeArea: {
-    flex: 1,
-    paddingHorizontal: Spacing.four,
-    alignItems: 'center',
-    gap: Spacing.three,
-    paddingBottom: BottomTabInset + Spacing.three,
-    maxWidth: MaxContentWidth,
-  },
-  heroSection: {
-    alignItems: 'center',
-    justifyContent: 'center',
-    flex: 1,
-    paddingHorizontal: Spacing.four,
-    gap: Spacing.four,
-  },
-  title: {
-    textAlign: 'center',
-  },
-  code: {
-    textTransform: 'uppercase',
-  },
-  stepContainer: {
-    gap: Spacing.three,
-    alignSelf: 'stretch',
-    paddingHorizontal: Spacing.three,
-    paddingVertical: Spacing.four,
-    borderRadius: Spacing.four,
-  },
+const s = StyleSheet.create({
+  page: { padding: 12, gap: 12 },
+  bar: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  count: { fontSize: 16, fontWeight: '600' },
+  cell: { position: 'absolute', width: CELL - 2, height: CELL - 2, backgroundColor: '#dfe8d6', alignItems: 'center', justifyContent: 'center', borderRadius: 3 },
+  bonus: { backgroundColor: '#f0e2b8' },
+  done: { backgroundColor: '#4c9a3f' },
+  n: { fontSize: 9 },
 });
