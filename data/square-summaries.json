@@ -1,309 +1,4470 @@
 {
-  "meta": {
-    "schema": "label-keyed; confidence: verified|inferred|guess; status: draft|reviewed",
-    "note": "Original text from open facts; no wording from the book. Square positions come from a fitted grid so feature-to-square matches are approximate. Placeholder batch to check tone; features are named from general knowledge and need verifying against OS/Historic England records."
+ "meta": {
+  "schema": "keyed by label; confidence: verified|inferred|guess; status: draft|reviewed",
+  "sources": "Site per square and its OS ref come from the community Dartmoor 365 log book (Facebook group resource). Summary wording is original, written from general knowledge; no text from the book or the cards was used.",
+  "caveat": "No entry has been checked against an authoritative record yet. 'inferred' means the site is well known and the description is from general knowledge; 'guess' means little is known about the site beyond its name. Needs review before publishing.",
+  "count": 369
+ },
+ "summaries": [
+  {
+   "label": "A7",
+   "title": "Okehampton Castle",
+   "summary": "Ruined Norman castle on a wooded spur above the West Okement, later rebuilt as a Courtenay residence. One of the largest castle sites in Devon, set on the edge of the moor's northern gateway town.",
+   "features": [
+    "Okehampton Castle"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX583942"
   },
-  "summaries": [
-    {
-      "label": "A7",
-      "title": "Okehampton Castle",
-      "summary": "The north-western corner of the grid sits on the edge of Okehampton, where the East and West Okement rivers meet below the moor. A ruined Norman castle, enlarged by the Courtenay family in the 14th century, stands on a wooded ridge above the river.",
-      "look_out_for": "The keep on its mound and the ruined great hall; woodland paths beside the river.",
-      "features": [
-        "Okehampton Castle",
-        "East Okement River",
-        "West Okement River"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "A8",
-      "title": "Okehampton Camp and Station",
-      "summary": "East of the town, the square holds the railway station that reopened the line to the moor, and the long-established army camp at the foot of the northern ranges. Roads and the A30 corridor cut across a landscape of enclosed fields.",
-      "look_out_for": "The station and its heritage railway; red flags and warning signs on the moor beyond.",
-      "features": [
-        "Okehampton railway station",
-        "Okehampton Camp"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "A9",
-      "title": "Okehampton Hamlets farmland",
-      "summary": "Mostly enclosed pasture on the northern fringe of the park, with a scatter of farms and sunken lanes between the town and Belstone Common. Little is mapped here that stands out, so the square rewards a quiet lane walk more than a landmark.",
-      "look_out_for": "Hedgebanks and old farm gateways.",
-      "features": [
-        "Okehampton Hamlets"
-      ],
-      "confidence": "guess",
-      "status": "draft"
-    },
-    {
-      "label": "A10",
-      "title": "Skaigh and the Taw's northern bank",
-      "summary": "Farmland and lanes above the River Taw, falling toward the northern boundary where the moor gives way to Devon farmland. It forms the approach to Belstone from the north.",
-      "look_out_for": "Lane-side hedges and views south to the tors.",
-      "features": [
-        "River Taw",
-        "Skaigh"
-      ],
-      "confidence": "guess",
-      "status": "draft"
-    },
-    {
-      "label": "A11",
-      "title": "Sticklepath",
-      "summary": "A small village strung along the old road beneath the northern edge of the moor, with the Taw tumbling past. Its water-powered edge-tool forge, now preserved, is one of the area's best industrial survivals.",
-      "look_out_for": "The forge and its waterwheel; the stream running through the village.",
-      "features": [
-        "Sticklepath",
-        "Finch Foundry",
-        "River Taw"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "A12",
-      "title": "Taw valley and South Zeal fringe",
-      "summary": "The northern edge of the park near the A30, with enclosed land and old routes running toward South Zeal. The moor proper begins just to the south.",
-      "look_out_for": "The line of the old road; views to Cosdon Hill.",
-      "features": [
-        "South Zeal",
-        "A30"
-      ],
-      "confidence": "guess",
-      "status": "draft"
-    },
-    {
-      "label": "B6",
-      "title": "Meldon Viaduct and Quarry",
-      "summary": "A square cut by the West Okement valley, with a tall railway viaduct crossing it and a large quarry that supplied railway ballast. Industrial heritage and river scenery sit side by side.",
-      "look_out_for": "The viaduct high above the valley; the quarry rim and the old railway line now used as a path.",
-      "features": [
-        "Meldon Viaduct",
-        "Meldon Quarry",
-        "West Okement River"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "B7",
-      "title": "West Okement slopes",
-      "summary": "Open ground between the Meldon valley and the moor edge, with grassy slopes, scattered thorn and glimpses of Okehampton and the high northern tors.",
-      "look_out_for": "Long views along the Okement valley.",
-      "features": [
-        "West Okement River",
-        "Okehampton Common"
-      ],
-      "confidence": "guess",
-      "status": "draft"
-    },
-    {
-      "label": "B8",
-      "title": "Okehampton Common",
-      "summary": "Rough common land climbing from the town edge toward the military training area, crossed by tracks used by walkers heading for the high ground.",
-      "look_out_for": "Track junctions and boundary markers; notices about live firing.",
-      "features": [
-        "Okehampton Common",
-        "Dartmoor Training Area"
-      ],
-      "confidence": "guess",
-      "status": "draft"
-    },
-    {
-      "label": "B9",
-      "title": "Belstone Tor and the Nine Stones",
-      "summary": "A tor-topped ridge rising above the River Taw, with a small stone circle of rough granite pillars on the moor edge below it. The circle is the subject of old local legend, though its stones are modest in height.",
-      "look_out_for": "Belstone Tor's rocks; the Nine Stones circle; the long Irishman's Wall on the common.",
-      "features": [
-        "Belstone Tor",
-        "Nine Stones",
-        "Oke Tor",
-        "Irishman's Wall"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "B10",
-      "title": "Belstone",
-      "summary": "A compact moorland-edge village of granite cottages around a green, with old stocks and a church in the centre. The Taw runs through a wooded cleave just below it and walkers set out from here onto the tors.",
-      "look_out_for": "The village green and stocks; the cleave footpath beside the river.",
-      "features": [
-        "Belstone village",
-        "River Taw",
-        "Belstone Cleave"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "B11",
-      "title": "Taw valley below Belstone",
-      "summary": "The Taw turns north and east through steep wooded ground and small fields, past old farms and stone bridges. It is the quiet middle section between the village and Sticklepath.",
-      "look_out_for": "Riverside woodland and moss-covered stone walls.",
-      "features": [
-        "River Taw",
-        "Belstone Cleave"
-      ],
-      "confidence": "guess",
-      "status": "draft"
-    },
-    {
-      "label": "B12",
-      "title": "South Zeal",
-      "summary": "A long main-street village laid out in medieval times beside an old coaching road, with a granite market cross and a chapel. The open moor and Cosdon Hill rise immediately to the south.",
-      "look_out_for": "The village street; Cosdon Hill above.",
-      "features": [
-        "South Zeal",
-        "Cosdon Hill",
-        "Raybarrow Pool"
-      ],
-      "confidence": "guess",
-      "status": "draft"
-    },
-    {
-      "label": "B13",
-      "title": "Whiddon Down fringes",
-      "summary": "Gently rolling enclosed land on the northern boundary where moor and farmland meet. Lanes run south toward Throwleigh and the quieter eastern parishes.",
-      "look_out_for": "Quiet lanes and farm gateways.",
-      "features": [
-        "Whiddon Down",
-        "Throwleigh"
-      ],
-      "confidence": "guess",
-      "status": "draft"
-    },
-    {
-      "label": "E12",
-      "title": "Scorhill and Gidleigh Common",
-      "summary": "Open moorland above the North Teign with a prominent Bronze Age stone circle and the neighbouring commons. The circle's upright granite stones are set in a ring on a gentle slope with wide views.",
-      "look_out_for": "Scorhill stone circle; the clapper at Teignhead below.",
-      "features": [
-        "Scorhill stone circle",
-        "North Teign River",
-        "Gidleigh Common"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "F9",
-      "title": "Cranmere Pool",
-      "summary": "A remote square of blanket bog on the northern moor, where the headwaters of several rivers rise. The 'pool' is a peaty hollow that gave its name to the earliest letterbox, the start of a long tradition of leaving cards in hidden boxes.",
-      "look_out_for": "Peat hags and wide empty horizons; take care with navigation and the firing range notices to the north.",
-      "features": [
-        "Cranmere Pool",
-        "Taw Head",
-        "Dart Head"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "I15",
-      "title": "Grimspound",
-      "summary": "A square holding a late Bronze Age enclosure, a walled ring of stone around a score or more of hut circles on a sheltered hillside above a stream. It is among the most complete prehistoric settlements on the moor.",
-      "look_out_for": "The entrance with its paved approach; the hut circle foundations inside the wall.",
-      "features": [
-        "Grimspound",
-        "Hookney Tor",
-        "Challacombe"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "K11",
-      "title": "Postbridge",
-      "summary": "A square centred on the old crossing of the East Dart, where a medieval clapper bridge of huge granite slabs still spans the river. The village grew up around the routes that crossed the central moor, and the square mixes river, farmland and forest edge.",
-      "look_out_for": "The clapper bridge beside the modern road bridge.",
-      "features": [
-        "Postbridge clapper bridge",
-        "East Dart River"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "K17",
-      "title": "Hound Tor",
-      "summary": "A craggy tor rising above a high pasture, with the footings of a deserted medieval hamlet a short walk below it. The ruined longhouses and fields give a rare view of daily upland life in the Middle Ages.",
-      "look_out_for": "The long houses and corn-drying kiln among the bracken; the tor's tumbled rocks.",
-      "features": [
-        "Hound Tor",
-        "Hound Tor medieval settlement"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "L9",
-      "title": "Wistman's Wood",
-      "summary": "A tiny, ancient woodland of stunted oaks growing among moss-covered granite boulders above the West Dart. It is one of the highest oak woods in Britain and a famous example of upland woodland that has survived on the moor.",
-      "look_out_for": "Lichen- and moss-draped oaks; the boulder-strewn slope beneath them.",
-      "features": [
-        "Wistman's Wood",
-        "West Dart River"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "L18",
-      "title": "Haytor Rocks",
-      "summary": "A square dominated by one of the park's best-known granite outcrops, a pair of rounded masses that rise abruptly from the eastern edge of the high moor. Beside it lie the remains of the 19th-century granite quarries, whose horse-drawn tramway ran on granite rails to a canal many miles away.",
-      "look_out_for": "The granite tramway rails set into the turf; the quarry hollows below the rocks.",
-      "features": [
-        "Haytor Rocks",
-        "Haytor granite tramway",
-        "Haytor quarries"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "M6",
-      "title": "Merrivale",
-      "summary": "A square with some of the most striking prehistoric ritual landscape on the moor: parallel stone rows, a stone circle and cairns, set beside a working tradition of granite quarrying on the hillside.",
-      "look_out_for": "The double stone rows; the blocking stone; the nearby standing stone.",
-      "features": [
-        "Merrivale stone rows",
-        "Merrivale quarries",
-        "Prehistoric hut circles"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "N13",
-      "title": "Dartmeet",
-      "summary": "Where the East and West Dart meet and run on together in a steep, wooded gorge. A medieval bridge site and a busy road make this one of the most visited spots in the park, though the surrounding slopes are quieter.",
-      "look_out_for": "The confluence below the bridge; the stepping stones downstream.",
-      "features": [
-        "Dartmeet",
-        "East Dart River",
-        "West Dart River"
-      ],
-      "confidence": "inferred",
-      "status": "draft"
-    },
-    {
-      "label": "P10",
-      "title": "Fox Tor Mires",
-      "summary": "A wild southern bog, famous in local lore and in the fiction it inspired, where streams gather out of sodden ground. The square offers little in the way of paths and a great deal of wet moss.",
-      "look_out_for": "Mire and rush ground; keep to the higher edges.",
-      "features": [
-        "Fox Tor",
-        "Fox Tor Mires",
-        "Childe's Tomb"
-      ],
-      "confidence": "guess",
-      "status": "draft"
-    }
-  ]
+  {
+   "label": "A8",
+   "title": "Museum of Dartmoor Life",
+   "summary": "A museum in a restored water mill in Okehampton, telling the story of moorland people, farming, mining and trades. A town-based stop for the northern edge of the grid.",
+   "features": [
+    "Museum of Dartmoor Life",
+    "Okehampton"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX587952"
+  },
+  {
+   "label": "A9",
+   "title": "Crossing the East Okement",
+   "summary": "A quiet crossing of the East Okement river on the moor-edge fringe east of Okehampton, reached by a dead-end lane. Streamside walking in a small valley between farmland and rising ground.",
+   "features": [
+    "East Okement River"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX603947"
+  },
+  {
+   "label": "A10",
+   "title": "Belstone Cleave",
+   "summary": "A steep, wooded gorge where the River Taw tumbles over boulders below the moor. Oak woodland, mossy rocks and riverside paths make this a sheltered contrast to the open tors above.",
+   "features": [
+    "Belstone Cleave",
+    "River Taw"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX629938"
+  },
+  {
+   "label": "A11",
+   "title": "Finch Foundry",
+   "summary": "A Victorian water-powered forge in Sticklepath where agricultural tools were made, powered by three waterwheels fed from the Taw. Preserved as a working industrial museum beside the stream.",
+   "features": [
+    "Finch Foundry",
+    "Sticklepath"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX642941"
+  },
+  {
+   "label": "A12",
+   "title": "South Tawton",
+   "summary": "A village on the northern moor edge with a large parish church and the old church house beside it. Lanes lead south toward South Zeal and the open commons.",
+   "features": [
+    "South Tawton"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX653944"
+  },
+  {
+   "label": "B6",
+   "title": "Meldon Viaduct",
+   "summary": "A tall railway viaduct crossing the West Okement valley on the old line toward the moor. Its slender piers rise above the river and can be walked under or alongside.",
+   "features": [
+    "Meldon Viaduct",
+    "West Okement River"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX565923"
+  },
+  {
+   "label": "B7",
+   "title": "Meldon Quarry",
+   "summary": "A large quarry beside the river that produced hard stone for railway ballast, now a flooded pit and a geological site. Industrial scale contrasts with the wild valley around it.",
+   "features": [
+    "Meldon Quarry"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX568925"
+  },
+  {
+   "label": "B8",
+   "title": "Fitz's Well and cross",
+   "summary": "A roadside spring and granite cross on the Okehampton side of the moor, linked in local tradition to the Fitz family. A small, easily reached curiosity on the old route onto the common.",
+   "features": [
+    "Fitz's Well"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX592938"
+  },
+  {
+   "label": "B9",
+   "title": "Nine Maidens (Belstone)",
+   "summary": "A small ring of low granite stones on the moor edge above Belstone, with a folk tale of dancers turned to stone. A modest circle in a big open landscape with views down the Taw.",
+   "features": [
+    "Nine Maidens stone circle",
+    "Belstone Common"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX612928"
+  },
+  {
+   "label": "B10",
+   "title": "Belstone village",
+   "summary": "A compact granite village around a green on the northern moor edge, with old stocks and a church. A popular starting point for walks to the high tors.",
+   "features": [
+    "Belstone"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX619935"
+  },
+  {
+   "label": "B11",
+   "title": "Foxes' Holt",
+   "summary": "Farmland and hedged lanes between Belstone and Sticklepath on the northern edge of the park. A quiet square with a local place name and little else marked.",
+   "features": [
+    "Foxes' Holt"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX640924"
+  },
+  {
+   "label": "B12",
+   "title": "South Zeal and Ramsley",
+   "summary": "A long, narrow medieval village on the old main road below Cosdon Hill, with a granite cross and traditional inn. To the south are the remains of a small 19th-century copper mine on the hillside.",
+   "features": [
+    "South Zeal",
+    "Ramsley Mine"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX652935"
+  },
+  {
+   "label": "B13",
+   "title": "Addiscott Cross",
+   "summary": "A wayside cross at a lane junction in enclosed farmland on the northern boundary. One of many small crosses marking old routes around the moor.",
+   "features": [
+    "Addiscott Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX667933"
+  },
+  {
+   "label": "B18",
+   "title": "Crockernwell",
+   "summary": "A small village on the old road at the north-eastern edge of the grid, bonus square beyond the main moor. A roadside settlement of cottages.",
+   "features": [
+    "Crockernwell"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": true,
+   "site_ref": "SX753924"
+  },
+  {
+   "label": "C5",
+   "title": "Sourton Down Cross",
+   "summary": "A roadside granite cross on Sourton Down on the north-western edge of the moor, close to the old Okehampton road. Open pasture and wide skies.",
+   "features": [
+    "Sourton Down Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX547917"
+  },
+  {
+   "label": "C6",
+   "title": "Meldon Reservoir",
+   "summary": "A reservoir built across the West Okement and held by a concrete dam, with a car park and a path over the top. Steep grassy slopes and views up the valley to the high ground.",
+   "features": [
+    "Meldon Reservoir",
+    "West Okement River"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX563916"
+  },
+  {
+   "label": "C7",
+   "title": "Red-a-Ven Dip",
+   "summary": "A hollow and brook on the northern moor, on the route into the high tors of the military range. Boggy ground and a feeling of being on the edge of the wilderness.",
+   "features": [
+    "Red-a-Ven Brook"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX581912"
+  },
+  {
+   "label": "C8",
+   "title": "Target railway",
+   "summary": "A line of old trackway beneath Row Tor, used for moving practice targets on the Okehampton firing range. Check firing times before visiting; the surrounding open ground is military land.",
+   "features": [
+    "Okehampton Range",
+    "Row Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX593911"
+  },
+  {
+   "label": "C9",
+   "title": "Cullever Steps",
+   "summary": "A set of stepping stones across the River Taw on the edge of Belstone Common, reached by track from the village or from White Bridge. A good riverside picnic spot.",
+   "features": [
+    "Cullever Steps",
+    "River Taw"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX606921"
+  },
+  {
+   "label": "C10",
+   "title": "Irishman's Wall",
+   "summary": "A long boundary wall of granite blocks running over Belstone Common, built to enclose moorland pasture. It makes a clear line across the open ground.",
+   "features": [
+    "Irishman's Wall"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX616918"
+  },
+  {
+   "label": "C11",
+   "title": "Cosdon stone row",
+   "summary": "Remains of a prehistoric stone row on the slopes of Cosdon Hill, a broad dome on the north-eastern side of the high moor. Cairns and bronze-age traces dot the top.",
+   "features": [
+    "Cosdon stone row",
+    "Cosdon Hill"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX644916"
+  },
+  {
+   "label": "C12",
+   "title": "Shilley Pool",
+   "summary": "A small pool in a hollow on the northern moor, reached by a rough track from a lane below. Quiet open country with distant views toward Cosdon.",
+   "features": [
+    "Shilley Pool"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX653912"
+  },
+  {
+   "label": "C13",
+   "title": "Throwleigh",
+   "summary": "A moorland-edge village with a church, a church house and old granite cottages. Lanes link it to Gidleigh and the commons above.",
+   "features": [
+    "Throwleigh"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX668908"
+  },
+  {
+   "label": "C14",
+   "title": "East Ash Manor",
+   "summary": "A historic manor house set in farmland north of the moor. A reminder of the estates around the park edge, best seen from the lane.",
+   "features": [
+    "East Ash Manor"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX680911"
+  },
+  {
+   "label": "C15",
+   "title": "Spinsters' Rock",
+   "summary": "A prehistoric burial chamber near Drewsteignton, with a granite capstone resting on three uprights. A short walk from the lane to a classic Dartmoor tomb.",
+   "features": [
+    "Spinsters' Rock"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX701908"
+  },
+  {
+   "label": "C16",
+   "title": "Blackaller Quarry",
+   "summary": "A disused quarry above the Teign gorge, reached by a footpath scramble. Rock faces, woodland and views toward the river.",
+   "features": [
+    "Blackaller Quarry"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX730912"
+  },
+  {
+   "label": "C17",
+   "title": "Drewsteignton",
+   "summary": "A village around a square with an old church and inn, sitting above the Teign gorge. Close to Castle Drogo and the prehistoric Spinsters' Rock.",
+   "features": [
+    "Drewsteignton"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX735908"
+  },
+  {
+   "label": "C18",
+   "title": "Greystone",
+   "summary": "A lane-side hamlet and bridge area in the upper Teign valley, with farmland and river meadows. A quiet square without major sights.",
+   "features": [
+    "Greystone"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX749915"
+  },
+  {
+   "label": "C19",
+   "title": "Woodbrooke",
+   "summary": "A small place on the north-eastern boundary of the grid in rolling lanes and woods. Mostly woodland and farmland.",
+   "features": [
+    "Woodbrooke"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX776908"
+  },
+  {
+   "label": "D5",
+   "title": "Sourton Down Cross (west)",
+   "summary": "Open grassy upland on the north-western edge with the same roadside cross area. Part of the high ground that leads to the military range.",
+   "features": [
+    "Sourton Down"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX535903"
+  },
+  {
+   "label": "D6",
+   "title": "Branscombe's Loaf",
+   "summary": "A rocky tor outcrop on the northern edge of the high moor. Weathered granite stacks with views across the western plain.",
+   "features": [
+    "Branscombe's Loaf"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX553891"
+  },
+  {
+   "label": "D7",
+   "title": "High Willhays",
+   "summary": "The highest point in southern England at 621 metres, a remote summit in the northern range with cairn and rocks. Access depends on firing times.",
+   "features": [
+    "High Willhays"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX580892"
+  },
+  {
+   "label": "D8",
+   "title": "Pixie's Pool",
+   "summary": "A moorland pool among peat and heather, associated with local pixie tales. Remote country below the northern summits.",
+   "features": [
+    "Pixie's Pool"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX585897"
+  },
+  {
+   "label": "D9",
+   "title": "Oke Tor",
+   "summary": "A granite tor rising above the Taw valley, with huge stacked boulders and clitter slopes. A fine viewpoint toward the high ground.",
+   "features": [
+    "Oke Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX613901"
+  },
+  {
+   "label": "D10",
+   "title": "Steeperton Tor",
+   "summary": "A distinctive pointed tor with a steep, regular profile on the northern moor, standing above the Taw's headwaters. Rewarding for views of the surrounding bogs.",
+   "features": [
+    "Steeperton Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX618888"
+  },
+  {
+   "label": "D11",
+   "title": "White Moor Stone Circle",
+   "summary": "A small prehistoric stone circle on White Moor, with low stones in rough grass. Quiet and hard to find without a map.",
+   "features": [
+    "White Moor Circle"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX633896"
+  },
+  {
+   "label": "D12",
+   "title": "Higher Shilstone",
+   "summary": "A farm and moorland-edge place above Throwleigh with a granite stone nearby. Fields give way to open common.",
+   "features": [
+    "Higher Shilstone"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX660901"
+  },
+  {
+   "label": "D13",
+   "title": "Wonson",
+   "summary": "A hamlet in the valley south of Throwleigh with farms and a clapper-style bridge on lanes. Old ground with hedgebanks.",
+   "features": [
+    "Wonson"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX674897"
+  },
+  {
+   "label": "D14",
+   "title": "Way Down",
+   "summary": "A farmland and lane location near Chagford on the north-eastern side. Pastoral country dotted with old farms.",
+   "features": [
+    "Way Down"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX690891"
+  },
+  {
+   "label": "D15",
+   "title": "Dogmarsh Bridge to Rushford Mill",
+   "summary": "A short riverside stretch of the Teign, crossing near Rushford Mill and Dogmarsh Bridge. A walk through wooded river meadows.",
+   "features": [
+    "Dogmarsh Bridge",
+    "Rushford Mill",
+    "River Teign"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX713893"
+  },
+  {
+   "label": "D16",
+   "title": "Castle Drogo",
+   "summary": "A granite castle completed in the 20th century above the Teign gorge, designed by Edwin Lutyens. It combines medieval style with modern planning.",
+   "features": [
+    "Castle Drogo"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX722901"
+  },
+  {
+   "label": "D17",
+   "title": "Fingle Bridge",
+   "summary": "A medieval bridge over the Teign in a wooded gorge, a popular spot with a riverside inn. Ancient woodland climbs the valley sides.",
+   "features": [
+    "Fingle Bridge",
+    "River Teign"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX743899"
+  },
+  {
+   "label": "D18",
+   "title": "Teign woods walk (1)",
+   "summary": "A woodland path above the Teign gorge in the Fingle area. Steep oak woods and river views.",
+   "features": [
+    "Teign Gorge woods"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX758897"
+  },
+  {
+   "label": "D19",
+   "title": "Teign woods walk (2)",
+   "summary": "The next stretch of the Teign gorge path, running through mixed woodland. A continuation of the riverside route.",
+   "features": [
+    "Teign Gorge woods"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX773898"
+  },
+  {
+   "label": "D20",
+   "title": "Clifford Bridge",
+   "summary": "An old stone bridge over the Teign in a wooded valley, with a small hamlet and a restored mill nearby. Pleasant riverside walking.",
+   "features": [
+    "Clifford Bridge",
+    "River Teign"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX781898"
+  },
+  {
+   "label": "D21",
+   "title": "Dunsford",
+   "summary": "A village on the eastern fringe of the national park with a church and old cottages. Teign-side lanes lead to Steps Bridge.",
+   "features": [
+    "Dunsford"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX812892"
+  },
+  {
+   "label": "E4",
+   "title": "Lake Viaduct",
+   "summary": "A disused railway viaduct on the old Okehampton–Plymouth line in the western moorland edge. The tall arches cross a wooded valley.",
+   "features": [
+    "Lake Viaduct"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX534889"
+  },
+  {
+   "label": "E5",
+   "title": "Rattlebrook railway",
+   "summary": "The track bed of a former peat railway climbing onto the western moor. Embankments and cuttings show where wagons ran.",
+   "features": [
+    "Rattlebrook Peat Railway"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX546887"
+  },
+  {
+   "label": "E6",
+   "title": "Tiger's Marsh",
+   "summary": "A boggy flat on the western moor, home to snipe and wading birds. Wet ground and tussocks.",
+   "features": [
+    "Tiger's Marsh"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX555883"
+  },
+  {
+   "label": "E7",
+   "title": "Lints Tor",
+   "summary": "A tor on the edge of the high northern moor, reached across military land. Open bog and granite.",
+   "features": [
+    "Lints Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX579875"
+  },
+  {
+   "label": "E8",
+   "title": "Dinger Tor",
+   "summary": "A small tor on the northern moorland above the West Okement. A remote summit on the firing range.",
+   "features": [
+    "Dinger Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX586881"
+  },
+  {
+   "label": "E9",
+   "title": "Knack Mine ford",
+   "summary": "A ford near the remains of a small mine on the upper Taw region. Wild open moorland with old workings.",
+   "features": [
+    "Knack Mine"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX615886"
+  },
+  {
+   "label": "E10",
+   "title": "Wild Tor",
+   "summary": "A rocky outcrop high on the northern moor with views across the western side. Remote, boggy approaches.",
+   "features": [
+    "Wild Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX623876"
+  },
+  {
+   "label": "E11",
+   "title": "The Walla Brook",
+   "summary": "A moorland stream running through peat country toward the Teign. Simple, wild open ground.",
+   "features": [
+    "Walla Brook"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX635875"
+  },
+  {
+   "label": "E12",
+   "title": "Scorhill Circle",
+   "summary": "A well-preserved Bronze Age stone circle on the moor above the North Teign, with tall granite uprights. Wide views and a clear sense of ritual landscape.",
+   "features": [
+    "Scorhill stone circle",
+    "North Teign River"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX655874"
+  },
+  {
+   "label": "E13",
+   "title": "Gidleigh",
+   "summary": "A village of granite houses with a ruined castle tower, set below the common. Lanes lead to the Teign and the open moor.",
+   "features": [
+    "Gidleigh",
+    "Gidleigh Castle"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX671884"
+  },
+  {
+   "label": "E14",
+   "title": "Holy Street Manor",
+   "summary": "A manor on the lanes between Gidleigh and Chagford. A historic holding amid quiet farmland.",
+   "features": [
+    "Holy Street Manor"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX689878"
+  },
+  {
+   "label": "E15",
+   "title": "Chagford",
+   "summary": "A busy old stannary town with a market square, granite church and narrow streets. A base for walks into the northern valleys.",
+   "features": [
+    "Chagford"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX701875"
+  },
+  {
+   "label": "E16",
+   "title": "Drewston",
+   "summary": "A farmland area on the lanes beside the Teign and Chagford. Small fields and stone bridges.",
+   "features": [
+    "Drewston"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX726873"
+  },
+  {
+   "label": "E17",
+   "title": "Cranbrook Castle",
+   "summary": "A prominent Iron Age hillfort on a ridge above the Teign gorge, with earthworks and woodland. The site offers good views down the valley.",
+   "features": [
+    "Cranbrook Castle"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX739889"
+  },
+  {
+   "label": "E18",
+   "title": "Willingstone Rock",
+   "summary": "A prominent granite outcrop on the moor edge near Moretonhampstead. A rocky viewpoint above fields.",
+   "features": [
+    "Willingstone Rock"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX753886"
+  },
+  {
+   "label": "E19",
+   "title": "Mardon Down",
+   "summary": "An open down with heathland and old tumuli on the north-eastern edge. Large skies and rough turf.",
+   "features": [
+    "Mardon Down"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX771878"
+  },
+  {
+   "label": "E20",
+   "title": "St Thomas Cleave",
+   "summary": "A wooded cleave on a hillside above the Teign, with steep slopes and old oak woods. Part of the gorge landscape toward Steps Bridge.",
+   "features": [
+    "St Thomas Cleave"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX790884"
+  },
+  {
+   "label": "E21",
+   "title": "Steps Bridge",
+   "summary": "A bridge over the Teign at a woodland nature reserve, with a car park and riverside paths. Known for its woodland birds and ancient oaks.",
+   "features": [
+    "Steps Bridge",
+    "River Teign"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX804883"
+  },
+  {
+   "label": "E22",
+   "title": "Dunsford Mill steps",
+   "summary": "A path and old mill site beside the lower Teign near Dunsford. Wooded riverbank walking.",
+   "features": [
+    "Dunsford Mill"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX810886"
+  },
+  {
+   "label": "F4",
+   "title": "High Down Ford",
+   "summary": "A crossing on the western edge near Lydford. Rough pasture above the Tavy and Lyd valleys.",
+   "features": [
+    "High Down"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": null
+  },
+  {
+   "label": "F5",
+   "title": "Great Links Tor",
+   "summary": "A high tor on the north-western moor with tall granite stacks and a trig marker, the highest point of the western side. Fine all-round views.",
+   "features": [
+    "Great Links Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX551867"
+  },
+  {
+   "label": "F6",
+   "title": "Bleak House and Rattlebrook peat works",
+   "summary": "Remote ruins of a peat-working settlement on the western moor, with traces of a railway and drying sheds. Bleak, windswept country.",
+   "features": [
+    "Rattlebrook peat works"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX559864"
+  },
+  {
+   "label": "F7",
+   "title": "Amicombe Hill",
+   "summary": "A broad, wild hill on the western moor with grouse moor and heathland. Few landmarks and large skies.",
+   "features": [
+    "Amicombe Hill"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX550890"
+  },
+  {
+   "label": "F8",
+   "title": "Great Kneeset",
+   "summary": "A high peaty ridge on the northern moor. Bleak ground with distant views across the central basin.",
+   "features": [
+    "Great Kneeset"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX589858"
+  },
+  {
+   "label": "F9",
+   "title": "Ockerton Court",
+   "summary": "A boggy moor location and small stream near the head of the Taw. Remote grassy moorland, with few visible features.",
+   "features": [
+    "Ockerton Court"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX603868"
+  },
+  {
+   "label": "F10",
+   "title": "The Thirlestone on Watern Tor",
+   "summary": "A natural granite slab balanced at the top of Watern Tor, close to the high ground of the northern moor. Wild approaches.",
+   "features": [
+    "Watern Tor",
+    "Thirlestone"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX629868"
+  },
+  {
+   "label": "F11",
+   "title": "Manga Rock",
+   "summary": "A rocky outcrop on the moor near the upper Teign. Quiet open ground.",
+   "features": [
+    "Manga Rock"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX636858"
+  },
+  {
+   "label": "F12",
+   "title": "The Teign Tolmen",
+   "summary": "A holed granite boulder in the River Teign, with a hole worn by water. A natural curiosity beside the stream.",
+   "features": [
+    "Teign Tolmen"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX655871"
+  },
+  {
+   "label": "F13",
+   "title": "Kestor Rock",
+   "summary": "A prominent tor above Chagford with tall stacks and a rock basin. Nearby are prehistoric field systems and hut circles.",
+   "features": [
+    "Kestor Rock"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX665863"
+  },
+  {
+   "label": "F14",
+   "title": "Hole Farm",
+   "summary": "A farm and farmland on the lanes between Chagford and Gidleigh. Quiet hedged fields.",
+   "features": [
+    "Hole Farm"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX685861"
+  },
+  {
+   "label": "F15",
+   "title": "Week Down",
+   "summary": "A down above the lower valleys with wide views over farmland. Open grass and hedges.",
+   "features": [
+    "Week Down"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX712865"
+  },
+  {
+   "label": "F16",
+   "title": "Middlecott",
+   "summary": "A small farm hamlet in the lanes south of Chagford. A pastoral square with old granite buildings.",
+   "features": [
+    "Middlecott"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX715861"
+  },
+  {
+   "label": "F17",
+   "title": "Sloncombe",
+   "summary": "A hamlet and farm east of the high moor near Moretonhampstead. A mix of fields and hedgebanks.",
+   "features": [
+    "Sloncombe"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX737862"
+  },
+  {
+   "label": "F18",
+   "title": "Moretonhampstead",
+   "summary": "A stone-built market town on the eastern side of the moor, with a square, almshouses and an ancient church. A gateway to the eastern valleys.",
+   "features": [
+    "Moretonhampstead"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX754861"
+  },
+  {
+   "label": "F19",
+   "title": "Hingston Rock",
+   "summary": "A rocky outcrop on the eastern moor edge with pasture around. A small tor-like feature on farmland.",
+   "features": [
+    "Hingston Rock"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX769858"
+  },
+  {
+   "label": "F20",
+   "title": "Doccombe",
+   "summary": "A tiny hamlet on the lanes east of Moretonhampstead. Peaceful rural square.",
+   "features": [
+    "Doccombe"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX777868"
+  },
+  {
+   "label": "F21",
+   "title": "Heltor Rock",
+   "summary": "A rocky tor on the wooded eastern side, with views across the Teign valley. A small outcrop.",
+   "features": [
+    "Heltor Rock"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX799870"
+  },
+  {
+   "label": "F22",
+   "title": "Bridford",
+   "summary": "A village on the Teign's eastern bank, with a church and carved rood screen. Surrounded by woodland and old mines.",
+   "features": [
+    "Bridford"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX816864"
+  },
+  {
+   "label": "F23",
+   "title": "Weirsmeet",
+   "summary": "A meeting of waters on the lower Teign in a wooded valley. Riverside walking on the park's eastern boundary.",
+   "features": [
+    "Weirsmeet",
+    "River Teign"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX832872"
+  },
+  {
+   "label": "G3",
+   "title": "Lydford Village",
+   "summary": "A historic village with a medieval castle and the church, close to the Lydford Gorge. Once a Saxon town and stannary stronghold on the western edge.",
+   "features": [
+    "Lydford",
+    "Lydford Castle"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX509847"
+  },
+  {
+   "label": "G4",
+   "title": "Black Rock",
+   "summary": "A dark outcrop on the western moor. Rough pasture with scattered rocks.",
+   "features": [
+    "Black Rock"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX533854"
+  },
+  {
+   "label": "G5",
+   "title": "Widgery Cross on Brat Tor",
+   "summary": "A tall granite cross on Brat Tor erected in 1887 to mark Queen Victoria's jubilee. A well-known landmark visible across the west.",
+   "features": [
+    "Widgery Cross",
+    "Brat Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX540856"
+  },
+  {
+   "label": "G6",
+   "title": "Rattlebrook",
+   "summary": "A stream and valley on the western moor, once linked to peat railways. Open moorland.",
+   "features": [
+    "Rattlebrook"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX562841"
+  },
+  {
+   "label": "G7",
+   "title": "The Wilderness",
+   "summary": "A remote, trackless stretch of western moor with few landmarks. A true test of navigation.",
+   "features": [
+    "Wilderness"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX574849"
+  },
+  {
+   "label": "G8",
+   "title": "Black Ridge peat pass",
+   "summary": "A peat pass across the high moor, a drove-style crossing between the western and northern valleys. Remote bog.",
+   "features": [
+    "Black Ridge"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX598859"
+  },
+  {
+   "label": "G9",
+   "title": "Cranmere Pool letterbox",
+   "summary": "The site of the first Dartmoor letterbox, in a bleak peat basin on the northern moor. A traditional pilgrimage for moorland walkers.",
+   "features": [
+    "Cranmere Pool"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX603858"
+  },
+  {
+   "label": "G10",
+   "title": "Great Varracombe",
+   "summary": "A moorland hollow and prehistoric remains on the high ground west of Fernworthy. Windy, open land.",
+   "features": [
+    "Great Varracombe"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX627842"
+  },
+  {
+   "label": "G11",
+   "title": "Teignhead Farm clapper",
+   "summary": "The old clapper bridge near the ruined Teignhead Farm in the upper North Teign valley. A remote crossing.",
+   "features": [
+    "Teignhead Farm",
+    "clapper bridge"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX636844"
+  },
+  {
+   "label": "G12",
+   "title": "Fernworthy Forest",
+   "summary": "A large conifer plantation around Fernworthy Reservoir on the north-eastern moor. Forest paths and the nearby reservoir.",
+   "features": [
+    "Fernworthy Forest"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX646843"
+  },
+  {
+   "label": "G13",
+   "title": "Fernworthy Reservoir (north-east)",
+   "summary": "The north-east end of the reservoir with a dam and car park. Open water, forest and walks.",
+   "features": [
+    "Fernworthy Reservoir"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX671843"
+  },
+  {
+   "label": "G14",
+   "title": "Jurston",
+   "summary": "A farm hamlet near Chagford on lanes below the moor. Granite farm buildings and hedged fields.",
+   "features": [
+    "Jurston"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX696844"
+  },
+  {
+   "label": "G15",
+   "title": "The Watching Place",
+   "summary": "A lonely crossroads on the old moorland road, once a site for gallows and notable in local lore. Remote, atmospheric spot.",
+   "features": [
+    "Watching Place"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX713842"
+  },
+  {
+   "label": "G16",
+   "title": "Hele Cross",
+   "summary": "A wayside cross on the lanes near the moor edge. A small granite landmark.",
+   "features": [
+    "Hele Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX721841"
+  },
+  {
+   "label": "G17",
+   "title": "Bovey Cross",
+   "summary": "A cross on the lanes near North Bovey. A quiet roadside granite marker.",
+   "features": [
+    "Bovey Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX743847"
+  },
+  {
+   "label": "G18",
+   "title": "Brinning",
+   "summary": "A hamlet in farmland near North Bovey. A small pastoral square.",
+   "features": [
+    "Brinning"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX752845"
+  },
+  {
+   "label": "G19",
+   "title": "Wray Barton",
+   "summary": "A farm on the lanes near Moretonhampstead. A pastoral square.",
+   "features": [
+    "Wray Barton"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX770846"
+  },
+  {
+   "label": "G20",
+   "title": "Blackingstone Rock",
+   "summary": "A large granite outcrop with a dramatic rocky top near Moretonhampstead, a tor-like feature above farmland. Wide views.",
+   "features": [
+    "Blackingstone Rock"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX786856"
+  },
+  {
+   "label": "G21",
+   "title": "Kennick Reservoir",
+   "summary": "A small reservoir in a wooded valley on the eastern side. Quiet water surrounded by conifers.",
+   "features": [
+    "Kennick Reservoir"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX805840"
+  },
+  {
+   "label": "G22",
+   "title": "Three Holes",
+   "summary": "A moorland-edge location and cross near the Teign valley. A quiet square.",
+   "features": [
+    "Three Holes"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX817853"
+  },
+  {
+   "label": "G23",
+   "title": "Christow",
+   "summary": "A village on the Teign's eastern side with a church and fields. Near old mines and woodland.",
+   "features": [
+    "Christow"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX836850"
+  },
+  {
+   "label": "H2",
+   "title": "Lydford Gorge",
+   "summary": "A deep wooded gorge carved by the River Lyd, with waterfalls and a pool called the Devil's Cauldron. A National Trust site.",
+   "features": [
+    "Lydford Gorge"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX509845"
+  },
+  {
+   "label": "H3",
+   "title": "Roadside information",
+   "summary": "A roadside spot west of the moor with a view across the Tavy valley. Simple pull-in and notice.",
+   "features": [
+    "roadside"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX518834"
+  },
+  {
+   "label": "H4",
+   "title": "Willsworthy Range",
+   "summary": "The edge of a military firing range on the western moor. Red flags and warnings when in use.",
+   "features": [
+    "Willsworthy Range"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX523833"
+  },
+  {
+   "label": "H5",
+   "title": "Tavy Cleave",
+   "summary": "A rocky gorge cut by the River Tavy among boulders on the western moor. Wild, steep and dramatic.",
+   "features": [
+    "Tavy Cleave",
+    "River Tavy"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX550830"
+  },
+  {
+   "label": "H6",
+   "title": "Watern Oak",
+   "summary": "A boundary tree site on the high western moor. Remote and bleak country.",
+   "features": [
+    "Watern Oak"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX564835"
+  },
+  {
+   "label": "H7",
+   "title": "Amicombe Brook",
+   "summary": "A stream draining the western moor toward the Tavy, in remote boggy ground. Few landmarks.",
+   "features": [
+    "Amicombe Brook"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX575836"
+  },
+  {
+   "label": "H8",
+   "title": "Fur Tor",
+   "summary": "A remote tor with a cairn on the high north-western moor, famed for isolation. Far from any road.",
+   "features": [
+    "Fur Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX588831"
+  },
+  {
+   "label": "H9",
+   "title": "Cut Hill",
+   "summary": "A flat-topped hill of peat near the heads of the Dart and Taw. A rugged and remote summit.",
+   "features": [
+    "Cut Hill"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX599827"
+  },
+  {
+   "label": "H10",
+   "title": "Statt's House peat pass",
+   "summary": "The ruin of a small house beside an old peat track on the high moor. A reminder of past moorland working.",
+   "features": [
+    "Statt's House"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX622824"
+  },
+  {
+   "label": "H11",
+   "title": "Grey Wethers",
+   "summary": "Two Bronze Age stone circles side by side on Sittaford Tor's slope, among tall grass. A famous pair of circles on the northern moor.",
+   "features": [
+    "Grey Wethers"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX638831"
+  },
+  {
+   "label": "H12",
+   "title": "Fernworthy Reservoir (south-west)",
+   "summary": "The south-west side of the reservoir with forest edges and moorland above. Peaceful water views.",
+   "features": [
+    "Fernworthy Reservoir"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX662839"
+  },
+  {
+   "label": "H13",
+   "title": "Hurston Row",
+   "summary": "A prehistoric stone row on the moor near Chagford, with low stones set in a line. Open moorland.",
+   "features": [
+    "Hurston Ridge stone row"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX673824"
+  },
+  {
+   "label": "H14",
+   "title": "East Bovey Head",
+   "summary": "The upland head of the East Bovey river in the open moor. Wet ground and long views.",
+   "features": [
+    "East Bovey Head"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX693828"
+  },
+  {
+   "label": "H15",
+   "title": "West Coombe",
+   "summary": "A moorland valley and farm area near the east side. Heather and bracken.",
+   "features": [
+    "West Coombe"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX709825"
+  },
+  {
+   "label": "H16",
+   "title": "Barramoor",
+   "summary": "A farm and lane location near the eastern moor. Pastoral ground.",
+   "features": [
+    "Barramoor"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX717834"
+  },
+  {
+   "label": "H17",
+   "title": "North Bovey",
+   "summary": "A pretty village with a green and an old oak, set among moorland lanes. Thatched cottages and an old church.",
+   "features": [
+    "North Bovey"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX740839"
+  },
+  {
+   "label": "H18",
+   "title": "Neadon",
+   "summary": "A hamlet in farmland between North Bovey and Manaton. Quiet lanes.",
+   "features": [
+    "Neadon"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX751824"
+  },
+  {
+   "label": "H19",
+   "title": "Sanduck",
+   "summary": "A farm and woodland location east of the moor. Mixed farmland.",
+   "features": [
+    "Sanduck"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX768836"
+  },
+  {
+   "label": "H20",
+   "title": "Elsford",
+   "summary": "A hamlet in the Teign valley's eastern side. A pastoral square.",
+   "features": [
+    "Elsford"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX792829"
+  },
+  {
+   "label": "H21",
+   "title": "Trenchford Reservoir",
+   "summary": "A reservoir on the eastern side of the moor, one of a chain with Kennick and Tottiford. Peaceful water and woods.",
+   "features": [
+    "Trenchford Reservoir"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX805823"
+  },
+  {
+   "label": "H22",
+   "title": "Tottiford Reservoir",
+   "summary": "A reservoir surrounded by woodland on the eastern edge. Water, forest and paths.",
+   "features": [
+    "Tottiford Reservoir"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX812828"
+  },
+  {
+   "label": "H23",
+   "title": "Wheal Exmouth",
+   "summary": "The remains of an old lead and silver mine in the Teign valley on the eastern edge. Ruins in woodland.",
+   "features": [
+    "Wheal Exmouth"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX838831"
+  },
+  {
+   "label": "I1",
+   "title": "North Brentor",
+   "summary": "A village on the western boundary below the volcanic hill with its hilltop church. Lanes lead toward the Tavy valley.",
+   "features": [
+    "North Brentor"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX482813"
+  },
+  {
+   "label": "I2",
+   "title": "Gibbet Hill",
+   "summary": "A hill near Lydford with a name linked to old gallows. Open views toward the western plain.",
+   "features": [
+    "Gibbet Hill"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX504812"
+  },
+  {
+   "label": "I3",
+   "title": "Wheal Betsy",
+   "summary": "The shell of an engine house from a 19th-century lead and silver mine beside the old road. A prominent ruin in open ground.",
+   "features": [
+    "Wheal Betsy"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX510814"
+  },
+  {
+   "label": "I4",
+   "title": "Wheal Jewell Reservoir",
+   "summary": "A small reservoir built for old mining and later water use, on the western edge. Quiet water in rough pasture.",
+   "features": [
+    "Wheal Jewell Reservoir"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX523813"
+  },
+  {
+   "label": "I5",
+   "title": "Cataloo Steps",
+   "summary": "A set of stepping stones across a stream on the western moor. A little crossing in open country.",
+   "features": [
+    "Cataloo Steps"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX540812"
+  },
+  {
+   "label": "I6",
+   "title": "Western Red Lake",
+   "summary": "A streamline and peat tinwork area on the western high moor. Remote ground with old tin workings.",
+   "features": [
+    "Western Red Lake"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX567825"
+  },
+  {
+   "label": "I7",
+   "title": "Waltham Head peat pass",
+   "summary": "A peat track crossing high ground near the Tavy headwaters. Wild, wet moor.",
+   "features": [
+    "Waltham Head"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX578815"
+  },
+  {
+   "label": "I8",
+   "title": "Tavy Hole",
+   "summary": "A hollow near the head of the Tavy on the high moor. Remote, boggy and windswept.",
+   "features": [
+    "Tavy Hole"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX583817"
+  },
+  {
+   "label": "I9",
+   "title": "Cowflop Bottom",
+   "summary": "A grassy bottom and stream on the central moor. Open ground and few paths.",
+   "features": [
+    "Cowflop Bottom"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX615815"
+  },
+  {
+   "label": "I10",
+   "title": "East Dart waterfall",
+   "summary": "A small cascade on the upper East Dart river on the central moor. A pleasant remote spot.",
+   "features": [
+    "East Dart River"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX627810"
+  },
+  {
+   "label": "I11",
+   "title": "The Sheepfold",
+   "summary": "An old stone sheepfold on the central moor, built to gather flocks. Granite walls and the surrounding bog.",
+   "features": [
+    "Sheepfold"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX645808"
+  },
+  {
+   "label": "I12",
+   "title": "Walls-End",
+   "summary": "A moorland spot near Hartland's end with old walls. A quiet, open square.",
+   "features": [
+    "Walls-End"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX656815"
+  },
+  {
+   "label": "I13",
+   "title": "Warren House Inn",
+   "summary": "A remote pub on the high road across the moor, long famed for its fire kept burning for generations. A lone building amid open land.",
+   "features": [
+    "Warren House Inn"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX674809"
+  },
+  {
+   "label": "I14",
+   "title": "The Four Aces",
+   "summary": "A group of tin-working or boundary features on the central moor, with local nicknames. Open ground.",
+   "features": [
+    "Four Aces"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX684813"
+  },
+  {
+   "label": "I15",
+   "title": "Grimspound",
+   "summary": "A late Bronze Age walled enclosure with about twenty-four hut circles on the shoulder of Hameldown. One of the best preserved prehistoric settlements on Dartmoor.",
+   "features": [
+    "Grimspound",
+    "Hameldown"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX701809"
+  },
+  {
+   "label": "I16",
+   "title": "The Heathercombe Fishes",
+   "summary": "Moorland features near Heathercombe on the eastern slope. A quiet area of fields and moor.",
+   "features": [
+    "Heathercombe"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX725808"
+  },
+  {
+   "label": "I17",
+   "title": "Whooping Rock",
+   "summary": "A rock near Manaton with a legend about echoing sounds. A granite curiosity above woodland.",
+   "features": [
+    "Whooping Rock"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX729823"
+  },
+  {
+   "label": "I18",
+   "title": "Manaton",
+   "summary": "A village with a granite church and an upper moorland setting. A base for tors and woods nearby.",
+   "features": [
+    "Manaton"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX750812"
+  },
+  {
+   "label": "I19",
+   "title": "Lustleigh Cleave",
+   "summary": "A wooded valley above Lustleigh with boulders, oaks and moss. A classic steep cleave of the eastern moor.",
+   "features": [
+    "Lustleigh Cleave"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX768811"
+  },
+  {
+   "label": "I20",
+   "title": "Lustleigh Cleave (east)",
+   "summary": "The lower part of the wooded cleave above the village, with paths running through oak woodland and boulder slopes.",
+   "features": [
+    "Lustleigh Cleave"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX785812"
+  },
+  {
+   "label": "I21",
+   "title": "Bullaton Farm",
+   "summary": "A farm on the lanes below Lustleigh. Quiet farmland.",
+   "features": [
+    "Bullaton"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX801821"
+  },
+  {
+   "label": "I22",
+   "title": "Great Rock Mine",
+   "summary": "The remains of an old mine on the eastern side, with ruins in woodland. A dark and wooded square.",
+   "features": [
+    "Great Rock Mine"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX819817"
+  },
+  {
+   "label": "I23",
+   "title": "Canonteign Falls",
+   "summary": "A tall cascade in a wooded valley on the eastern edge, said to be among the highest in England. A waterfall in a private park.",
+   "features": [
+    "Canonteign Falls"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX832824"
+  },
+  {
+   "label": "J1",
+   "title": "Brent Tor",
+   "summary": "A volcanic hill topped by a small church on the western edge of the moor, a landmark visible for miles. The church is one of the smallest in use in England.",
+   "features": [
+    "Brent Tor",
+    "Church of St Michael de Rupe"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX470805"
+  },
+  {
+   "label": "J2",
+   "title": "Gorse",
+   "summary": "A gorse and rough pasture area west of the moor. Open land near the Tavy.",
+   "features": [
+    "Gorse"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX495800"
+  },
+  {
+   "label": "J3",
+   "title": "The Elephant's Nest",
+   "summary": "A pub and lane location near Horndon. A friendly inn on the western edge.",
+   "features": [
+    "Elephant's Nest"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX517800"
+  },
+  {
+   "label": "J4",
+   "title": "Hill Bridge",
+   "summary": "A bridge crossing a stream near the western edge. Lanes and fields.",
+   "features": [
+    "Hill Bridge"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX532803"
+  },
+  {
+   "label": "J5",
+   "title": "Bagga Tor",
+   "summary": "A tor on the western moor with granite stacks and views over the Tavy valley. Rough pasture surrounds it.",
+   "features": [
+    "Bagga Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX548805"
+  },
+  {
+   "label": "J6",
+   "title": "Limsboro' Cairn",
+   "summary": "A prehistoric cairn on the western moor. A grassy mound in open land.",
+   "features": [
+    "Limsboro Cairn"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX566805"
+  },
+  {
+   "label": "J7",
+   "title": "Upper Walkham valley",
+   "summary": "The upper valley of the Walkham on the western moor, with a stream and old workings. Quiet remote land.",
+   "features": [
+    "River Walkham"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX572806"
+  },
+  {
+   "label": "J8",
+   "title": "Beardown Man",
+   "summary": "A tall standing stone on the high moor near the Dart headwaters, a prehistoric menhir in bleak country. Easily visible in clear weather.",
+   "features": [
+    "Beardown Man"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX597797"
+  },
+  {
+   "label": "J9",
+   "title": "Brown's House",
+   "summary": "The ruin of a moorland house on the central moor near Rowter. A little shelter in peaty ground.",
+   "features": [
+    "Brown's House"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX615798"
+  },
+  {
+   "label": "J10",
+   "title": "Rowter Moor",
+   "summary": "Open moor near the central plateau. Large views and few paths.",
+   "features": [
+    "Rowter Moor"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX623799"
+  },
+  {
+   "label": "J11",
+   "title": "William Donaghy",
+   "summary": "A memorial stone or reference on the central moor. A quiet moorland place.",
+   "features": [
+    "William Donaghy memorial"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX640800"
+  },
+  {
+   "label": "J12",
+   "title": "Merripit Hill",
+   "summary": "A heathery hill near Postbridge with old tin works. Moorland path ground.",
+   "features": [
+    "Merripit Hill"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX658803"
+  },
+  {
+   "label": "J13",
+   "title": "Golden Dagger Mine",
+   "summary": "The remains of a tin mine near Postbridge, with workings and a ruined mill. Industrial history in the open moor.",
+   "features": [
+    "Golden Dagger Mine"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX685800"
+  },
+  {
+   "label": "J14",
+   "title": "The Legend of Chaw Gully",
+   "summary": "A rocky gully and old tin workings on the eastern side of the central moor. A local legend site.",
+   "features": [
+    "Chaw Gully"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX687808"
+  },
+  {
+   "label": "J15",
+   "title": "Hamel Down",
+   "summary": "A long open ridge running through the moor east of Postbridge, with cairns and old crosses. Wide views in all directions.",
+   "features": [
+    "Hamel Down"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX708804"
+  },
+  {
+   "label": "J16",
+   "title": "Jay's Grave",
+   "summary": "A lonely roadside grave on the moor, always decorated with fresh flowers. A well-known site of local folklore.",
+   "features": [
+    "Jay's Grave"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX732799"
+  },
+  {
+   "label": "J17",
+   "title": "Bowerman's Nose",
+   "summary": "A stack of granite blocks forming a human-like profile on Hayne Down, with a folk legend. One of the best-known tors in the east.",
+   "features": [
+    "Bowerman's Nose"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX742804"
+  },
+  {
+   "label": "J18",
+   "title": "Becka Falls",
+   "summary": "A woodland stream cascading over boulders in a steep valley near Manaton. A popular wooded waterfall.",
+   "features": [
+    "Becka Falls"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX760800"
+  },
+  {
+   "label": "J19",
+   "title": "Trendlebere Down",
+   "summary": "An open heathland down above Lustleigh with gorse and heather. Views toward Haytor.",
+   "features": [
+    "Trendlebere Down"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX773794"
+  },
+  {
+   "label": "J20",
+   "title": "Hisley Bridge",
+   "summary": "A bridge over the Bovey in a wooded valley. A short riverside path.",
+   "features": [
+    "Hisley Bridge"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX780800"
+  },
+  {
+   "label": "K2",
+   "title": "Ferns",
+   "summary": "A hamlet on the lanes west of the moor. Small fields and lanes.",
+   "features": [
+    "Ferns"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX490777"
+  },
+  {
+   "label": "K3",
+   "title": "Mary Tavy",
+   "summary": "A village on the western edge with a church and old mine heritage. Close to the Tavy and the moor.",
+   "features": [
+    "Mary Tavy"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX509787"
+  },
+  {
+   "label": "K4",
+   "title": "Stephen's Grave",
+   "summary": "A lonely grave beside a track on the western moor, said to be a suicide's burial. A wild memorial on open ground.",
+   "features": [
+    "Stephen's Grave"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX536781"
+  },
+  {
+   "label": "K5",
+   "title": "The Langstone",
+   "summary": "A single standing stone on the western moor. A prehistoric menhir in open country.",
+   "features": [
+    "Langstone"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX550787"
+  },
+  {
+   "label": "K6",
+   "title": "Langstone Moor",
+   "summary": "A moorland expanse with stone rows and cairns near Langstone. Open heathland.",
+   "features": [
+    "Langstone Moor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX556779"
+  },
+  {
+   "label": "K7",
+   "title": "Two Tracks",
+   "summary": "A crossing of two old tracks on the western moor. A simple moor junction.",
+   "features": [
+    "Two Tracks"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX580790"
+  },
+  {
+   "label": "K8",
+   "title": "Travellers' Ford",
+   "summary": "A ford on the moor where tracks cross a stream. A little crossing point.",
+   "features": [
+    "Travellers' Ford"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX592785"
+  },
+  {
+   "label": "K9",
+   "title": "Crow Tor",
+   "summary": "A granite tor on the high moor with stacked boulders and wide views. A classic Dartmoor outcrop.",
+   "features": [
+    "Crow Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX606788"
+  },
+  {
+   "label": "K10",
+   "title": "Higher White Tor",
+   "summary": "A high tor on the central moor with a ring of old stones and a view toward Wistman's Wood. Windswept ground.",
+   "features": [
+    "Higher White Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX620785"
+  },
+  {
+   "label": "K11",
+   "title": "The Hairy Hands",
+   "summary": "A stretch of road on the central moor linked to a famous 20th-century legend of phantom hands seizing vehicles' steering. An eerie story attached to a lonely road.",
+   "features": [
+    "Hairy Hands legend"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX640781"
+  },
+  {
+   "label": "K12",
+   "title": "Postbridge",
+   "summary": "A moorland village known for its medieval clapper bridge, made of huge granite slabs crossing the East Dart. A visitor centre and many paths start here.",
+   "features": [
+    "Postbridge",
+    "clapper bridge"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX648789"
+  },
+  {
+   "label": "K13",
+   "title": "Ephraim's Pinch",
+   "summary": "A steep part of a lane on the moor edge. A local name for a hill.",
+   "features": [
+    "Ephraim's Pinch"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX677785"
+  },
+  {
+   "label": "K14",
+   "title": "Challacombe",
+   "summary": "A moorland hamlet with old tin works and field systems below Hameldown. A quiet area with prehistoric traces.",
+   "features": [
+    "Challacombe"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX693792"
+  },
+  {
+   "label": "K15",
+   "title": "Hameldown Beacon",
+   "summary": "A cairn and viewpoint on the long ridge of Hameldown, a high point with wide views. Windy, open moor.",
+   "features": [
+    "Hameldown Beacon"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX706792"
+  },
+  {
+   "label": "K16",
+   "title": "Miolstone",
+   "summary": "A moorland and lane location with a local stone name. A quiet area of farmland.",
+   "features": [
+    "Miolstone"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX722779"
+  },
+  {
+   "label": "K17",
+   "title": "Hound Tor",
+   "summary": "A craggy granite tor above the remains of a deserted medieval village, with foundations of longhouses nearby. Popular and atmospheric.",
+   "features": [
+    "Hound Tor",
+    "medieval village"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX743790"
+  },
+  {
+   "label": "K18",
+   "title": "Haytor granite tramway",
+   "summary": "The route of a 19th-century horse-drawn tramway whose rails are cut from granite blocks, carrying stone from the Haytor quarries. A unique industrial remnant.",
+   "features": [
+    "Haytor granite tramway"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX758778"
+  },
+  {
+   "label": "K19",
+   "title": "Bound stones on Haytor Down",
+   "summary": "Boundary markers on Haytor Down with initials of old estates. Open down with grazing ponies.",
+   "features": [
+    "Haytor Down"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX764786"
+  },
+  {
+   "label": "K20",
+   "title": "Yarner Wood",
+   "summary": "A nature reserve of ancient oak woodland with rare birds and lichens. Trails through mossy boulders and hanging oaks.",
+   "features": [
+    "Yarner Wood"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX789788"
+  },
+  {
+   "label": "K21",
+   "title": "Parke",
+   "summary": "The grounds of Parke, an estate on the eastern edge near Bovey Tracey, with parkland and woods. A bonus square for leap years.",
+   "features": [
+    "Parke"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": true,
+   "site_ref": "SX806786"
+  },
+  {
+   "label": "L2",
+   "title": "Wilminstone",
+   "summary": "A hamlet and fields on the western boundary near Tavistock, where hedgerow flowers and old lanes mark the edge of the park.",
+   "features": [
+    "Wilminstone"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX495752"
+  },
+  {
+   "label": "L3",
+   "title": "Headlands Farm Cross",
+   "summary": "A wayside cross and farm on the lanes near Peter Tavy. A granite marker beside the road.",
+   "features": [
+    "Headlands Farm Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX516762"
+  },
+  {
+   "label": "L4",
+   "title": "Cox Tor",
+   "summary": "A tor above Tavistock with granite outcrops and views across Cornwall. A classic western outlier.",
+   "features": [
+    "Cox Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX531762"
+  },
+  {
+   "label": "L5",
+   "title": "Great Staple Tor",
+   "summary": "A group of tall rock stacks on a ridge above the Walkham, among the most dramatic tor outcrops in the west. Wide views.",
+   "features": [
+    "Great Staple Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX542760"
+  },
+  {
+   "label": "L6",
+   "title": "Great Mis Tor",
+   "summary": "A large tor with a rock basin called the Logan Stone, standing on a broad ridge above the Walkham. A landmark on the western moor.",
+   "features": [
+    "Great Mis Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX562770"
+  },
+  {
+   "label": "L7",
+   "title": "Black Dunghill",
+   "summary": "A boggy and open area on the moor north of Princetown. Rough pasture.",
+   "features": [
+    "Black Dunghill"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX581774"
+  },
+  {
+   "label": "L8",
+   "title": "Holming Beam",
+   "summary": "A rocky place on the moor near Princetown with a local name. Open heath.",
+   "features": [
+    "Holming Beam"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX589773"
+  },
+  {
+   "label": "L9",
+   "title": "Wistman's Wood",
+   "summary": "A tiny ancient wood of stunted oaks growing among moss-covered granite boulders above the West Dart. One of the highest oak woods in Britain.",
+   "features": [
+    "Wistman's Wood"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX612773"
+  },
+  {
+   "label": "L10",
+   "title": "Powder Mills",
+   "summary": "The remains of an early 19th-century gunpowder works beside the Cherry Brook, with ruins and a chimney. A fascinating industrial site in the middle of the moor.",
+   "features": [
+    "Powder Mills"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX628774"
+  },
+  {
+   "label": "L11",
+   "title": "Bellever Tor",
+   "summary": "A tor on the moor above Postbridge with a wide-ranging view and nearby woodland. A short walk up from the forest.",
+   "features": [
+    "Bellever Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX645764"
+  },
+  {
+   "label": "L12",
+   "title": "Bellever Bridge",
+   "summary": "A bridge over the East Dart near Bellever Forest. A riverside spot with forest trails.",
+   "features": [
+    "Bellever Bridge"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX658773"
+  },
+  {
+   "label": "L13",
+   "title": "New Walls for Old near Cator",
+   "summary": "A moorland-edge place near Cator with walls and fields. A hamlet area on the moor edge.",
+   "features": [
+    "Cator"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX681763"
+  },
+  {
+   "label": "L14",
+   "title": "Lower Cator Bridge",
+   "summary": "A small bridge crossing a stream near Cator. A short stretch of lane.",
+   "features": [
+    "Lower Cator Bridge"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX690764"
+  },
+  {
+   "label": "L15",
+   "title": "Langworthy",
+   "summary": "A farm hamlet on lanes near Widecombe. A pastoral square.",
+   "features": [
+    "Langworthy"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX702771"
+  },
+  {
+   "label": "L16",
+   "title": "Southcombe Cross",
+   "summary": "A wayside cross in the lanes near Widecombe. A quiet granite marker.",
+   "features": [
+    "Southcombe Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX716765"
+  },
+  {
+   "label": "L17",
+   "title": "Hemsworthy Gate",
+   "summary": "A gate onto the open moor on the Haytor road. Open common land with ponies.",
+   "features": [
+    "Hemsworthy Gate"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX742761"
+  },
+  {
+   "label": "L18",
+   "title": "Haytor main quarry",
+   "summary": "A huge disused granite quarry beside Haytor Rocks, source of stone used in London Bridge. Water-filled pits and old tramway tracks.",
+   "features": [
+    "Haytor Quarry"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX760774"
+  },
+  {
+   "label": "L19",
+   "title": "Haytor Vale",
+   "summary": "A village at the foot of Haytor with old quarrymen's cottages. A base for the rocks and tramway.",
+   "features": [
+    "Haytor Vale"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX772772"
+  },
+  {
+   "label": "L20",
+   "title": "Ilsington",
+   "summary": "A village on the eastern edge with a large church and nearby moorland. Lanes toward Haytor and Bickington.",
+   "features": [
+    "Ilsington"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX785762"
+  },
+  {
+   "label": "L21",
+   "title": "Brimley",
+   "summary": "A hamlet on the eastern moor boundary. A small quiet square.",
+   "features": [
+    "Brimley"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX800770"
+  },
+  {
+   "label": "M3",
+   "title": "Guide Stones",
+   "summary": "Old guide stones at a road junction on the western moor. A modest roadside curiosity.",
+   "features": [
+    "Guide Stones"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX512752"
+  },
+  {
+   "label": "M4",
+   "title": "Wheelwright's Stone",
+   "summary": "A roadside stone near Merrivale with a local name. Open moor near the road.",
+   "features": [
+    "Wheelwright's Stone"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX536748"
+  },
+  {
+   "label": "M5",
+   "title": "Sett makers' bankers",
+   "summary": "Granite working floors where setts were shaped, beside the Merrivale quarries. Remains of the working yards.",
+   "features": [
+    "Sett makers' bankers"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX542753"
+  },
+  {
+   "label": "M6",
+   "title": "Merrivale antiquities",
+   "summary": "A concentration of prehistoric monuments: double stone rows, a stone circle, cairns and standing stones. One of the finest ritual landscapes on the moor.",
+   "features": [
+    "Merrivale stone rows"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX555747"
+  },
+  {
+   "label": "M7",
+   "title": "Fice's Well",
+   "summary": "A spring and stone well at the edge of the moor. A small historic water source.",
+   "features": [
+    "Fice's Well"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX577759"
+  },
+  {
+   "label": "M8",
+   "title": "Leat meet",
+   "summary": "A junction of leats in the moor near Princetown, channels carrying water across the hills. Man-made waterways.",
+   "features": [
+    "Devonport Leat"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX598753"
+  },
+  {
+   "label": "M9",
+   "title": "Three Bridges",
+   "summary": "A group of small bridges near Princetown on the moor road. A stream crossing.",
+   "features": [
+    "Three Bridges"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX602753"
+  },
+  {
+   "label": "M10",
+   "title": "Crockern Tor",
+   "summary": "The meeting place of the old Stannary Parliament, a tor with a rock seat among open moor. A site of tinner law.",
+   "features": [
+    "Crockern Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX616757"
+  },
+  {
+   "label": "M11",
+   "title": "Dunnabridge Pound",
+   "summary": "A large circular stone enclosure once used to hold stray animals. A walled pound in open moor.",
+   "features": [
+    "Dunnabridge Pound"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX646746"
+  },
+  {
+   "label": "M12",
+   "title": "Winford Steps",
+   "summary": "A set of stepping stones across a stream. A little crossing.",
+   "features": [
+    "Winford"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX662757"
+  },
+  {
+   "label": "M13",
+   "title": "Sherwell",
+   "summary": "A hamlet and farm on lanes near Dartmeet. Granite buildings and hedges.",
+   "features": [
+    "Sherwell"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX679749"
+  },
+  {
+   "label": "M14",
+   "title": "Shallowford",
+   "summary": "A ford and small settlement on the lanes. Fields and woodland.",
+   "features": [
+    "Shallowford"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX692755"
+  },
+  {
+   "label": "M15",
+   "title": "Jordan",
+   "summary": "A hamlet near Widecombe on lanes with thatched cottages. Quiet fields.",
+   "features": [
+    "Jordan"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX701751"
+  },
+  {
+   "label": "M16",
+   "title": "Dunstone",
+   "summary": "A small hamlet near Widecombe. A pastoral square.",
+   "features": [
+    "Dunstone"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX716768"
+  },
+  {
+   "label": "M17",
+   "title": "Blackslade Manor",
+   "summary": "A manor on the lanes below Rippon Tor. Old estate land.",
+   "features": [
+    "Blackslade"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX740756"
+  },
+  {
+   "label": "M18",
+   "title": "Rippon Tor",
+   "summary": "A tor with a long ridge and views over the south-east, with a boundary stone nearby. Open heath.",
+   "features": [
+    "Rippon Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX746756"
+  },
+  {
+   "label": "M19",
+   "title": "Bagtor Mill",
+   "summary": "A restored mill beside a stream near Ilsington. A little riverside history.",
+   "features": [
+    "Bagtor Mill"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX768755"
+  },
+  {
+   "label": "M20",
+   "title": "Five Cross",
+   "summary": "A crossroads on the eastern boundary lanes. A simple junction.",
+   "features": [
+    "Five Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX782749"
+  },
+  {
+   "label": "M21",
+   "title": "Look and Weep",
+   "summary": "A viewpoint on the eastern edge with a local name. A hillside place.",
+   "features": [
+    "Look and Weep"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX808757"
+  },
+  {
+   "label": "N2",
+   "title": "Pixie's Cross",
+   "summary": "A wayside cross on the western lanes. A granite marker in fields.",
+   "features": [
+    "Pixie's Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX501736"
+  },
+  {
+   "label": "N3",
+   "title": "Whitchurch Down",
+   "summary": "A common near Tavistock with open grass and golf. A broad down on the western edge.",
+   "features": [
+    "Whitchurch Down"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX509742"
+  },
+  {
+   "label": "N4",
+   "title": "Windy Post",
+   "summary": "A granite cross at a windswept junction on the western moor edge. Open ground and old roads.",
+   "features": [
+    "Windy Post"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX534743"
+  },
+  {
+   "label": "N5",
+   "title": "Vixen Tor",
+   "summary": "A huge rock on the western edge, the highest single outcrop on Dartmoor, associated with local witch tales. Sheer rock faces and wide views.",
+   "features": [
+    "Vixen Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX542743"
+  },
+  {
+   "label": "N6",
+   "title": "Swell Tor quarry leftovers",
+   "summary": "Abandoned granite workings and stone left behind beside Swell Tor. A rocky industrial remnant.",
+   "features": [
+    "Swell Tor Quarry"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX567733"
+  },
+  {
+   "label": "N7",
+   "title": "Devil's Elbow",
+   "summary": "A sharp bend on the road near Princetown with a name from local lore. A roadside spot.",
+   "features": [
+    "Devil's Elbow"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX581729"
+  },
+  {
+   "label": "N8",
+   "title": "Ockery Bridge",
+   "summary": "A bridge over the West Dart near Two Bridges. A short wooded riverside walk.",
+   "features": [
+    "Ockery Bridge"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX595742"
+  },
+  {
+   "label": "N9",
+   "title": "The Crock of Gold",
+   "summary": "A moorland spot on the central plateau named for a local tale. Open moor.",
+   "features": [
+    "Crock of Gold"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX614731"
+  },
+  {
+   "label": "N10",
+   "title": "Prince Hall Bridge",
+   "summary": "A bridge on the lane near Prince Hall, over the West Dart. A pleasant river crossing.",
+   "features": [
+    "Prince Hall Bridge"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX626738"
+  },
+  {
+   "label": "N11",
+   "title": "Gobbet Mine",
+   "summary": "Remains of a small tin mine near the East Dart. A ruin in the heather.",
+   "features": [
+    "Gobbet Mine"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX647727"
+  },
+  {
+   "label": "N12",
+   "title": "Jolly Lane Cot",
+   "summary": "A small cottage by the road near Dartmeet. A rural lane.",
+   "features": [
+    "Jolly Lane Cot"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX656727"
+  },
+  {
+   "label": "N13",
+   "title": "The Coffin Stone",
+   "summary": "A granite block near Dartmeet where coffins were rested on the way to church. A historic wayside stone.",
+   "features": [
+    "Coffin Stone"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX677733"
+  },
+  {
+   "label": "N14",
+   "title": "The Money Pit",
+   "summary": "A moorland hollow near Dartmeet with a local name. A quiet spot.",
+   "features": [
+    "Money Pit"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX682738"
+  },
+  {
+   "label": "N15",
+   "title": "Ponsworthy",
+   "summary": "A tiny village with a thatched cottage and a stream, near Widecombe. A picturesque corner of moorland valley.",
+   "features": [
+    "Ponsworthy"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX700737"
+  },
+  {
+   "label": "N16",
+   "title": "Buckland in the Moor",
+   "summary": "A thatched village with a clock face that spells out words on its church tower. Lanes lead to the moor above.",
+   "features": [
+    "Buckland in the Moor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX721731"
+  },
+  {
+   "label": "N17",
+   "title": "Buckland Beacon",
+   "summary": "A hilltop with a cliff and two stone tablets carved with the Ten Commandments in 1928. A wide view.",
+   "features": [
+    "Buckland Beacon"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX734731"
+  },
+  {
+   "label": "N18",
+   "title": "Rippon Tor rifle range",
+   "summary": "The old range at the base of Rippon Tor, with a few traces of the military use. A hillside spot.",
+   "features": [
+    "Rippon Tor range"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX750738"
+  },
+  {
+   "label": "N19",
+   "title": "Sigford",
+   "summary": "A hamlet near Ilsington with lanes and farms. Flowers in the hedges.",
+   "features": [
+    "Sigford"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX777739"
+  },
+  {
+   "label": "N20",
+   "title": "Ramshorn Down",
+   "summary": "A down on the eastern edge near Ilsington with views. Gentle upland.",
+   "features": [
+    "Ramshorn Down"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX792739"
+  },
+  {
+   "label": "O2",
+   "title": "Grenofen Tunnel",
+   "summary": "The portal of a disused railway tunnel near Tavistock. A wooded cutting and tunnel.",
+   "features": [
+    "Grenofen Tunnel"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX493716"
+  },
+  {
+   "label": "O3",
+   "title": "Plaster Down",
+   "summary": "An open down on the western boundary with grass and gorse. A wide upland view.",
+   "features": [
+    "Plaster Down"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX516723"
+  },
+  {
+   "label": "O4",
+   "title": "Sampford Spiney",
+   "summary": "A tiny village with a church and old houses near the western edge. Quiet and compact.",
+   "features": [
+    "Sampford Spiney"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX534724"
+  },
+  {
+   "label": "O5",
+   "title": "Ward Bridge",
+   "summary": "A bridge over the Walkham below the moor. A woodland river crossing.",
+   "features": [
+    "Ward Bridge"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX542720"
+  },
+  {
+   "label": "O6",
+   "title": "Princetown railway",
+   "summary": "The old railway line that reached Princetown, with remains of the station and trackbed. A railway heritage trail.",
+   "features": [
+    "Princetown railway"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX553718"
+  },
+  {
+   "label": "O7",
+   "title": "Black Tor Falls",
+   "summary": "A waterfall on the Meavy near Burrator on the south-western moor. A small cascade among rocks.",
+   "features": [
+    "Black Tor Falls"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX575716"
+  },
+  {
+   "label": "O8",
+   "title": "South Hessary Tor",
+   "summary": "A tor on the moor south of Princetown with a boundary stone and a view over the prison. A good lookout.",
+   "features": [
+    "South Hessary Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX597723"
+  },
+  {
+   "label": "O9",
+   "title": "Devonport Leat near Peat Cott",
+   "summary": "A section of the leat that carried water to Plymouth, running across the moor. A neat channel in the heather.",
+   "features": [
+    "Devonport Leat"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX610718"
+  },
+  {
+   "label": "O10",
+   "title": "Swincombe Reservoir",
+   "summary": "A small reservoir on the Swincombe river. Quiet upland water.",
+   "features": [
+    "Swincombe Reservoir"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX632718"
+  },
+  {
+   "label": "O11",
+   "title": "John Bishop and Dolly Trebble",
+   "summary": "Names of moorland legends near the East Dart. A remote area.",
+   "features": [
+    "John Bishop",
+    "Dolly Trebble"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX641725"
+  },
+  {
+   "label": "O12",
+   "title": "Beara House and the mill",
+   "summary": "An old house and mill by the Dart near Dartmeet. Wooded river scenery.",
+   "features": [
+    "Beara House"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX662723"
+  },
+  {
+   "label": "O13",
+   "title": "Hangman's Pit",
+   "summary": "A hollow in the moor with a grim name. Remote heathland.",
+   "features": [
+    "Hangman's Pit"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX672715"
+  },
+  {
+   "label": "O14",
+   "title": "Jan Coo of Rowbrook Farm",
+   "summary": "A local ghost story of a voice calling 'Jan Coo' near a moorland farm. A place of folklore.",
+   "features": [
+    "Rowbrook Farm"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX684725"
+  },
+  {
+   "label": "O15",
+   "title": "Higher Uppacott",
+   "summary": "A rare medieval longhouse near Poundsgate, with shippon and house under one roof. A preserved farm.",
+   "features": [
+    "Higher Uppacott"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX702728"
+  },
+  {
+   "label": "O16",
+   "title": "Buckland Bridge",
+   "summary": "A bridge over the Webburn in the wooded valley near Buckland. A pretty crossing.",
+   "features": [
+    "Buckland Bridge"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX719719"
+  },
+  {
+   "label": "O17",
+   "title": "Welstor Cross",
+   "summary": "A cross on the road near Welstor. A granite marker in the lanes.",
+   "features": [
+    "Welstor Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX739721"
+  },
+  {
+   "label": "O18",
+   "title": "Belford Mill",
+   "summary": "A restored mill on the lanes near Ashburton. Old stonework by a stream.",
+   "features": [
+    "Belford Mill"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX754715"
+  },
+  {
+   "label": "O19",
+   "title": "Owlacombe Cross",
+   "summary": "A cross in lanes near Ashburton. A wayside marker.",
+   "features": [
+    "Owlacombe Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX765722"
+  },
+  {
+   "label": "O20",
+   "title": "Hook's Cross",
+   "summary": "A junction cross in the lanes on the eastern edge. A simple granite marker.",
+   "features": [
+    "Hook's Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX779726"
+  },
+  {
+   "label": "P1",
+   "title": "Double Waters",
+   "summary": "The confluence of the Tavy and Walkham rivers in a wooded valley on the south-western edge. A bonus square on the river meeting.",
+   "features": [
+    "Double Waters",
+    "River Tavy",
+    "River Walkham"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": true,
+   "site_ref": "SX476699"
+  },
+  {
+   "label": "P2",
+   "title": "Magpie Viaduct",
+   "summary": "A disused railway viaduct near Horrabridge with tall arches crossing the Walkham valley. A fine piece of railway engineering.",
+   "features": [
+    "Magpie Viaduct"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX504701"
+  },
+  {
+   "label": "P3",
+   "title": "Horrabridge",
+   "summary": "A village with an old bridge over the Walkham. A small gateway on the western side.",
+   "features": [
+    "Horrabridge"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX513699"
+  },
+  {
+   "label": "P4",
+   "title": "Huckworthy Bridge",
+   "summary": "A medieval bridge over the Walkham on the moor's edge. A narrow stone arch.",
+   "features": [
+    "Huckworthy Bridge"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX531705"
+  },
+  {
+   "label": "P5",
+   "title": "Walkhampton Church House",
+   "summary": "An old building beside the church in the village of Walkhampton. A historic village centre.",
+   "features": [
+    "Walkhampton Church House"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX537702"
+  },
+  {
+   "label": "P6",
+   "title": "Leather Tor",
+   "summary": "A tor above Burrator Reservoir with rocks and open heath. A moorland edge viewpoint.",
+   "features": [
+    "Leather Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX565698"
+  },
+  {
+   "label": "P7",
+   "title": "Crazywell Pool",
+   "summary": "A circular pool on the moor, a flooded mine-working with legend that it is bottomless. A strange round water body.",
+   "features": [
+    "Crazywell Pool"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX582704"
+  },
+  {
+   "label": "P8",
+   "title": "Cramber Pool",
+   "summary": "A small pool and stream near Crazywell on the south-western moor. A bit of wet ground.",
+   "features": [
+    "Cramber Pool"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX589711"
+  },
+  {
+   "label": "P9",
+   "title": "Nun's Cross",
+   "summary": "A tall medieval granite cross on the high moor marking the old Abbots' Way across the moor. A lonely, well-known landmark.",
+   "features": [
+    "Nun's Cross"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX605699"
+  },
+  {
+   "label": "P10",
+   "title": "Childe's Tomb",
+   "summary": "A granite cross on the edge of Fox Tor Mires, said to cover the grave of a hunter who died in a blizzard. A famous Dartmoor legend.",
+   "features": [
+    "Childe's Tomb"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX626703"
+  },
+  {
+   "label": "P11",
+   "title": "Ter Hill",
+   "summary": "A hill on the southern moor with old tin works and bog. A quiet summit.",
+   "features": [
+    "Ter Hill"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX642706"
+  },
+  {
+   "label": "P12",
+   "title": "Hooten Wheals",
+   "summary": "The remains of an old mine in the southern moor with spoil heaps. A little industrial relic.",
+   "features": [
+    "Hooten Wheals"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX656707"
+  },
+  {
+   "label": "P13",
+   "title": "Horn's Cross",
+   "summary": "A hamlet and cross on the lanes near the Dart. A quiet spot.",
+   "features": [
+    "Horn's Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX669711"
+  },
+  {
+   "label": "P14",
+   "title": "Venford Reservoir",
+   "summary": "A reservoir in the woods above Holne with paths along its edge. A calm piece of water.",
+   "features": [
+    "Venford Reservoir"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX686712"
+  },
+  {
+   "label": "P15",
+   "title": "Deeper Marsh",
+   "summary": "A marshy spot on the southern slopes of the moor. A name for wet ground.",
+   "features": [
+    "Deeper Marsh"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX714712"
+  },
+  {
+   "label": "P16",
+   "title": "Holne Bridge",
+   "summary": "A medieval bridge over the Dart near Holne. A scenic river crossing.",
+   "features": [
+    "Holne Bridge"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX730705"
+  },
+  {
+   "label": "P17",
+   "title": "River Dart Country Park",
+   "summary": "A leisure park by the Dart with lakes and woods. A family site near Holne.",
+   "features": [
+    "River Dart Country Park"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX733702"
+  },
+  {
+   "label": "P18",
+   "title": "Ashburton",
+   "summary": "A stannary market town on the south-eastern edge of the moor, with a historic centre and old tin trade. A gateway town.",
+   "features": [
+    "Ashburton"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX756699"
+  },
+  {
+   "label": "P19",
+   "title": "Linhay Hill Quarry",
+   "summary": "A limestone quarry on the edge near Ashburton. A large working or old quarry.",
+   "features": [
+    "Linhay Hill Quarry"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX770710"
+  },
+  {
+   "label": "Q3",
+   "title": "Harrowbeer Down",
+   "summary": "A down near Yelverton with the remains of a wartime airfield. Open grass and ponies.",
+   "features": [
+    "Harrowbeer"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX508686"
+  },
+  {
+   "label": "Q4",
+   "title": "Walkhampton",
+   "summary": "A village on the south-western moor edge with an old church. Lanes lead to Burrator.",
+   "features": [
+    "Walkhampton"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX532698"
+  },
+  {
+   "label": "Q5",
+   "title": "Burrator Dam",
+   "summary": "The curved granite dam of Burrator Reservoir, with views along the water. A popular lake and woodland spot.",
+   "features": [
+    "Burrator Reservoir"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX551680"
+  },
+  {
+   "label": "Q6",
+   "title": "Norsworthy blowing house",
+   "summary": "The ruins of a tin smelting house near Burrator. Granite remains by a stream.",
+   "features": [
+    "Norsworthy Blowing House"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX568696"
+  },
+  {
+   "label": "Q7",
+   "title": "Cuckoo Rock",
+   "summary": "A tor-like outcrop near Burrator. A small rock on open moorland.",
+   "features": [
+    "Cuckoo Rock"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX585687"
+  },
+  {
+   "label": "Q8",
+   "title": "Hingston Hill",
+   "summary": "A moorland hill with prehistoric remains including stone rows. Open heath above Burrator.",
+   "features": [
+    "Hingston Hill"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX587693"
+  },
+  {
+   "label": "Q9",
+   "title": "Plym Ford",
+   "summary": "A ford across the Plym on the southern moor, in wild ground. A remote crossing.",
+   "features": [
+    "Plym Ford"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX610684"
+  },
+  {
+   "label": "Q10",
+   "title": "Cater's Beam",
+   "summary": "A moorland feature on the southern slope. Open ground.",
+   "features": [
+    "Cater's Beam"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX628690"
+  },
+  {
+   "label": "Q11",
+   "title": "Nakers Hill",
+   "summary": "A hill on the southern moor near the Abbots' Way. Heather and open grass.",
+   "features": [
+    "Nakers Hill"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX640690"
+  },
+  {
+   "label": "Q12",
+   "title": "Aune Head",
+   "summary": "The source of the River Avon on the southern moor, in boggy ground. A remote basin.",
+   "features": [
+    "Aune Head"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX650695"
+  },
+  {
+   "label": "Q13",
+   "title": "Snowdon",
+   "summary": "A hill with a bright name on the southern moor. Heather ridge.",
+   "features": [
+    "Snowdon"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX668683"
+  },
+  {
+   "label": "Q14",
+   "title": "Michelcombe",
+   "summary": "A hamlet near Holne with old farms. Quiet lanes.",
+   "features": [
+    "Michelcombe"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX697689"
+  },
+  {
+   "label": "Q15",
+   "title": "Holne Bridge",
+   "summary": "A bridge crossing the Dart below Holne, with riverside walks. A short walk.",
+   "features": [
+    "Holne Bridge"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX706695"
+  },
+  {
+   "label": "Q16",
+   "title": "Hembury Castle",
+   "summary": "An Iron Age hillfort above the Dart with earthworks in woodland. A wooded ridge.",
+   "features": [
+    "Hembury Castle"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX725684"
+  },
+  {
+   "label": "Q17",
+   "title": "Summerhill Lane",
+   "summary": "A lane on the south-eastern boundary. Hedges and quiet fields.",
+   "features": [
+    "Summerhill Lane"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX743694"
+  },
+  {
+   "label": "R4",
+   "title": "Roborough Down",
+   "summary": "A down near Yelverton on the western edge with grass and old airfield remains. Wide open turf.",
+   "features": [
+    "Roborough Down"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX516671"
+  },
+  {
+   "label": "R5",
+   "title": "The Meavy Oak",
+   "summary": "An ancient oak on the green of Meavy village, centuries old. A famous tree.",
+   "features": [
+    "Meavy Oak"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX540672"
+  },
+  {
+   "label": "R6",
+   "title": "Sheepstor village",
+   "summary": "A tiny moorland village with a church beside Burrator Reservoir. The Brooke family is buried here.",
+   "features": [
+    "Sheepstor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX560676"
+  },
+  {
+   "label": "R7",
+   "title": "Yellowmead circles",
+   "summary": "Stone circles on the moor near Sheepstor with concentric rings. A remote prehistoric site.",
+   "features": [
+    "Yellowmead stone circles"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX576678"
+  },
+  {
+   "label": "R8",
+   "title": "Drizzlecombe",
+   "summary": "An impressive group of prehistoric stone rows, standing stones and cairns on the south-west moor. Among the best prehistoric monuments in the area.",
+   "features": [
+    "Drizzlecombe"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX592670"
+  },
+  {
+   "label": "R9",
+   "title": "Deadman's Bottom",
+   "summary": "A hollow on the moor with a grim name. Open boggy ground.",
+   "features": [
+    "Deadman's Bottom"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX607666"
+  },
+  {
+   "label": "R10",
+   "title": "Duck's Pool",
+   "summary": "A pool on the southern moor on the Abbots' Way. A wet spot.",
+   "features": [
+    "Duck's Pool"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX626679"
+  },
+  {
+   "label": "R11",
+   "title": "Redlake Pit",
+   "summary": "An old china clay pit and railway terminus on the southern moor. Remote industrial ruins.",
+   "features": [
+    "Redlake clay works"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX646669"
+  },
+  {
+   "label": "R12",
+   "title": "Huntingdon Warren Farm",
+   "summary": "A ruined farm and warren on the southern moor. Stone walls and old buildings.",
+   "features": [
+    "Huntingdon Warren"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX665669"
+  },
+  {
+   "label": "R13",
+   "title": "Keble Martin's chapel",
+   "summary": "A small stone chapel near Huntingdon Warren. A simple moorland building.",
+   "features": [
+    "Keble Martin chapel"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX666666"
+  },
+  {
+   "label": "R14",
+   "title": "Dean Burn clapper",
+   "summary": "A clapper bridge over the Dean Burn near Shipley. A granite slab bridge.",
+   "features": [
+    "Dean Burn clapper"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX698665"
+  },
+  {
+   "label": "R15",
+   "title": "Cross Furzes",
+   "summary": "A place near Dean Burn on lanes with a cross. A quiet bit.",
+   "features": [
+    "Cross Furzes"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX699668"
+  },
+  {
+   "label": "R16",
+   "title": "Stumpy Oak and Hawson Cross",
+   "summary": "An old oak and cross in the lanes near Buckfast. A roadside marker.",
+   "features": [
+    "Hawson Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX710682"
+  },
+  {
+   "label": "R17",
+   "title": "Buckfast Abbey",
+   "summary": "A working Benedictine abbey rebuilt in the 20th century by monks, with gardens and shops. A major visitor site on the edge.",
+   "features": [
+    "Buckfast Abbey"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX741674"
+  },
+  {
+   "label": "S4",
+   "title": "Clearbrook",
+   "summary": "A village on the western edge with old mining history. Quiet lanes and hedges.",
+   "features": [
+    "Clearbrook"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX521655"
+  },
+  {
+   "label": "S5",
+   "title": "China clay pools",
+   "summary": "Disused clay pits filled with water on the southern moor. Pale blue pools in the heath.",
+   "features": [
+    "China clay pools"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX553652"
+  },
+  {
+   "label": "S6",
+   "title": "Brisworthy circle",
+   "summary": "A prehistoric stone circle near Brisworthy on Shaugh Moor. A small ring.",
+   "features": [
+    "Brisworthy circle"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX565655"
+  },
+  {
+   "label": "S7",
+   "title": "Legis Tor",
+   "summary": "A tor on Ringmoor Down with hut circles nearby. Wide open southern moor.",
+   "features": [
+    "Legis Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX571655"
+  },
+  {
+   "label": "S8",
+   "title": "Ditsworthy Warren House",
+   "summary": "An isolated rabbit warren house on the south-western moor, still standing amid old warren banks. A remote farm.",
+   "features": [
+    "Ditsworthy Warren"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX584663"
+  },
+  {
+   "label": "S9",
+   "title": "Grim's Grave",
+   "summary": "A lonely grave on the southern moor. A grassy mound with legend.",
+   "features": [
+    "Grim's Grave"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX612664"
+  },
+  {
+   "label": "S10",
+   "title": "Langcombe Hill",
+   "summary": "A hill on the southern moor with stone rows. Open land.",
+   "features": [
+    "Langcombe Hill"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX620663"
+  },
+  {
+   "label": "S11",
+   "title": "Erme Pound",
+   "summary": "A stone-walled enclosure at the head of the Erme valley with a long stone row nearby. A remote prehistoric and medieval site.",
+   "features": [
+    "Erme Pound"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX638656"
+  },
+  {
+   "label": "S12",
+   "title": "Boundary crosses",
+   "summary": "Old crosses marking boundaries on the southern moor. A line of markers.",
+   "features": [
+    "boundary crosses"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX653654"
+  },
+  {
+   "label": "S13",
+   "title": "Avon Dam",
+   "summary": "A reservoir on the Avon with a dam and a car park, set in the southern moor. A walking start.",
+   "features": [
+    "Avon Dam"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX679652"
+  },
+  {
+   "label": "S14",
+   "title": "Water Oak Corner",
+   "summary": "A corner of the moor and lane near Shipley. A quiet bend.",
+   "features": [
+    "Water Oak Corner"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX685660"
+  },
+  {
+   "label": "S15",
+   "title": "Wallaford Down",
+   "summary": "A down on the south-east edge of the moor. Gentle ground.",
+   "features": [
+    "Wallaford Down"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX709658"
+  },
+  {
+   "label": "S16",
+   "title": "Wallaford Cross",
+   "summary": "A cross on the lanes near Wallaford. A roadside marker.",
+   "features": [
+    "Wallaford Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX724656"
+  },
+  {
+   "label": "S17",
+   "title": "Buckfastleigh",
+   "summary": "A town on the southern edge with steam railway and caves. A market town.",
+   "features": [
+    "Buckfastleigh"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX740661"
+  },
+  {
+   "label": "T4",
+   "title": "Shaugh Bridge",
+   "summary": "A bridge over the Plym in a wooded valley below the Dewerstone. A river crossing in woodland.",
+   "features": [
+    "Shaugh Bridge"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX533636"
+  },
+  {
+   "label": "T5",
+   "title": "The Dewerstone",
+   "summary": "A dramatic crag above the Plym with woodland and Iron Age remains. Rock faces on the south-west edge.",
+   "features": [
+    "Dewerstone"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX539637"
+  },
+  {
+   "label": "T6",
+   "title": "Cadover",
+   "summary": "Open common and bridge area on the south-western edge near the Plym. Common land with ponies.",
+   "features": [
+    "Cadover"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": null
+  },
+  {
+   "label": "T7",
+   "title": "Little Trowlesworthy Tor",
+   "summary": "A small tor on the southern moor with rock stacks. Heather moor.",
+   "features": [
+    "Little Trowlesworthy Tor"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX577646"
+  },
+  {
+   "label": "T8",
+   "title": "Penn Beacon and Shell Top",
+   "summary": "A pair of hills on the south-western moor with old clay works and views. Open land.",
+   "features": [
+    "Penn Beacon",
+    "Shell Top"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX599629"
+  },
+  {
+   "label": "T9",
+   "title": "Yealm Head",
+   "summary": "The source of the River Yealm on the southern moor. A boggy hollow.",
+   "features": [
+    "Yealm Head"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX614649"
+  },
+  {
+   "label": "T10",
+   "title": "Yealm Steps",
+   "summary": "Stepping stones across the Yealm. A moor crossing.",
+   "features": [
+    "Yealm Steps"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX617636"
+  },
+  {
+   "label": "T11",
+   "title": "The Dancers",
+   "summary": "A stone circle on Stall Moor with a local name. A prehistoric ring.",
+   "features": [
+    "The Dancers"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX635644"
+  },
+  {
+   "label": "T12",
+   "title": "Petre's Pits",
+   "summary": "Tin-streaming pits on the southern moor. A line of old workings.",
+   "features": [
+    "Petre's Pits"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX659648"
+  },
+  {
+   "label": "T13",
+   "title": "Zeal Tor tramway",
+   "summary": "The route of a tramway for china clay and peat on the southern edge. A track bed.",
+   "features": [
+    "Zeal Tor tramway"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX665646"
+  },
+  {
+   "label": "T14",
+   "title": "Brentmoor House",
+   "summary": "A ruined or old house on the Brent Moor edge. A small building near the moor.",
+   "features": [
+    "Brentmoor House"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX693635"
+  },
+  {
+   "label": "T15",
+   "title": "Moor Cross",
+   "summary": "A cross on a lane on the south-eastern edge. A granite marker.",
+   "features": [
+    "Moor Cross"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX704640"
+  },
+  {
+   "label": "T16",
+   "title": "Deancombe",
+   "summary": "A valley and old farm area on the south-east. A tree-filled combe.",
+   "features": [
+    "Deancombe"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX723643"
+  },
+  {
+   "label": "U5",
+   "title": "Shaugh Prior",
+   "summary": "A village on the south-western edge with a church. Close to the Plym and Dewerstone.",
+   "features": [
+    "Shaugh Prior"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX543631"
+  },
+  {
+   "label": "U8",
+   "title": "Cholwichtown Waste",
+   "summary": "An area of heath on the southern moor edge with clay works. Open common.",
+   "features": [
+    "Cholwichtown"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX586626"
+  },
+  {
+   "label": "U9",
+   "title": "High House Waste",
+   "summary": "A moorland waste on the south side. Open rough land.",
+   "features": [
+    "High House Waste"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX611632"
+  },
+  {
+   "label": "U10",
+   "title": "Stalldon Row",
+   "summary": "A long prehistoric stone row on the southern moor, with a cairn at the end. A remote row.",
+   "features": [
+    "Stalldon stone row"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX632624"
+  },
+  {
+   "label": "U11",
+   "title": "Hillson's House",
+   "summary": "A ruined house on the moor south of Harford. Remote.",
+   "features": [
+    "Hillson's House"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX636623"
+  },
+  {
+   "label": "U12",
+   "title": "Three Barrows",
+   "summary": "Three large Bronze Age burial mounds on the skyline of the southern moor. Prominent landmarks.",
+   "features": [
+    "Three Barrows"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX653626"
+  },
+  {
+   "label": "U13",
+   "title": "Henchertraw",
+   "summary": "A rocky and old farm area on the southern moor. A little hill.",
+   "features": [
+    "Henchertraw"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX669627"
+  },
+  {
+   "label": "U14",
+   "title": "Shipley Bridge",
+   "summary": "A bridge over the Avon with a car park at the start of the Avon valley walk, near the ruins of an old china clay works.",
+   "features": [
+    "Shipley Bridge"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX681628"
+  },
+  {
+   "label": "U15",
+   "title": "Bloody Pool",
+   "summary": "A stream and pool on the Abbots' Way on the southern moor. A name from tin-working.",
+   "features": [
+    "Bloody Pool"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX703626"
+  },
+  {
+   "label": "U16",
+   "title": "Harbourneford",
+   "summary": "A bridge and hamlet near South Brent. Riverside lanes.",
+   "features": [
+    "Harbourneford"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX718623"
+  },
+  {
+   "label": "V9",
+   "title": "Wisdome",
+   "summary": "A farm on the southern moor edge. Rough hills.",
+   "features": [
+    "Wisdome"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX615603"
+  },
+  {
+   "label": "V10",
+   "title": "New Waste",
+   "summary": "A moorland waste on the southern boundary. Open ground.",
+   "features": [
+    "New Waste"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX625612"
+  },
+  {
+   "label": "V11",
+   "title": "Tristis Rock",
+   "summary": "A rocky outcrop on the southern moor. A small crag.",
+   "features": [
+    "Tristis Rock"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX639601"
+  },
+  {
+   "label": "V12",
+   "title": "Piles Hill",
+   "summary": "A hill on the southern moor with prehistoric remains. A rise with views.",
+   "features": [
+    "Piles Hill"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX654607"
+  },
+  {
+   "label": "V13",
+   "title": "Corringdon Ball Gate",
+   "summary": "A gate and barrow on the southern moor. A gate onto the common.",
+   "features": [
+    "Corringdon Ball"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX670613"
+  },
+  {
+   "label": "V14",
+   "title": "Lydia Bridge",
+   "summary": "A bridge near South Brent over the Avon. A quiet crossing.",
+   "features": [
+    "Lydia Bridge"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX696606"
+  },
+  {
+   "label": "V15",
+   "title": "South Brent",
+   "summary": "A village on the southern edge of the moor with a church and old inn. A base for the Avon valley.",
+   "features": [
+    "South Brent"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX698602"
+  },
+  {
+   "label": "W9",
+   "title": "Cornwood",
+   "summary": "A village on the south-western edge with a church. Lanes lead to the Erme valley.",
+   "features": [
+    "Cornwood"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX605597"
+  },
+  {
+   "label": "W10",
+   "title": "Hall Farm",
+   "summary": "A farm on the southern lanes. Farmland.",
+   "features": [
+    "Hall Farm"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX631597"
+  },
+  {
+   "label": "W11",
+   "title": "Harford",
+   "summary": "A tiny village with a church on the Erme, on the southern moor edge. A moorland-edge hamlet.",
+   "features": [
+    "Harford"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX638595"
+  },
+  {
+   "label": "W12",
+   "title": "Spurrell's Cross and Redlake tramway",
+   "summary": "A cross beside the tramway from Redlake china clay works. A wayside stone and rail route.",
+   "features": [
+    "Spurrell's Cross",
+    "Redlake tramway"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX659599"
+  },
+  {
+   "label": "W13",
+   "title": "Ugborough Beacon",
+   "summary": "A hill with a cairn and views over south Devon. A high lookout on the southern edge.",
+   "features": [
+    "Ugborough Beacon"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX669591"
+  },
+  {
+   "label": "W14",
+   "title": "Lady's Wood",
+   "summary": "A woodland on the southern boundary. Mixed trees.",
+   "features": [
+    "Lady's Wood"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX678591"
+  },
+  {
+   "label": "X11",
+   "title": "Stowford Bridge",
+   "summary": "A bridge on the River Erme at the southern end. A river crossing.",
+   "features": [
+    "Stowford Bridge"
+   ],
+   "confidence": "guess",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX641568"
+  },
+  {
+   "label": "X12",
+   "title": "Western Beacon",
+   "summary": "A hill at the southern edge with a cairn and a view toward the sea. The lowest corner of the grid.",
+   "features": [
+    "Western Beacon"
+   ],
+   "confidence": "inferred",
+   "status": "draft",
+   "bonus": false,
+   "site_ref": "SX654575"
+  }
+ ]
 }
