@@ -10,7 +10,7 @@ Companion app (web, iOS, Android) for the book *Dartmoor 365*. One Expo (React N
 ## Squares data
 - `data/site-refs.csv`: one public reference point per square (input).
 - `scripts/build_squares.py` (needs `pyproj`): builds `data/squares.json`, `data/squares.geojson` and `supabase/seed.sql`.
-- The one-mile grid origin is **fitted** from those points, not taken from the book, so edges are approximate. The layout (23 columns 1-23, rows A-X) and which cells exist were checked against Ian's map screenshots (`data/book-map-cells.json`): 366 grid squares plus bonus squares B18, K21, P1 outside the grid. The book says 365, so one square is still to be confirmed.
+- The one-mile grid origin comes from the community "DARTMOOR 365 Reconciled v5" sheet (not the book's own grid), so edges are approximate. The layout (23 columns 1-23, rows A-X) and which cells exist were checked against Ian's map screenshots (`data/book-map-cells.json`): 366 grid squares plus bonus squares B18, K21, P1 outside the grid. The book says 365, so one square is still to be confirmed.
 - Summaries in `squares.summary` are empty until the original summaries are loaded.
 
 ## Privacy
