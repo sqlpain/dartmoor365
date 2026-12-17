@@ -1,7 +1,8 @@
 // Openly licensed photos from Wikimedia Commons. Every photo shown in the app must have an entry here,
 // and the credit (artist, licence, source page) is always displayed next to it.
 export type Photo = {
-  id: string; place: string; caption: string;
+  id: string; place: string; square: string; // grid label of the square it is in, from data/square-summaries.json
+  caption: string;
   url: string;       // 1280px rendition on upload.wikimedia.org
   artist: string; license: string; licenseUrl: string; source: string;
 };
@@ -16,6 +17,7 @@ export const PHOTOS: Record<string, Photo> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
     source: "https://commons.wikimedia.org/wiki/File:Wistman%27s_Wood,_Dartmoor_-_geograph.org.uk_-_4801741.jpg",
     id: "wistmans-wood",
+    square: "L9",
   },
   bowermans_nose: {
     place: "Bowerman's Nose",
@@ -26,6 +28,7 @@ export const PHOTOS: Record<string, Photo> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
     source: "https://commons.wikimedia.org/wiki/File:Bowerman%27s_Nose_in_silhouette_-_geograph.org.uk_-_5674228.jpg",
     id: "bowermans-nose",
+    square: "J17",
   },
   grimspound: {
     place: "Grimspound",
@@ -36,6 +39,7 @@ export const PHOTOS: Record<string, Photo> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     source: "https://commons.wikimedia.org/wiki/File:Grimspound_circle_4.jpg",
     id: "grimspound",
+    square: "I15",
   },
   postbridge: {
     place: "Postbridge clapper bridge",
@@ -46,5 +50,6 @@ export const PHOTOS: Record<string, Photo> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
     source: "https://commons.wikimedia.org/wiki/File:The_Clapper_Bridge,_Postbridge_-_geograph.org.uk_-_4546191.jpg",
     id: "postbridge",
+    square: "K12",
   },
 };

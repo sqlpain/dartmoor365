@@ -1,11 +1,17 @@
-import { Link } from 'expo-router';
-import { Image, ImageBackground, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Link, router } from 'expo-router';
+import { Image, ImageBackground, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { Credit } from '@/components/credit';
 import { Button } from '@/components/ui';
 import { PHOTOS } from '@/data/photos';
 import { useSession } from '@/lib/session';
+import { supabase } from '@/lib/supabase';
 import { color, font, radius, space, type } from '@/theme';
+
+async function openSquare(label: string) {
+  const { data } = await supabase.from('squares').select('number').eq('label', label).single();
+  router.push(data ? `/square/${data.number}` : '/map');
+}
 
 const hero = PHOTOS.wistmans_wood;
 const places = [PHOTOS.grimspound, PHOTOS.postbridge, PHOTOS.bowermans_nose];
@@ -35,8 +41,11 @@ export default function Landing() {
         <View style={s.cards}>
           {places.map((p) => (
             <View key={p.id} style={s.card}>
-              <Image source={{ uri: p.url }} style={s.cardImg} accessibilityLabel={p.place} />
+              <Pressable accessibilityRole="link" accessibilityLabel={`${p.place}, square ${p.square}`} onPress={() => openSquare(p.square)}>
+                <Image source={{ uri: p.url }} style={s.cardImg} />
+              </Pressable>
               <Text style={s.cardTitle}>{p.place}</Text>
+              <Text style={type.label}>Square {p.square}</Text>
               <Text style={type.body}>{p.caption}</Text>
               <Credit photo={p} />
             </View>
