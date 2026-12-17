@@ -1,0 +1,2207 @@
+[
+ {
+  "name": "Aish Tor",
+  "grid_ref": "SX702715",
+  "lat": 50.528839,
+  "lng": -3.832683,
+  "w3w": "committed.loaders.really"
+ },
+ {
+  "name": "Arch Tor",
+  "grid_ref": "SX635781",
+  "lat": 50.586633,
+  "lng": -3.929578,
+  "w3w": "homing.saving.thickened"
+ },
+ {
+  "name": "Arms Tor",
+  "grid_ref": "SX538862",
+  "lat": 50.657077,
+  "lng": -4.069704,
+  "w3w": "nicely.communal.forces"
+ },
+ {
+  "name": "Ashbury Tor",
+  "grid_ref": "SX604940",
+  "lat": 50.728799,
+  "lng": -3.979342,
+  "w3w": "digitally.fondest.priced"
+ },
+ {
+  "name": "Auswell Rocks",
+  "grid_ref": "SX736717",
+  "lat": 50.531382,
+  "lng": -3.784806,
+  "w3w": "servants.noble.blanking"
+ },
+ {
+  "name": "Bag Tor",
+  "grid_ref": "SX761757",
+  "lat": 50.567872,
+  "lng": -3.750882,
+  "w3w": "disgraced.eclipses.buzzer"
+ },
+ {
+  "name": "Bagga Tor",
+  "grid_ref": "SX548806",
+  "lat": 50.607,
+  "lng": -4.053372,
+  "w3w": "landmark.orchestra.shorthand"
+ },
+ {
+  "name": "Barn Hill Rocks",
+  "grid_ref": "SX533746",
+  "lat": 50.552703,
+  "lng": -4.072187,
+  "w3w": "shots.hampers.exonerate"
+ },
+ {
+  "name": "Beardown Tors",
+  "grid_ref": "SX604775",
+  "lat": 50.580507,
+  "lng": -3.973117,
+  "w3w": "symphony.hostels.decking"
+ },
+ {
+  "name": "Bee Tor",
+  "grid_ref": "SX708843",
+  "lat": 50.644022,
+  "lng": -3.828675,
+  "w3w": "consented.chainsaw.flinch"
+ },
+ {
+  "name": "Bel Tor",
+  "grid_ref": "SX695729",
+  "lat": 50.541267,
+  "lng": -3.843044,
+  "w3w": "gossiping.string.buzzards"
+ },
+ {
+  "name": "Bell Tor",
+  "grid_ref": "SX730778",
+  "lat": 50.586082,
+  "lng": -3.79535,
+  "w3w": "poppy.overruns.chairing"
+ },
+ {
+  "name": "Bellever Tor",
+  "grid_ref": "SX644764",
+  "lat": 50.571563,
+  "lng": -3.916252,
+  "w3w": "baroness.snowmen.grid"
+ },
+ {
+  "name": "Belstone Tors",
+  "grid_ref": "SX614920",
+  "lat": 50.711064,
+  "lng": -3.96443,
+  "w3w": "shakes.shun.control"
+ },
+ {
+  "name": "Bench Tor",
+  "grid_ref": "SX691716",
+  "lat": 50.529493,
+  "lng": -3.84823,
+  "w3w": "glows.crystals.ordeals"
+ },
+ {
+  "name": "Berra Tor",
+  "grid_ref": "SX479690",
+  "lat": 50.500997,
+  "lng": -4.146073,
+  "w3w": "seashell.spark.nails"
+ },
+ {
+  "name": "Burra Tor",
+  "grid_ref": "SX552679",
+  "lat": 50.492962,
+  "lng": -4.042782,
+  "w3w": "merely.chiefs.coach"
+ },
+ {
+  "name": "Big Rock",
+  "grid_ref": "SX527779",
+  "lat": 50.582209,
+  "lng": -4.081958,
+  "w3w": "prelude.originate.jiffy"
+ },
+ {
+  "name": "Billy's Tor",
+  "grid_ref": "SX568745",
+  "lat": 50.552673,
+  "lng": -4.022775,
+  "w3w": "rekindle.dinner.rumbles"
+ },
+ {
+  "name": "Birch Tor",
+  "grid_ref": "SX686814",
+  "lat": 50.617465,
+  "lng": -3.858745,
+  "w3w": "ferrying.laser.microfilm"
+ },
+ {
+  "name": "Black Rock",
+  "grid_ref": "SX531854",
+  "lat": 50.649712,
+  "lng": -4.079283,
+  "w3w": "twig.king.releasing"
+ },
+ {
+  "name": "Black Tor [Avon]",
+  "grid_ref": "SX680635",
+  "lat": 50.45644,
+  "lng": -3.860877,
+  "w3w": "scored.closed.informal"
+ },
+ {
+  "name": "Black Tor [Erme]",
+  "grid_ref": "SX655584",
+  "lat": 50.410032,
+  "lng": -3.894244,
+  "w3w": "starfish.stay.spelled"
+ },
+ {
+  "name": "Black Tor (Meavy)",
+  "grid_ref": "SX572718",
+  "lat": 50.528505,
+  "lng": -4.016097,
+  "w3w": "handy.flown.slimming"
+ },
+ {
+  "name": "Black Tor (West Okement)",
+  "grid_ref": "SX566894",
+  "lat": 50.686533,
+  "lng": -4.03136,
+  "w3w": "stag.spaceship.grower"
+ },
+ {
+  "name": "Blackadon Tor",
+  "grid_ref": "SX711733",
+  "lat": 50.545218,
+  "lng": -3.820615,
+  "w3w": "deck.gracing.obvious"
+ },
+ {
+  "name": "Blackalder Tor",
+  "grid_ref": "SX568616",
+  "lat": 50.436735,
+  "lng": -4.017828,
+  "w3w": "laws.coach.aquatics"
+ },
+ {
+  "name": "Blackator",
+  "grid_ref": "SX693784",
+  "lat": 50.590658,
+  "lng": -3.847799,
+  "w3w": "revives.hazel.showcase"
+ },
+ {
+  "name": "Blackaton Tor",
+  "grid_ref": "SX694785",
+  "lat": 50.591579,
+  "lng": -3.846422,
+  "w3w": "alike.swatted.breathed"
+ },
+ {
+  "name": "Blackey Tor",
+  "grid_ref": "SX612736",
+  "lat": 50.545646,
+  "lng": -3.960369,
+  "w3w": "tequila.motorist.bloodshot"
+ },
+ {
+  "name": "Blackingstone Rock",
+  "grid_ref": "SX785855",
+  "lat": 50.656467,
+  "lng": -3.72022,
+  "w3w": "reduction.triangles.hostels"
+ },
+ {
+  "name": "Bonehill Rocks",
+  "grid_ref": "SX731774",
+  "lat": 50.582508,
+  "lng": -3.793802,
+  "w3w": "coaching.dissolves.headstone"
+ },
+ {
+  "name": "Bottor Rock",
+  "grid_ref": "SX826804",
+  "lat": 50.611465,
+  "lng": -3.660627,
+  "w3w": "renewals.onion.thigh"
+ },
+ {
+  "name": "Boulters Tor",
+  "grid_ref": "SX524780",
+  "lat": 50.583032,
+  "lng": -4.086232,
+  "w3w": "reckons.valuables.ruffling"
+ },
+ {
+  "name": "Bowerman's Nose",
+  "grid_ref": "SX740804",
+  "lat": 50.609669,
+  "lng": -3.782114,
+  "w3w": "needed.birdcage.afternoon"
+ },
+ {
+  "name": "Branscombe's Loaf",
+  "grid_ref": "SX552891",
+  "lat": 50.68349,
+  "lng": -4.051048,
+  "w3w": "neatly.dries.fancy"
+ },
+ {
+  "name": "Brat Tor",
+  "grid_ref": "SX539855",
+  "lat": 50.650812,
+  "lng": -4.068014,
+  "w3w": "cuddling.decay.letter"
+ },
+ {
+  "name": "Brentor",
+  "grid_ref": "SX470804",
+  "lat": 50.603208,
+  "lng": -4.16344,
+  "w3w": "rally.roadshow.standing"
+ },
+ {
+  "name": "Brimhill Tor",
+  "grid_ref": "SX518794",
+  "lat": 50.595461,
+  "lng": -4.09526,
+  "w3w": "butchers.gazes.much"
+ },
+ {
+  "name": "Broad Down Tor",
+  "grid_ref": "SX635805",
+  "lat": 50.608203,
+  "lng": -3.930461,
+  "w3w": "peroxide.deep.refrained"
+ },
+ {
+  "name": "Buckland Beacon",
+  "grid_ref": "SX734731",
+  "lat": 50.543923,
+  "lng": -3.788103,
+  "w3w": "shed.oxidation.shaped"
+ },
+ {
+  "name": "Buck Tor",
+  "grid_ref": "SX480701",
+  "lat": 50.510908,
+  "lng": -4.145112,
+  "w3w": "calculate.tactical.withdraws"
+ },
+ {
+  "name": "Bullaton Rock",
+  "grid_ref": "SX796821",
+  "lat": 50.626134,
+  "lng": -3.70356,
+  "w3w": "implanted.flood.twins"
+ },
+ {
+  "name": "Buttern Hill",
+  "grid_ref": "SX652887",
+  "lat": 50.682299,
+  "lng": -3.909436,
+  "w3w": "will.vocals.ringside"
+ },
+ {
+  "name": "Cadworthy Tor",
+  "grid_ref": "SX542641",
+  "lat": 50.458563,
+  "lng": -4.055389,
+  "w3w": "jogged.thick.protester"
+ },
+ {
+  "name": "Callisham Tor",
+  "grid_ref": "SX538664",
+  "lat": 50.479134,
+  "lng": -4.061919,
+  "w3w": "detonated.spooned.attends"
+ },
+ {
+  "name": "Calveslake Tor",
+  "grid_ref": "SX608676",
+  "lat": 50.491625,
+  "lng": -3.963771,
+  "w3w": "indicates.cages.tapers"
+ },
+ {
+  "name": "Cathanger Rock",
+  "grid_ref": "SX684749",
+  "lat": 50.558997,
+  "lng": -3.859267,
+  "w3w": "rooks.shoving.flattens"
+ },
+ {
+  "name": "Cator",
+  "grid_ref": "SX671776",
+  "lat": 50.58297,
+  "lng": -3.878575,
+  "w3w": "victory.hardening.modest"
+ },
+ {
+  "name": "Chat Tor",
+  "grid_ref": "SX554852",
+  "lat": 50.64849,
+  "lng": -4.046693,
+  "w3w": "beakers.probe.touches"
+ },
+ {
+  "name": "Chinkwell Tor",
+  "grid_ref": "SX729781",
+  "lat": 50.588757,
+  "lng": -3.796865,
+  "w3w": "baroness.classmate.exhale"
+ },
+ {
+  "name": "Claig Tor",
+  "grid_ref": "SX549677",
+  "lat": 50.491091,
+  "lng": -4.046931,
+  "w3w": "copy.bitter.smile"
+ },
+ {
+  "name": "Clay Tor",
+  "grid_ref": "SX570780",
+  "lat": 50.584177,
+  "lng": -4.0213,
+  "w3w": "stumpy.reshaping.conspire"
+ },
+ {
+  "name": "Cleave Tor",
+  "grid_ref": "SX608940",
+  "lat": 50.728895,
+  "lng": -3.973678,
+  "w3w": "regulator.workshop.nasal"
+ },
+ {
+  "name": "Click Tor",
+  "grid_ref": "SX578685",
+  "lat": 50.498992,
+  "lng": -4.00638,
+  "w3w": "cornering.mildest.elects"
+ },
+ {
+  "name": "Collard Tor",
+  "grid_ref": "SX557620",
+  "lat": 50.44006,
+  "lng": -4.033461,
+  "w3w": "boxing.mallets.digits"
+ },
+ {
+  "name": "Combeshead Tor",
+  "grid_ref": "SX587688",
+  "lat": 50.501907,
+  "lng": -3.993811,
+  "w3w": "drizzly.directly.broke"
+ },
+ {
+  "name": "Combestone Tor",
+  "grid_ref": "SX670718",
+  "lat": 50.530816,
+  "lng": -3.877913,
+  "w3w": "notice.detained.fingertip"
+ },
+ {
+  "name": "Conies Down Tor",
+  "grid_ref": "SX587790",
+  "lat": 50.593579,
+  "lng": -3.997683,
+  "w3w": "audibly.bidder.sized"
+ },
+ {
+  "name": "Coombe Tor",
+  "grid_ref": "SX685871",
+  "lat": 50.668674,
+  "lng": -3.862182,
+  "w3w": "contact.describes.fills"
+ },
+ {
+  "name": "Corndon Tor",
+  "grid_ref": "SX686742",
+  "lat": 50.55275,
+  "lng": -3.856198,
+  "w3w": "peroxide.blame.august"
+ },
+ {
+  "name": "Cosdon Beacon",
+  "grid_ref": "SX635914",
+  "lat": 50.706169,
+  "lng": -3.934483,
+  "w3w": "bills.regretted.votes"
+ },
+ {
+  "name": "Cox Tor",
+  "grid_ref": "SX529760",
+  "lat": 50.565184,
+  "lng": -4.078383,
+  "w3w": "rehearsed.lads.jolly"
+ },
+ {
+  "name": "Cramber Tor",
+  "grid_ref": "SX583712",
+  "lat": 50.52338,
+  "lng": -4.00036,
+  "w3w": "pulps.sang.signal"
+ },
+ {
+  "name": "Creber Rocks",
+  "grid_ref": "SX666587",
+  "lat": 50.41298,
+  "lng": -3.878879,
+  "w3w": "riskiest.pines.boarding"
+ },
+ {
+  "name": "Crip Tor",
+  "grid_ref": "SX555727",
+  "lat": 50.536175,
+  "lng": -4.040415,
+  "w3w": "flattery.tasteful.shells"
+ },
+ {
+  "name": "Cripdon Down Tors",
+  "grid_ref": "SX733805",
+  "lat": 50.610416,
+  "lng": -3.792036,
+  "w3w": "scrubbing.hairpin.invested"
+ },
+ {
+  "name": "Crockern Tor",
+  "grid_ref": "SX616757",
+  "lat": 50.564615,
+  "lng": -3.955508,
+  "w3w": "provide.asteroid.propelled"
+ },
+ {
+  "name": "Crow Tor",
+  "grid_ref": "SX606787",
+  "lat": 50.59134,
+  "lng": -3.970744,
+  "w3w": "describes.albatross.buyers"
+ },
+ {
+  "name": "Crownhill Tor",
+  "grid_ref": "SX575608",
+  "lat": 50.429715,
+  "lng": -4.007673,
+  "w3w": "expand.lads.spooned"
+ },
+ {
+  "name": "Cuckoo Rock",
+  "grid_ref": "SX584686",
+  "lat": 50.500036,
+  "lng": -3.997963,
+  "w3w": "plates.forces.paces"
+ },
+ {
+  "name": "Devil's Tor",
+  "grid_ref": "SX596796",
+  "lat": 50.599189,
+  "lng": -3.985203,
+  "w3w": "scale.budgeted.allow"
+ },
+ {
+  "name": "Dewerstone Hill/Rock",
+  "grid_ref": "SX537638",
+  "lat": 50.455742,
+  "lng": -4.062311,
+  "w3w": "melt.garage.rice"
+ },
+ {
+  "name": "Dinger Tor",
+  "grid_ref": "SX586880",
+  "lat": 50.67444,
+  "lng": -4.00253,
+  "w3w": "gong.neatly.basin"
+ },
+ {
+  "name": "Doe Tor",
+  "grid_ref": "SX541848",
+  "lat": 50.644571,
+  "lng": -4.064911,
+  "w3w": "stolen.daunting.exist"
+ },
+ {
+  "name": "Down Tor",
+  "grid_ref": "SX580693",
+  "lat": 50.506231,
+  "lng": -4.003866,
+  "w3w": "elevated.motivates.storyline"
+ },
+ {
+  "name": "Easdon Tor",
+  "grid_ref": "SX729823",
+  "lat": 50.626508,
+  "lng": -3.798304,
+  "w3w": "readjust.hounded.pigment"
+ },
+ {
+  "name": "East Mil Tor",
+  "grid_ref": "SX599897",
+  "lat": 50.690033,
+  "lng": -3.984789,
+  "w3w": "submerge.luck.gums"
+ },
+ {
+  "name": "East Tor",
+  "grid_ref": "SX539897",
+  "lat": 50.688556,
+  "lng": -4.069674,
+  "w3w": "durations.feelers.sparks"
+ },
+ {
+  "name": "Eastern Tor",
+  "grid_ref": "SX585665",
+  "lat": 50.481187,
+  "lng": -3.995758,
+  "w3w": "sends.chills.matchbox"
+ },
+ {
+  "name": "Elsford Rock",
+  "grid_ref": "SX786830",
+  "lat": 50.634016,
+  "lng": -3.717986,
+  "w3w": "dandelions.cupboards.rarely"
+ },
+ {
+  "name": "Emsworthy Rocks",
+  "grid_ref": "SX750768",
+  "lat": 50.577525,
+  "lng": -3.766776,
+  "w3w": "goodnight.states.stumble"
+ },
+ {
+  "name": "Eylesbarrow",
+  "grid_ref": "SX599686",
+  "lat": 50.500398,
+  "lng": -3.976826,
+  "w3w": "committee.udder.exposes"
+ },
+ {
+  "name": "Feather Tor",
+  "grid_ref": "SX534742",
+  "lat": 50.549133,
+  "lng": -4.070619,
+  "w3w": "incurring.rested.latter"
+ },
+ {
+  "name": "Figgie Daniel",
+  "grid_ref": "SX735823",
+  "lat": 50.626639,
+  "lng": -3.789825,
+  "w3w": "plotter.rapport.unites"
+ },
+ {
+  "name": "Flat Tor",
+  "grid_ref": "SX607816",
+  "lat": 50.617427,
+  "lng": -3.970421,
+  "w3w": "marshes.sprain.cornering"
+ },
+ {
+  "name": "Foggin Tor",
+  "grid_ref": "SX566735",
+  "lat": 50.543636,
+  "lng": -4.025212,
+  "w3w": "easygoing.relaxing.neater"
+ },
+ {
+  "name": "Fox Tor (Tavy)",
+  "grid_ref": "SX513788",
+  "lat": 50.589942,
+  "lng": -4.102079,
+  "w3w": "joke.flames.straying"
+ },
+ {
+  "name": "Fox Tor (Swincombe)",
+  "grid_ref": "SX625698",
+  "lat": 50.5118,
+  "lng": -3.94063,
+  "w3w": "dozens.urban.tourist"
+ },
+ {
+  "name": "Foxworthy Tor",
+  "grid_ref": "SX761821",
+  "lat": 50.6254,
+  "lng": -3.753018,
+  "w3w": "improves.drooling.brothers"
+ },
+ {
+  "name": "Frenchbeer Rock",
+  "grid_ref": "SX671854",
+  "lat": 50.653076,
+  "lng": -3.881371,
+  "w3w": "cries.attention.mixer"
+ },
+ {
+  "name": "Fur Tor (Meavy)",
+  "grid_ref": "SX565725",
+  "lat": 50.534624,
+  "lng": -4.026237,
+  "w3w": "quaking.respects.gates"
+ },
+ {
+  "name": "Fur Tor (Tavy)",
+  "grid_ref": "SX587830",
+  "lat": 50.629528,
+  "lng": -3.999207,
+  "w3w": "raves.acquaint.leafing"
+ },
+ {
+  "name": "Ger Tor",
+  "grid_ref": "SX546830",
+  "lat": 50.628519,
+  "lng": -4.057138,
+  "w3w": "slyly.booth.surreal"
+ },
+ {
+  "name": "Gibby Combe Tor",
+  "grid_ref": "SX678686",
+  "lat": 50.502236,
+  "lng": -3.865497,
+  "w3w": "icicles.dabble.proofread"
+ },
+ {
+  "name": "Gidleigh Tor",
+  "grid_ref": "SX670877",
+  "lat": 50.673726,
+  "lng": -3.883612,
+  "w3w": "airship.cooks.haggling"
+ },
+ {
+  "name": "Gladstone Rock",
+  "grid_ref": "SX803811",
+  "lat": 50.617289,
+  "lng": -3.693345,
+  "w3w": "cosmic.trample.prawn"
+ },
+ {
+  "name": "Gradner Rocks",
+  "grid_ref": "SX781802",
+  "lat": 50.608743,
+  "lng": -3.724132,
+  "w3w": "purist.depth.tuned"
+ },
+ {
+  "name": "Great Combe Tor",
+  "grid_ref": "SX523775",
+  "lat": 50.578513,
+  "lng": -4.087445,
+  "w3w": "originate.split.birds"
+ },
+ {
+  "name": "Great Kneeset",
+  "grid_ref": "SX589858",
+  "lat": 50.654741,
+  "lng": -3.997448,
+  "w3w": "evolves.yelled.degrading"
+ },
+ {
+  "name": "Great Links Tor",
+  "grid_ref": "SX550867",
+  "lat": 50.661871,
+  "lng": -4.052935,
+  "w3w": "appendix.slimmer.bleaker"
+ },
+ {
+  "name": "Great Mis Tor",
+  "grid_ref": "SX562769",
+  "lat": 50.574095,
+  "lng": -4.032167,
+  "w3w": "shipwreck.palace.limit"
+ },
+ {
+  "name": "Great Rock",
+  "grid_ref": "SX821818",
+  "lat": 50.623948,
+  "lng": -3.668136,
+  "w3w": "retrieves.shorts.flag"
+ },
+ {
+  "name": "Great Staple Tor",
+  "grid_ref": "SX542760",
+  "lat": 50.56551,
+  "lng": -4.06004,
+  "w3w": "reform.intruding.odds"
+ },
+ {
+  "name": "Greator Rocks",
+  "grid_ref": "SX747786",
+  "lat": 50.59364,
+  "lng": -3.771618,
+  "w3w": "ruled.functions.opposing"
+ },
+ {
+  "name": "Great Trowlesworty Tor",
+  "grid_ref": "SX580643",
+  "lat": 50.461293,
+  "lng": -4.001965,
+  "w3w": "cross.poets.blankets"
+ },
+ {
+  "name": "Green Tor",
+  "grid_ref": "SX561863",
+  "lat": 50.658549,
+  "lng": -4.037226,
+  "w3w": "hers.scowls.firelight"
+ },
+ {
+  "name": "Gren Tor",
+  "grid_ref": "SX551879",
+  "lat": 50.67268,
+  "lng": -4.051992,
+  "w3w": "shocking.marriage.unfocused"
+ },
+ {
+  "name": "Gutter Tor",
+  "grid_ref": "SX574667",
+  "lat": 50.482717,
+  "lng": -4.011329,
+  "w3w": "shiny.launch.situates"
+ },
+ {
+  "name": "Hameldown Tor",
+  "grid_ref": "SX702805",
+  "lat": 50.609734,
+  "lng": -3.835826,
+  "w3w": "redeemed.accompany.digs"
+ },
+ {
+  "name": "Hampster Tor",
+  "grid_ref": "SX580893",
+  "lat": 50.685978,
+  "lng": -4.011516,
+  "w3w": "freshen.itself.beanbag"
+ },
+ {
+  "name": "Hangershell Rock",
+  "grid_ref": "SX654593",
+  "lat": 50.418099,
+  "lng": -3.895974,
+  "w3w": "aboard.visitor.display"
+ },
+ {
+  "name": "Hangingstone Hill",
+  "grid_ref": "SX616861",
+  "lat": 50.658086,
+  "lng": -3.959388,
+  "w3w": "reprints.cluttered.digit"
+ },
+ {
+  "name": "Hare Tor (Tavy)",
+  "grid_ref": "SX550842",
+  "lat": 50.639403,
+  "lng": -4.051956,
+  "w3w": "cubed.scoots.notes"
+ },
+ {
+  "name": "Hare Tor (Wapsworthy)",
+  "grid_ref": "SX553803",
+  "lat": 50.604429,
+  "lng": -4.046194,
+  "w3w": "caramel.decimals.headless"
+ },
+ {
+  "name": "Hart Tor (Meavy)",
+  "grid_ref": "SX581720",
+  "lat": 50.530521,
+  "lng": -4.003484,
+  "w3w": "sitting.diplomats.timing"
+ },
+ {
+  "name": "Hart Tor (Okehampton)",
+  "grid_ref": "SX601911",
+  "lat": 50.702664,
+  "lng": -3.98249,
+  "w3w": "typed.earth.cocktail"
+ },
+ {
+  "name": "Hartland Tor",
+  "grid_ref": "SX641799",
+  "lat": 50.602951,
+  "lng": -3.921767,
+  "w3w": "unsettled.curtains.export"
+ },
+ {
+  "name": "Harton Chest",
+  "grid_ref": "SX766818",
+  "lat": 50.622809,
+  "lng": -3.745853,
+  "w3w": "onwards.elevates.tagging"
+ },
+ {
+  "name": "Hawks Tor",
+  "grid_ref": "SX553625",
+  "lat": 50.444455,
+  "lng": -4.039284,
+  "w3w": "monks.slanting.school"
+ },
+ {
+  "name": "Hayne Down Tors",
+  "grid_ref": "SX743801",
+  "lat": 50.607037,
+  "lng": -3.777775,
+  "w3w": "occur.cowboys.dumpling"
+ },
+ {
+  "name": "Haytor Rocks",
+  "grid_ref": "SX756770",
+  "lat": 50.579451,
+  "lng": -3.758374,
+  "w3w": "ogre.outfitter.examiner"
+ },
+ {
+  "name": "Heckwood Tor",
+  "grid_ref": "SX537738",
+  "lat": 50.545614,
+  "lng": -4.06623,
+  "w3w": "awakes.chief.equipment"
+ },
+ {
+  "name": "Heltor Rock",
+  "grid_ref": "SX799870",
+  "lat": 50.670241,
+  "lng": -3.700911,
+  "w3w": "typically.simulations.forms"
+ },
+ {
+  "name": "Hemstone Rocks",
+  "grid_ref": "SX646835",
+  "lat": 50.635423,
+  "lng": -3.91602,
+  "w3w": "firebird.bravo.colder"
+ },
+ {
+  "name": "Hen Tor",
+  "grid_ref": "SX593652",
+  "lat": 50.469696,
+  "lng": -3.984,
+  "w3w": "buildings.certainty.respected"
+ },
+ {
+  "name": "Herne Hole Tor",
+  "grid_ref": "SX578744",
+  "lat": 50.552018,
+  "lng": -4.008631,
+  "w3w": "informer.abandons.terms"
+ },
+ {
+  "name": "Hexton Tor",
+  "grid_ref": "SX582637",
+  "lat": 50.455949,
+  "lng": -3.998922,
+  "w3w": "balancing.nail.curious"
+ },
+ {
+  "name": "High Tor",
+  "grid_ref": "SX512787",
+  "lat": 50.589018,
+  "lng": -4.103451,
+  "w3w": "focal.teardrop.rash"
+ },
+ {
+  "name": "Higher Harter Tor",
+  "grid_ref": "SX600677",
+  "lat": 50.492333,
+  "lng": -3.975079,
+  "w3w": "baroness.happier.wished"
+ },
+ {
+  "name": "Higher Tor",
+  "grid_ref": "SX612917",
+  "lat": 50.70832,
+  "lng": -3.967148,
+  "w3w": "splashes.seating.cube"
+ },
+ {
+  "name": "High Willhays",
+  "grid_ref": "SX580891",
+  "lat": 50.68418,
+  "lng": -4.011439,
+  "w3w": "plodded.hydration.mops"
+ },
+ {
+  "name": "Higher Dunnagoat Tor",
+  "grid_ref": "SX557864",
+  "lat": 50.659349,
+  "lng": -4.042921,
+  "w3w": "hiked.petulant.flood"
+ },
+ {
+  "name": "Higher White Tor",
+  "grid_ref": "SX618785",
+  "lat": 50.589828,
+  "lng": -3.953727,
+  "w3w": "waking.aunts.sulky"
+ },
+ {
+  "name": "Hingston Rocks",
+  "grid_ref": "SX769857",
+  "lat": 50.657928,
+  "lng": -3.742911,
+  "w3w": "panning.encoded.ratty"
+ },
+ {
+  "name": "Hockinston Tor",
+  "grid_ref": "SX694719",
+  "lat": 50.532256,
+  "lng": -3.844104,
+  "w3w": "collision.bungalows.issued"
+ },
+ {
+  "name": "Hole Rock",
+  "grid_ref": "SX760787",
+  "lat": 50.594817,
+  "lng": -3.753294,
+  "w3w": "inert.turned.kidney"
+ },
+ {
+  "name": "Hollow Tor (Princetown)",
+  "grid_ref": "SX571746",
+  "lat": 50.553645,
+  "lng": -4.018582,
+  "w3w": "riverboat.roughest.crispier"
+ },
+ {
+  "name": "Hollow Tor (Widecombe)",
+  "grid_ref": "SX731762",
+  "lat": 50.571722,
+  "lng": -3.793392,
+  "w3w": "screening.dawn.regulator"
+ },
+ {
+  "name": "Holwell Rocks",
+  "grid_ref": "SX742783",
+  "lat": 50.590836,
+  "lng": -3.778577,
+  "w3w": "observer.blackouts.doctors"
+ },
+ {
+  "name": "Holwell Tor",
+  "grid_ref": "SX751775",
+  "lat": 50.583839,
+  "lng": -3.7656,
+  "w3w": "incorrect.keener.foreheads"
+ },
+ {
+  "name": "Honeybag Tor",
+  "grid_ref": "SX728787",
+  "lat": 50.594128,
+  "lng": -3.798482,
+  "w3w": "storyline.crinkled.erupted"
+ },
+ {
+  "name": "Hookney Tor",
+  "grid_ref": "SX698812",
+  "lat": 50.615936,
+  "lng": -3.841721,
+  "w3w": "total.title.digitally"
+ },
+ {
+  "name": "Hound Tor (Manaton)",
+  "grid_ref": "SX741790",
+  "lat": 50.597107,
+  "lng": -3.780227,
+  "w3w": "sand.streak.madder"
+ },
+ {
+  "name": "Hound Tor (Taw)",
+  "grid_ref": "SX629890",
+  "lat": 50.684457,
+  "lng": -3.942083,
+  "w3w": "adhesive.works.chiefs"
+ },
+ {
+  "name": "Huccaby Tor",
+  "grid_ref": "SX656739",
+  "lat": 50.549371,
+  "lng": -3.898413,
+  "w3w": "infinite.lends.thrashed"
+ },
+ {
+  "name": "Hucken Tor",
+  "grid_ref": "SX549738",
+  "lat": 50.545913,
+  "lng": -4.049305,
+  "w3w": "training.dizziness.magazines"
+ },
+ {
+  "name": "Hunt Tor",
+  "grid_ref": "SX556874",
+  "lat": 50.668311,
+  "lng": -4.044725,
+  "w3w": "superhero.defeat.remake"
+ },
+ {
+  "name": "Hunters Tor (Lustleigh)",
+  "grid_ref": "SX760824",
+  "lat": 50.628075,
+  "lng": -3.754532,
+  "w3w": "interviewer.rock.sprayer"
+ },
+ {
+  "name": "Hunters Tor (Teign)",
+  "grid_ref": "SX721897",
+  "lat": 50.692846,
+  "lng": -3.812167,
+  "w3w": "commuted.warns.unstable"
+ },
+ {
+  "name": "Ingra Tor",
+  "grid_ref": "SX554721",
+  "lat": 50.530758,
+  "lng": -4.041593,
+  "w3w": "think.luck.conducted"
+ },
+ {
+  "name": "Ivy Tor",
+  "grid_ref": "SX628936",
+  "lat": 50.725776,
+  "lng": -3.945209,
+  "w3w": "splits.struts.muted"
+ },
+ {
+  "name": "Kents Tor",
+  "grid_ref": "SX517793",
+  "lat": 50.594537,
+  "lng": -4.096632,
+  "w3w": "legroom.cursing.cheerily"
+ },
+ {
+  "name": "Kes Tor",
+  "grid_ref": "SX664862",
+  "lat": 50.660106,
+  "lng": -3.891556,
+  "w3w": "homes.combining.wove"
+ },
+ {
+  "name": "King Tor",
+  "grid_ref": "SX708814",
+  "lat": 50.617957,
+  "lng": -3.827664,
+  "w3w": "tracking.fooling.ushering"
+ },
+ {
+  "name": "Kings Tor",
+  "grid_ref": "SX556738",
+  "lat": 50.546086,
+  "lng": -4.039432,
+  "w3w": "survey.cello.shuttling"
+ },
+ {
+  "name": "Kingshead Tor",
+  "grid_ref": "SX709782",
+  "lat": 50.589216,
+  "lng": -3.825138,
+  "w3w": "dragging.palaces.conqueror"
+ },
+ {
+  "name": "Kit Rocks",
+  "grid_ref": "SX612825",
+  "lat": 50.625636,
+  "lng": -3.963694,
+  "w3w": "tunes.retrial.rebounded"
+ },
+ {
+  "name": "Kitty Tor",
+  "grid_ref": "SX567875",
+  "lat": 50.669482,
+  "lng": -4.029208,
+  "w3w": "sock.passport.surpassed"
+ },
+ {
+  "name": "Knattaborough Tor",
+  "grid_ref": "SX610909",
+  "lat": 50.701082,
+  "lng": -3.969677,
+  "w3w": "chefs.servicing.airbag"
+ },
+ {
+  "name": "Langworthy Tor",
+  "grid_ref": "SX705768",
+  "lat": 50.576544,
+  "lng": -3.830297,
+  "w3w": "tentacles.badly.potential"
+ },
+ {
+  "name": "Latchell Tor",
+  "grid_ref": "SX757808",
+  "lat": 50.613629,
+  "lng": -3.758234,
+  "w3w": "speedy.bend.skewing"
+ },
+ {
+  "name": "Laughter Tor",
+  "grid_ref": "SX651756",
+  "lat": 50.564535,
+  "lng": -3.906082,
+  "w3w": "crimson.trees.firebird"
+ },
+ {
+  "name": "Leeden Tor",
+  "grid_ref": "SX563717",
+  "lat": 50.527385,
+  "lng": -4.028748,
+  "w3w": "twisting.nagging.insurance"
+ },
+ {
+  "name": "Legis Tor",
+  "grid_ref": "SX571655",
+  "lat": 50.471859,
+  "lng": -4.015096,
+  "w3w": "gangs.beefed.animates"
+ },
+ {
+  "name": "Leigh Tor",
+  "grid_ref": "SX710714",
+  "lat": 50.528117,
+  "lng": -3.821368,
+  "w3w": "essential.prom.shuttered"
+ },
+ {
+  "name": "Leighon Tor",
+  "grid_ref": "SX758786",
+  "lat": 50.593876,
+  "lng": -3.756085,
+  "w3w": "purses.exactly.drumbeat"
+ },
+ {
+  "name": "Lether Tor",
+  "grid_ref": "SX562699",
+  "lat": 50.511184,
+  "lng": -4.029464,
+  "w3w": "reserving.bounded.camp"
+ },
+ {
+  "name": "Lints Tor",
+  "grid_ref": "SX579874",
+  "lat": 50.668877,
+  "lng": -4.0122,
+  "w3w": "nutrients.minder.precluded"
+ },
+ {
+  "name": "Littaford Tor",
+  "grid_ref": "SX615768",
+  "lat": 50.574478,
+  "lng": -3.957329,
+  "w3w": "cakewalk.teardrop.thin"
+ },
+ {
+  "name": "Little Tor",
+  "grid_ref": "SX587907",
+  "lat": 50.69873,
+  "lng": -4.002149,
+  "w3w": "jacuzzi.unpacked.webcams"
+ },
+ {
+  "name": "Little Bee Tor",
+  "grid_ref": "SX615771",
+  "lat": 50.577174,
+  "lng": -3.95744,
+  "w3w": "minimums.apparatus.utter"
+ },
+ {
+  "name": "Little Combe Tor",
+  "grid_ref": "SX520777",
+  "lat": 50.580234,
+  "lng": -4.091759,
+  "w3w": "speedily.lipstick.regularly"
+ },
+ {
+  "name": "Little Cox Tor",
+  "grid_ref": "SX526761",
+  "lat": 50.566007,
+  "lng": -4.082656,
+  "w3w": "mentioned.really.cadet"
+ },
+ {
+  "name": "Little Down Tor",
+  "grid_ref": "SX575693",
+  "lat": 50.506109,
+  "lng": -4.010912,
+  "w3w": "signed.coverings.ocean"
+ },
+ {
+  "name": "Little Fox Tor",
+  "grid_ref": "SX621698",
+  "lat": 50.511705,
+  "lng": -3.946268,
+  "w3w": "instilled.discusses.early"
+ },
+ {
+  "name": "Little Gnats Head",
+  "grid_ref": "SX608674",
+  "lat": 50.489827,
+  "lng": -3.963696,
+  "w3w": "paint.punctured.closes"
+ },
+ {
+  "name": "Little Hare Tor",
+  "grid_ref": "SX545841",
+  "lat": 50.63838,
+  "lng": -4.058983,
+  "w3w": "basics.diamond.piper"
+ },
+ {
+  "name": "Little Hen Tor",
+  "grid_ref": "SX593656",
+  "lat": 50.473291,
+  "lng": -3.984151,
+  "w3w": "remaining.took.proven"
+ },
+ {
+  "name": "Little Hound Tor",
+  "grid_ref": "SX632899",
+  "lat": 50.692617,
+  "lng": -3.938173,
+  "w3w": "october.flesh.rebounder"
+ },
+ {
+  "name": "Little Kings Tor",
+  "grid_ref": "SX554739",
+  "lat": 50.546935,
+  "lng": -4.042292,
+  "w3w": "shaky.punk.reflected"
+ },
+ {
+  "name": "Little Kneeset",
+  "grid_ref": "SX585841",
+  "lat": 50.639366,
+  "lng": -4.002453,
+  "w3w": "gurgling.constrain.waddled"
+ },
+ {
+  "name": "Little Links Tor",
+  "grid_ref": "SX547869",
+  "lat": 50.663594,
+  "lng": -4.057255,
+  "w3w": "openly.payout.violinist"
+ },
+ {
+  "name": "Little Mis Tor",
+  "grid_ref": "SX563763",
+  "lat": 50.568727,
+  "lng": -4.030524,
+  "w3w": "entitles.gasp.quits"
+ },
+ {
+  "name": "Little Staple Tor",
+  "grid_ref": "SX538753",
+  "lat": 50.559119,
+  "lng": -4.065409,
+  "w3w": "clock.hazelnuts.twin"
+ },
+ {
+  "name": "Little Trowlesworthy Tor",
+  "grid_ref": "SX578645",
+  "lat": 50.463042,
+  "lng": -4.004857,
+  "w3w": "snow.finest.sized"
+ },
+ {
+  "name": "Little White Tor",
+  "grid_ref": "SX538787",
+  "lat": 50.589675,
+  "lng": -4.066746,
+  "w3w": "orders.cashiers.flexed"
+ },
+ {
+  "name": "Logwell Rock",
+  "grid_ref": "SX710734",
+  "lat": 50.546094,
+  "lng": -3.82206,
+  "w3w": "savings.toasters.lifestyle"
+ },
+ {
+  "name": "Longaford Tor",
+  "grid_ref": "SX615779",
+  "lat": 50.584364,
+  "lng": -3.957739,
+  "w3w": "following.venue.lyricism"
+ },
+ {
+  "name": "Longash Tor",
+  "grid_ref": "SX550743",
+  "lat": 50.550431,
+  "lng": -4.048089,
+  "w3w": "paces.birdcage.rocker"
+ },
+ {
+  "name": "Longtimber Tor",
+  "grid_ref": "SX509782",
+  "lat": 50.584448,
+  "lng": -4.107485,
+  "w3w": "clubs.embarks.speedily"
+ },
+ {
+  "name": "Lower Arms Tor",
+  "grid_ref": "SX541868",
+  "lat": 50.662545,
+  "lng": -4.0657,
+  "w3w": "companies.snipe.stews"
+ },
+ {
+  "name": "Lower Dunnagoat Tor",
+  "grid_ref": "SX557864",
+  "lat": 50.659349,
+  "lng": -4.042921,
+  "w3w": "hiked.petulant.flood"
+ },
+ {
+  "name": "Lower Harter Tor",
+  "grid_ref": "SX603675",
+  "lat": 50.490607,
+  "lng": -3.970778,
+  "w3w": "prosper.nicely.chatting"
+ },
+ {
+  "name": "Lower White Tor",
+  "grid_ref": "SX618792",
+  "lat": 50.596119,
+  "lng": -3.953987,
+  "w3w": "chats.briefing.cosmic"
+ },
+ {
+  "name": "Lowery Tor",
+  "grid_ref": "SX555696",
+  "lat": 50.508315,
+  "lng": -4.039214,
+  "w3w": "traffic.valuables.discusses"
+ },
+ {
+  "name": "Lowton Tor",
+  "grid_ref": "SX667835",
+  "lat": 50.635908,
+  "lng": -3.886342,
+  "w3w": "bolt.glorified.minimums"
+ },
+ {
+  "name": "Luckey Tor",
+  "grid_ref": "SX684720",
+  "lat": 50.532931,
+  "lng": -3.858242,
+  "w3w": "smirking.fever.view"
+ },
+ {
+  "name": "Luxton Tor",
+  "grid_ref": "SX559633",
+  "lat": 50.451793,
+  "lng": -4.031147,
+  "w3w": "testing.beep.stapled"
+ },
+ {
+  "name": "Lydford Tor",
+  "grid_ref": "SX598781",
+  "lat": 50.585755,
+  "lng": -3.981812,
+  "w3w": "steams.rigs.whom"
+ },
+ {
+  "name": "Lynch Tor",
+  "grid_ref": "SX564806",
+  "lat": 50.607397,
+  "lng": -4.030776,
+  "w3w": "worldwide.flannel.makeup"
+ },
+ {
+  "name": "Maiden Tor",
+  "grid_ref": "SX561681",
+  "lat": 50.494982,
+  "lng": -4.03018,
+  "w3w": "spud.breathy.self"
+ },
+ {
+  "name": "Manaton Rocks",
+  "grid_ref": "SX747815",
+  "lat": 50.619707,
+  "lng": -3.772598,
+  "w3w": "repeating.gentle.kickbacks"
+ },
+ {
+  "name": "Manga Rock",
+  "grid_ref": "SX636857",
+  "lat": 50.654963,
+  "lng": -3.930963,
+  "w3w": "pranced.sourced.frail"
+ },
+ {
+  "name": "Mel Tor",
+  "grid_ref": "SX693726",
+  "lat": 50.538526,
+  "lng": -3.84576,
+  "w3w": "falls.pelted.showering"
+ },
+ {
+  "name": "Meldon Hill",
+  "grid_ref": "SX695860",
+  "lat": 50.659012,
+  "lng": -3.847651,
+  "w3w": "outgrown.meal.opponent"
+ },
+ {
+  "name": "Middle Tor",
+  "grid_ref": "SX669857",
+  "lat": 50.655727,
+  "lng": -3.884306,
+  "w3w": "verifying.hockey.elders"
+ },
+ {
+  "name": "Middle Staple Tor",
+  "grid_ref": "SX540756",
+  "lat": 50.561865,
+  "lng": -4.062705,
+  "w3w": "fruits.scoop.bluff"
+ },
+ {
+  "name": "Middleworth Tor",
+  "grid_ref": "SX571692",
+  "lat": 50.505113,
+  "lng": -4.016511,
+  "w3w": "villager.quaking.monorail"
+ },
+ {
+  "name": "Narrator",
+  "grid_ref": "SX566686",
+  "lat": 50.499598,
+  "lng": -4.023327,
+  "w3w": "stables.insect.workflow"
+ },
+ {
+  "name": "Nat Tor (Sheepstor)",
+  "grid_ref": "SX571673",
+  "lat": 50.488037,
+  "lng": -4.015784,
+  "w3w": "yacht.creatures.tins"
+ },
+ {
+  "name": "Nat Tor (Tavy)",
+  "grid_ref": "SX544824",
+  "lat": 50.623077,
+  "lng": -4.059728,
+  "w3w": "resolves.video.conjured"
+ },
+ {
+  "name": "Nattadon Tor",
+  "grid_ref": "SX703866",
+  "lat": 50.664584,
+  "lng": -3.836549,
+  "w3w": "impaled.clocking.passports"
+ },
+ {
+  "name": "North Hessary Tor",
+  "grid_ref": "SX578742",
+  "lat": 50.550221,
+  "lng": -4.008554,
+  "w3w": "sniff.willing.statue"
+ },
+ {
+  "name": "Oke Tor",
+  "grid_ref": "SX611900",
+  "lat": 50.693018,
+  "lng": -3.967924,
+  "w3w": "tall.loads.scarecrow"
+ },
+ {
+  "name": "Old House Rocks",
+  "grid_ref": "SX715787",
+  "lat": 50.593843,
+  "lng": -3.816839,
+  "w3w": "gradually.unit.snores"
+ },
+ {
+  "name": "Ottery (Ladybrooke)Tor",
+  "grid_ref": "SX624923",
+  "lat": 50.713998,
+  "lng": -3.950387,
+  "w3w": "sneezing.caves.travels"
+ },
+ {
+  "name": "Over Tor",
+  "grid_ref": "SX557752",
+  "lat": 50.558693,
+  "lng": -4.038564,
+  "w3w": "blanked.essay.presses"
+ },
+ {
+  "name": "Peek Hill",
+  "grid_ref": "SX556699",
+  "lat": 50.511036,
+  "lng": -4.037921,
+  "w3w": "rots.grins.later"
+ },
+ {
+  "name": "Pen Beacon",
+  "grid_ref": "SX599629",
+  "lat": 50.449168,
+  "lng": -3.97469,
+  "w3w": "vine.historic.bungalows"
+ },
+ {
+  "name": "Pepperdon Rocks",
+  "grid_ref": "SX777854",
+  "lat": 50.6554,
+  "lng": -3.731499,
+  "w3w": "breakaway.sweetener.shopper"
+ },
+ {
+  "name": "Pew Tor",
+  "grid_ref": "SX532734",
+  "lat": 50.541893,
+  "lng": -4.073124,
+  "w3w": "conveying.mailbox.sentences"
+ },
+ {
+  "name": "Pil Tor",
+  "grid_ref": "SX734759",
+  "lat": 50.569091,
+  "lng": -3.789055,
+  "w3w": "loaning.goal.noting"
+ },
+ {
+  "name": "Pin Tor",
+  "grid_ref": "SX756887",
+  "lat": 50.684617,
+  "lng": -3.762303,
+  "w3w": "mailers.anchorman.registers"
+ },
+ {
+  "name": "Prowtytown Rocks",
+  "grid_ref": "SX528745",
+  "lat": 50.551678,
+  "lng": -4.079201,
+  "w3w": "proofs.brew.obstruct"
+ },
+ {
+  "name": "Pugglestone",
+  "grid_ref": "SX687876",
+  "lat": 50.673213,
+  "lng": -3.859531,
+  "w3w": "winded.pulse.adhesive"
+ },
+ {
+  "name": "Pupers Rock",
+  "grid_ref": "SX672673",
+  "lat": 50.490415,
+  "lng": -3.873491,
+  "w3w": "shield.user.breached"
+ },
+ {
+  "name": "Rabbit Tor",
+  "grid_ref": "SX634698",
+  "lat": 50.51201,
+  "lng": -3.927944,
+  "w3w": "samples.coaching.untruth"
+ },
+ {
+  "name": "Ravens Rock",
+  "grid_ref": "SX730715",
+  "lat": 50.529454,
+  "lng": -3.793199,
+  "w3w": "completed.teacher.squeaking"
+ },
+ {
+  "name": "Ravens Tor (Lustleigh)",
+  "grid_ref": "SX761819",
+  "lat": 50.623602,
+  "lng": -3.752951,
+  "w3w": "together.evaporate.stuffing"
+ },
+ {
+  "name": "Ravens Tor (Lydford)",
+  "grid_ref": "SX504840",
+  "lat": 50.636443,
+  "lng": -4.116882,
+  "w3w": "showrooms.wheat.pricing"
+ },
+ {
+  "name": "Rippon Tor",
+  "grid_ref": "SX746755",
+  "lat": 50.565754,
+  "lng": -3.771984,
+  "w3w": "dusted.heave.yummy"
+ },
+ {
+  "name": "Rival Tor",
+  "grid_ref": "SX642881",
+  "lat": 50.676674,
+  "lng": -3.923362,
+  "w3w": "swells.hedgehog.tonic"
+ },
+ {
+  "name": "Roborough Rock",
+  "grid_ref": "SX515672",
+  "lat": 50.485745,
+  "lng": -4.094631,
+  "w3w": "vase.even.carbonate"
+ },
+ {
+  "name": "Rook Tor",
+  "grid_ref": "SX603616",
+  "lat": 50.437579,
+  "lng": -3.968574,
+  "w3w": "presuming.allowable.payback"
+ },
+ {
+  "name": "Roos Tor",
+  "grid_ref": "SX543765",
+  "lat": 50.570029,
+  "lng": -4.058825,
+  "w3w": "foremost.ironic.motion"
+ },
+ {
+  "name": "Rough Tor (Dart)",
+  "grid_ref": "SX605798",
+  "lat": 50.601202,
+  "lng": -3.972569,
+  "w3w": "thrilled.evolution.wedding"
+ },
+ {
+  "name": "Rough Tor (Burrator)",
+  "grid_ref": "SX576684",
+  "lat": 50.498045,
+  "lng": -4.00916,
+  "w3w": "verdict.cabbies.launched"
+ },
+ {
+  "name": "Round Hill Tor",
+  "grid_ref": "SX605740",
+  "lat": 50.549074,
+  "lng": -3.970392,
+  "w3w": "students.fuse.chapters"
+ },
+ {
+  "name": "Row Tor (Dart)",
+  "grid_ref": "SX623801",
+  "lat": 50.604326,
+  "lng": -3.947261,
+  "w3w": "implanted.hypocrite.reply"
+ },
+ {
+  "name": "Row Tor (Okement)",
+  "grid_ref": "SX592916",
+  "lat": 50.70694,
+  "lng": -3.995417,
+  "w3w": "diverts.popular.gracing"
+ },
+ {
+  "name": "Rowden Tor",
+  "grid_ref": "SX699758",
+  "lat": 50.567422,
+  "lng": -3.838417,
+  "w3w": "shell.crank.pies"
+ },
+ {
+  "name": "Rowdon Rock",
+  "grid_ref": "SX811860",
+  "lat": 50.661498,
+  "lng": -3.683616,
+  "w3w": "writers.quieter.hologram"
+ },
+ {
+  "name": "Royal Hill",
+  "grid_ref": "SX617726",
+  "lat": 50.536777,
+  "lng": -3.952945,
+  "w3w": "necklaces.inflates.skyrocket"
+ },
+ {
+  "name": "Rugglestone Rock",
+  "grid_ref": "SX723764",
+  "lat": 50.573345,
+  "lng": -3.804752,
+  "w3w": "replays.unionists.along"
+ },
+ {
+  "name": "Rundlestone Tor",
+  "grid_ref": "SX575746",
+  "lat": 50.553743,
+  "lng": -4.012939,
+  "w3w": "flatten.superhero.scanning"
+ },
+ {
+  "name": "Saddle Tor",
+  "grid_ref": "SX750763",
+  "lat": 50.573031,
+  "lng": -3.766608,
+  "w3w": "necklace.chuckling.marble"
+ },
+ {
+  "name": "Saddlesborough",
+  "grid_ref": "SX558632",
+  "lat": 50.45087,
+  "lng": -4.032516,
+  "w3w": "argue.ditching.gossip"
+ },
+ {
+  "name": "Sampford Tor",
+  "grid_ref": "SX531731",
+  "lat": 50.539172,
+  "lng": -4.074416,
+  "w3w": "jigsaw.printouts.drain"
+ },
+ {
+  "name": "Sandy Hole Rocks (North)",
+  "grid_ref": "SX620816",
+  "lat": 50.617737,
+  "lng": -3.952056,
+  "w3w": "pasta.keyboards.outer"
+ },
+ {
+  "name": "Sandy Hole Rocks (South)",
+  "grid_ref": "SX623813",
+  "lat": 50.615111,
+  "lng": -3.947707,
+  "w3w": "notch.skills.insects"
+ },
+ {
+  "name": "Scarey Tor",
+  "grid_ref": "SX607924",
+  "lat": 50.714492,
+  "lng": -3.974489,
+  "w3w": "compounds.expiring.preparing"
+ },
+ {
+  "name": "Scatter Rock",
+  "grid_ref": "SX820855",
+  "lat": 50.657187,
+  "lng": -3.670728,
+  "w3w": "novelists.parrot.wiring"
+ },
+ {
+  "name": "Scobitor",
+  "grid_ref": "SX723750",
+  "lat": 50.560761,
+  "lng": -3.804271,
+  "w3w": "removals.sandwich.dance"
+ },
+ {
+  "name": "Scorhill Tor",
+  "grid_ref": "SX658871",
+  "lat": 50.668057,
+  "lng": -3.900367,
+  "w3w": "assembles.vanilla.awake"
+ },
+ {
+  "name": "Setters Tor",
+  "grid_ref": "SX532779",
+  "lat": 50.582335,
+  "lng": -4.0749,
+  "w3w": "minivans.blanks.lake"
+ },
+ {
+  "name": "Shadyback Tor",
+  "grid_ref": "SX566650",
+  "lat": 50.467243,
+  "lng": -4.021945,
+  "w3w": "rotations.informed.twin"
+ },
+ {
+  "name": "Shapley Tor",
+  "grid_ref": "SX698820",
+  "lat": 50.623127,
+  "lng": -3.842002,
+  "w3w": "coasting.revives.rejoiced"
+ },
+ {
+  "name": "Shaptor Rock",
+  "grid_ref": "SX809808",
+  "lat": 50.614715,
+  "lng": -3.684771,
+  "w3w": "voices.phantom.salmon"
+ },
+ {
+  "name": "Sharp Tor (Burrator)",
+  "grid_ref": "SX586681",
+  "lat": 50.495591,
+  "lng": -3.994955,
+  "w3w": "rules.stag.dangerously"
+ },
+ {
+  "name": "Sharp Tor (Dartmeet)",
+  "grid_ref": "SX686730",
+  "lat": 50.541964,
+  "lng": -3.855774,
+  "w3w": "pizzeria.bump.wordplay"
+ },
+ {
+  "name": "Sharp Tor (Erme)",
+  "grid_ref": "SX648617",
+  "lat": 50.439532,
+  "lng": -3.90528,
+  "w3w": "cartoons.polygraph.curvy"
+ },
+ {
+  "name": "Sharp Tor (Lydford)",
+  "grid_ref": "SX550848",
+  "lat": 50.644796,
+  "lng": -4.052191,
+  "w3w": "overlooks.sparkles.cleans"
+ },
+ {
+  "name": "Sharp Tor (Peter Tavy)",
+  "grid_ref": "SX524770",
+  "lat": 50.574045,
+  "lng": -4.085835,
+  "w3w": "belonging.overpaid.waxer"
+ },
+ {
+  "name": "Sharp Tor (Tavy Cleave)",
+  "grid_ref": "SX554832",
+  "lat": 50.630516,
+  "lng": -4.045912,
+  "w3w": "sank.theory.jams"
+ },
+ {
+  "name": "Sharp Tor (Teign)",
+  "grid_ref": "SX728898",
+  "lat": 50.693898,
+  "lng": -3.802296,
+  "w3w": "credited.eggshell.number"
+ },
+ {
+  "name": "Sharp Tor (Widecombe)",
+  "grid_ref": "SX728780",
+  "lat": 50.587836,
+  "lng": -3.798242,
+  "w3w": "lots.homing.topics"
+ },
+ {
+  "name": "Sharpitor (Burrator)",
+  "grid_ref": "SX559703",
+  "lat": 50.514705,
+  "lng": -4.033847,
+  "w3w": "fatigued.monitors.quietest"
+ },
+ {
+  "name": "Sharpitor (Lustleigh)",
+  "grid_ref": "SX772814",
+  "lat": 50.61934,
+  "lng": -3.737242,
+  "w3w": "enacts.decimals.elder"
+ },
+ {
+  "name": "Shaugh Beacon",
+  "grid_ref": "SX547635",
+  "lat": 50.453294,
+  "lng": -4.048117,
+  "w3w": "fend.hotels.cans"
+ },
+ {
+  "name": "Shavercombe Tor",
+  "grid_ref": "SX593661",
+  "lat": 50.477784,
+  "lng": -3.984339,
+  "w3w": "boards.poet.proof"
+ },
+ {
+  "name": "Sheepstor",
+  "grid_ref": "SX565681",
+  "lat": 50.49508,
+  "lng": -4.024544,
+  "w3w": "scan.nests.paddlers"
+ },
+ {
+  "name": "Shell Top",
+  "grid_ref": "SX596637",
+  "lat": 50.456286,
+  "lng": -3.979213,
+  "w3w": "trace.headstone.octagonal"
+ },
+ {
+  "name": "Shelstone Tor",
+  "grid_ref": "SX557898",
+  "lat": 50.689905,
+  "lng": -4.044248,
+  "w3w": "petty.sudden.swimsuits"
+ },
+ {
+  "name": "Shilstone Tor",
+  "grid_ref": "SX658901",
+  "lat": 50.695021,
+  "lng": -3.901457,
+  "w3w": "good.paces.politics"
+ },
+ {
+  "name": "Shipley Tor",
+  "grid_ref": "SX685631",
+  "lat": 50.452958,
+  "lng": -3.853697,
+  "w3w": "haircuts.dart.debater"
+ },
+ {
+  "name": "Sittaford Tor",
+  "grid_ref": "SX633829",
+  "lat": 50.629727,
+  "lng": -3.934171,
+  "w3w": "examiner.patrolled.viewing"
+ },
+ {
+  "name": "Smallacombe Rocks",
+  "grid_ref": "SX755782",
+  "lat": 50.590216,
+  "lng": -3.760187,
+  "w3w": "lakes.driftwood.patching"
+ },
+ {
+  "name": "Snappers Tor",
+  "grid_ref": "SX573693",
+  "lat": 50.506061,
+  "lng": -4.013731,
+  "w3w": "score.miss.vandalism"
+ },
+ {
+  "name": "Sourton Tors",
+  "grid_ref": "SX542898",
+  "lat": 50.68953,
+  "lng": -4.065469,
+  "w3w": "mission.chaos.script"
+ },
+ {
+  "name": "South Hessary Tor",
+  "grid_ref": "SX596723",
+  "lat": 50.53358,
+  "lng": -3.982446,
+  "w3w": "buying.fall.approvals"
+ },
+ {
+  "name": "Stannon Tor",
+  "grid_ref": "SX646811",
+  "lat": 50.613853,
+  "lng": -3.915143,
+  "w3w": "kidney.touches.dress"
+ },
+ {
+  "name": "Steeperton Tor",
+  "grid_ref": "SX618887",
+  "lat": 50.681501,
+  "lng": -3.957533,
+  "w3w": "stutter.stooping.adventure"
+ },
+ {
+  "name": "Stenga Tor",
+  "grid_ref": "SX568880",
+  "lat": 50.674,
+  "lng": -4.027988,
+  "w3w": "agreed.walked.focus"
+ },
+ {
+  "name": "Stoneslade Tor",
+  "grid_ref": "SX710779",
+  "lat": 50.586542,
+  "lng": -3.823622,
+  "w3w": "healthier.fights.inert"
+ },
+ {
+  "name": "Stonetor (Hill)",
+  "grid_ref": "SX648857",
+  "lat": 50.655243,
+  "lng": -3.913997,
+  "w3w": "brisk.prancing.sway"
+ },
+ {
+  "name": "Strane Tor",
+  "grid_ref": "SX621718",
+  "lat": 50.529681,
+  "lng": -3.947008,
+  "w3w": "wager.dial.useful"
+ },
+ {
+  "name": "Swell Tor",
+  "grid_ref": "SX560733",
+  "lat": 50.541691,
+  "lng": -4.033597,
+  "w3w": "basis.like.remission"
+ },
+ {
+  "name": "Tavy Cleave Tors",
+  "grid_ref": "SX553830",
+  "lat": 50.628694,
+  "lng": -4.047247,
+  "w3w": "elbowing.says.eyeliner"
+ },
+ {
+  "name": "Thornworthy Tor",
+  "grid_ref": "SX663851",
+  "lat": 50.650197,
+  "lng": -3.892573,
+  "w3w": "soak.develops.worms"
+ },
+ {
+  "name": "Three Barrows",
+  "grid_ref": "SX652626",
+  "lat": 50.447714,
+  "lng": -3.899975,
+  "w3w": "forkful.extension.dressy"
+ },
+ {
+  "name": "Top Tor",
+  "grid_ref": "SX735762",
+  "lat": 50.571809,
+  "lng": -3.787746,
+  "w3w": "refers.strikers.hooked"
+ },
+ {
+  "name": "Tor Rocks",
+  "grid_ref": "SX640591",
+  "lat": 50.415978,
+  "lng": -3.915596,
+  "w3w": "given.quality.exonerate"
+ },
+ {
+  "name": "Tristis Rock",
+  "grid_ref": "SX638601",
+  "lat": 50.42492,
+  "lng": -3.918772,
+  "w3w": "published.wildfires.attention"
+ },
+ {
+  "name": "Tunhill Rocks",
+  "grid_ref": "SX731757",
+  "lat": 50.567228,
+  "lng": -3.793221,
+  "w3w": "worldwide.eyelashes.straddled"
+ },
+ {
+  "name": "Ugborough Beacon",
+  "grid_ref": "SX668591",
+  "lat": 50.416621,
+  "lng": -3.876208,
+  "w3w": "flopping.observers.duration"
+ },
+ {
+  "name": "Vixen Tor",
+  "grid_ref": "SX541742",
+  "lat": 50.549308,
+  "lng": -4.060745,
+  "w3w": "subject.massaged.hotspot"
+ },
+ {
+  "name": "Wacka Tor",
+  "grid_ref": "SX662621",
+  "lat": 50.443449,
+  "lng": -3.885719,
+  "w3w": "number.riders.teardrop"
+ },
+ {
+  "name": "Was Tor",
+  "grid_ref": "SX500829",
+  "lat": 50.626455,
+  "lng": -4.122089,
+  "w3w": "sadly.sifts.sharpened"
+ },
+ {
+  "name": "Watern Tor",
+  "grid_ref": "SX628869",
+  "lat": 50.66556,
+  "lng": -3.942718,
+  "w3w": "action.dustbin.doped"
+ },
+ {
+  "name": "Welstor Rock",
+  "grid_ref": "SX737730",
+  "lat": 50.543089,
+  "lng": -3.783837,
+  "w3w": "boards.nerd.buffoon"
+ },
+ {
+  "name": "West Mill Tor",
+  "grid_ref": "SX587909",
+  "lat": 50.700528,
+  "lng": -4.002226,
+  "w3w": "organ.irritable.assist"
+ },
+ {
+  "name": "Western Beacon",
+  "grid_ref": "SX654575",
+  "lat": 50.40192,
+  "lng": -3.895328,
+  "w3w": "zaps.hunter.overtones"
+ },
+ {
+  "name": "White Tor",
+  "grid_ref": "SX542786",
+  "lat": 50.588877,
+  "lng": -4.06106,
+  "w3w": "backdrop.flinch.observers"
+ },
+ {
+  "name": "Whitehill Tor",
+  "grid_ref": "SX575614",
+  "lat": 50.435108,
+  "lng": -4.007901,
+  "w3w": "extent.eased.widgets"
+ },
+ {
+  "name": "Whittenknowles Rocks",
+  "grid_ref": "SX584670",
+  "lat": 50.485656,
+  "lng": -3.997356,
+  "w3w": "guardian.timed.wonderfully"
+ },
+ {
+  "name": "Wild Tor",
+  "grid_ref": "SX622877",
+  "lat": 50.672608,
+  "lng": -3.951501,
+  "w3w": "timed.warrior.agency"
+ },
+ {
+  "name": "Willingstone Rock",
+  "grid_ref": "SX755887",
+  "lat": 50.684596,
+  "lng": -3.763718,
+  "w3w": "sneezed.twee.pegs"
+ },
+ {
+  "name": "Wind Tor",
+  "grid_ref": "SX707757",
+  "lat": 50.566701,
+  "lng": -3.827092,
+  "w3w": "rooting.objective.reboot"
+ },
+ {
+  "name": "Winter Tor",
+  "grid_ref": "SX609915",
+  "lat": 50.706451,
+  "lng": -3.971319,
+  "w3w": "masses.market.stepping"
+ },
+ {
+  "name": "Wooder Goyle Rocks",
+  "grid_ref": "SX716778",
+  "lat": 50.585775,
+  "lng": -3.815116,
+  "w3w": "spells.represent.crate"
+ },
+ {
+  "name": "Yar Tor",
+  "grid_ref": "SX677740",
+  "lat": 50.550749,
+  "lng": -3.868824,
+  "w3w": "fruit.lunge.work"
+ },
+ {
+  "name": "Yes Tor (Meavy)",
+  "grid_ref": "SX564725",
+  "lat": 50.5346,
+  "lng": -4.027647,
+  "w3w": "gaps.alpha.bracing"
+ },
+ {
+  "name": "Yes Tor (Okement)",
+  "grid_ref": "SX580901",
+  "lat": 50.693167,
+  "lng": -4.011824,
+  "w3w": "budding.volunteered.pronouns"
+ },
+ {
+  "name": "Zeal Tor",
+  "grid_ref": "SX673639",
+  "lat": 50.459878,
+  "lng": -3.870875,
+  "w3w": "drifter.arriving.rigs"
+ }
+]
