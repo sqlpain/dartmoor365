@@ -1,10 +1,11 @@
 import { Stack, router, useLocalSearchParams } from 'expo-router';
 import * as ImagePicker from 'expo-image-picker';
 import { useCallback, useEffect, useState } from 'react';
-import { Alert, Button, Image, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import { Alert, Button, Image, Platform, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 
 import { directionsUrl, formatDistance, nearestFacilities, openUrl, torsNear, w3wUrl, type Facility, type Kind } from '@/lib/nearby';
 import { useSession } from '@/lib/session';
+import { resizeForUpload } from '@/lib/images';
 import { supabase, type Photo, type Square } from '@/lib/supabase';
 
 const SECTIONS: { kind: Kind; title: string; empty: string }[] = [
@@ -65,7 +66,7 @@ function Nearby({ lat, lng }: { lat: number; lng: number }) {
   );
 }
 
-type ShownPhoto = Photo & { url?: string | null };
+type ShownPhoto = Photo & { url?: string | null; author?: string | null };
 
 export default function SquareScreen() {
   const n = Number(useLocalSearchParams<{ number: string }>().number);
@@ -89,7 +90,10 @@ export default function SquareScreen() {
       ? await supabase.storage.from('photos').createSignedUrls(rows.map((r) => r.storage_path), 3600)
       : { data: [] as { path: string | null; signedUrl: string }[] };
     const urls = new Map((signed.data ?? []).map((u) => [u.path, u.signedUrl]));
-    setPhotos(rows.map((r) => ({ ...r, url: urls.get(r.storage_path) })));
+    const ids = [...new Set(rows.map((r) => r.user_id))];
+    const pr = ids.length ? await supabase.from('profiles').select('id, display_name').in('id', ids) : { data: [] };
+    const names = new Map((pr.data ?? []).map((x) => [x.id, x.display_name]));
+    setPhotos(rows.map((r) => ({ ...r, url: urls.get(r.storage_path), author: names.get(r.user_id) })));
   }, [n, session]);
   useEffect(() => { load(); }, [load]);
 
@@ -103,9 +107,12 @@ export default function SquareScreen() {
 
   async function upload() {
     if (!session) return router.push('/login');
-    const pick = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.8 });
+    const pick = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'] });
     if (pick.canceled) return;
-    const blob = await (await fetch(pick.assets[0].uri)).blob();
+    const a = pick.assets[0];
+    // Resize on the device first: long edge 1600px, JPEG 80%.
+    const img = await resizeForUpload(a.uri, a.width, a.height);
+    const blob = await (await fetch(img.uri)).blob();
     const path = `${session.user.id}/${n}-${Date.now()}.jpg`;
     const up = await supabase.storage.from('photos').upload(path, blob, { contentType: 'image/jpeg' });
     if (up.error) return Alert.alert('Upload failed', up.error.message);
@@ -113,6 +120,24 @@ export default function SquareScreen() {
       user_id: session.user.id, square_number: n, storage_path: path, is_public: makePublic,
     });
     if (ins.error) Alert.alert('Error', ins.error.message); else load();
+  }
+
+  async function removePhoto(p: ShownPhoto) {
+    const { error } = await supabase.from('photos').delete().eq('id', p.id);
+    if (error) return Alert.alert('Error', error.message);
+    await supabase.storage.from('photos').remove([p.storage_path]);
+    load();
+  }
+  function confirmRemove(p: ShownPhoto) {
+    if (Platform.OS === 'web') { if (window.confirm('Delete this photo?')) removePhoto(p); return; }
+    Alert.alert('Delete this photo?', undefined, [
+      { text: 'Cancel', style: 'cancel' }, { text: 'Delete', style: 'destructive', onPress: () => removePhoto(p) }]);
+  }
+  async function report(p: ShownPhoto) {
+    if (!session) return router.push('/login');
+    const { error } = await supabase.from('photo_reports').insert({ photo_id: p.id, reporter_id: session.user.id });
+    Alert.alert(error ? (error.code === '23505' ? 'You already reported this photo' : 'Error') : 'Thanks, reported',
+      error && error.code !== '23505' ? error.message : undefined);
   }
 
   return (
@@ -136,7 +161,13 @@ export default function SquareScreen() {
         {photos.map((p) => (
           <View key={p.id}>
             {p.url ? <Image source={{ uri: p.url }} style={s.img} /> : null}
-            <Text style={s.tag}>{p.is_public ? 'Public' : 'Private'}</Text>
+            <Text style={s.tag}>
+              {p.hidden ? 'Hidden after reports' : p.is_public ? 'Public' : 'Private'}
+              {p.author && p.user_id !== session?.user.id ? ` · ${p.author}` : ''}
+            </Text>
+            {p.user_id === session?.user.id
+              ? <Button title="Delete" color="#b00020" onPress={() => confirmRemove(p)} />
+              : <Button title="Report" color="#888" onPress={() => report(p)} />}
           </View>
         ))}
       </View>

@@ -24,5 +24,6 @@ export type Square = {
 };
 export type Photo = {
   id: string; user_id: string; square_number: number; storage_path: string;
-  caption: string | null; is_public: boolean; created_at: string;
+  caption: string | null; is_public: boolean; hidden: boolean; created_at: string;
 };
+export type Profile = { id: string; display_name: string | null; avatar_path: string | null };
