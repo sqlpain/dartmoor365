@@ -1,12 +1,13 @@
 import * as ImagePicker from 'expo-image-picker';
 import { Stack, router } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
-import { Alert, Button, Image, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Alert, Image, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 
-import { ProgressBar } from '@/components/progress-bar';
+import { Button, ProgressBar } from '@/components/ui';
 import { resizeForUpload } from '@/lib/images';
 import { useSession } from '@/lib/session';
 import { supabase, type Profile } from '@/lib/supabase';
+import { color, font, radius, space, type } from '@/theme';
 
 export default function ProfileScreen() {
   const { session, ready } = useSession();
@@ -70,23 +71,27 @@ export default function ProfileScreen() {
       <Stack.Screen options={{ title: 'Profile' }} />
       <View style={s.center}>
         {avatarUrl ? <Image source={{ uri: avatarUrl }} style={s.avatar} /> : <View style={[s.avatar, s.blank]}><Text style={s.initial}>{(name || '?')[0].toUpperCase()}</Text></View>}
-        <Button title="Change picture" onPress={changeAvatar} disabled={busy} />
+        <Button title="Change picture" variant="quiet" onPress={changeAvatar} disabled={busy} />
       </View>
-      <Text style={s.label}>Display name (shown next to your public photos)</Text>
-      <TextInput style={s.input} value={name} onChangeText={setName} maxLength={40} />
-      <Button title="Save name" onPress={saveName} disabled={busy || name.trim() === (profile?.display_name ?? '')} />
-      <ProgressBar done={visited} total={total} />
-      <Text>{photoCount} photo{photoCount === 1 ? '' : 's'} uploaded</Text>
-      <Button title="Sign out" onPress={async () => { await supabase.auth.signOut(); router.replace('/'); }} />
+      <View style={s.panel}>
+        <ProgressBar done={visited} total={total} />
+        <Text style={type.small}>{photoCount} photo{photoCount === 1 ? '' : 's'} uploaded</Text>
+      </View>
+      <View style={{ gap: space.sm }}>
+        <Text style={type.label}>Display name, shown next to your public photos</Text>
+        <TextInput style={s.input} value={name} onChangeText={setName} maxLength={40} />
+        <Button title="Save name" variant="secondary" onPress={saveName} disabled={busy || name.trim() === (profile?.display_name ?? '')} />
+      </View>
+      <Button title="Sign out" variant="danger" onPress={async () => { await supabase.auth.signOut(); router.replace('/'); }} />
     </ScrollView>
   );
 }
 const s = StyleSheet.create({
-  page: { padding: 16, gap: 12, maxWidth: 500, width: '100%', alignSelf: 'center' },
-  center: { alignItems: 'center', gap: 8 },
+  page: { padding: space.lg, gap: space.xl, maxWidth: 500, width: '100%', alignSelf: 'center' },
+  center: { alignItems: 'center', gap: space.xs },
   avatar: { width: 96, height: 96, borderRadius: 48 },
-  blank: { backgroundColor: '#dfe8d6', alignItems: 'center', justifyContent: 'center' },
-  initial: { fontSize: 40, color: '#355a2b' },
-  label: { fontSize: 12, color: '#666' },
-  input: { borderWidth: 1, borderColor: '#bbb', borderRadius: 6, padding: 8, fontSize: 16 },
+  blank: { backgroundColor: color.visitedSoft, alignItems: 'center', justifyContent: 'center' },
+  initial: { fontFamily: font.display, fontSize: 40, color: color.moss },
+  panel: { padding: space.lg, borderRadius: radius.md, backgroundColor: color.surface, borderWidth: 1, borderColor: color.line, gap: space.xs },
+  input: { borderWidth: 1, borderColor: color.line, borderRadius: radius.md, paddingHorizontal: space.md, minHeight: 48, fontFamily: font.body, fontSize: 16, color: color.ink, backgroundColor: color.surface },
 });

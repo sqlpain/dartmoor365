@@ -1,6 +1,9 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { Alert, Button, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Alert, StyleSheet, Text, TextInput, View } from 'react-native';
+
+import { Button } from '@/components/ui';
+import { color, font, radius, space, type } from '@/theme';
 
 import { supabase } from '@/lib/supabase';
 
@@ -23,16 +26,21 @@ export default function Login() {
 
   return (
     <View style={s.wrap}>
-      <Text style={s.h}>Sign in to track squares and upload photos</Text>
-      <TextInput style={s.in} placeholder="Email" autoCapitalize="none" keyboardType="email-address" value={email} onChangeText={setEmail} />
-      <TextInput style={s.in} placeholder="Password" secureTextEntry value={password} onChangeText={setPassword} />
-      <Button title="Sign in" onPress={() => go('in')} disabled={busy} />
-      <Button title="Create account" onPress={() => go('up')} disabled={busy} />
+      <Text style={type.title} accessibilityRole="header">Keep your own record</Text>
+      <Text style={type.body}>Tick off the squares you have visited and keep your photos, private or public.</Text>
+      <View style={s.form}>
+        <Text style={type.label}>Email</Text>
+        <TextInput style={s.in} autoCapitalize="none" autoComplete="email" keyboardType="email-address" value={email} onChangeText={setEmail} />
+        <Text style={type.label}>Password</Text>
+        <TextInput style={s.in} secureTextEntry autoComplete="current-password" value={password} onChangeText={setPassword} />
+      </View>
+      <Button title="Sign in" onPress={() => go('in')} busy={busy} />
+      <Button title="Create account" variant="secondary" onPress={() => go('up')} disabled={busy} />
     </View>
   );
 }
 const s = StyleSheet.create({
-  wrap: { padding: 24, gap: 12, maxWidth: 420, width: '100%', alignSelf: 'center' },
-  h: { fontSize: 18, fontWeight: '600' },
-  in: { borderWidth: 1, borderColor: '#bbb', borderRadius: 8, padding: 10 },
+  wrap: { padding: space.xl, gap: space.lg, maxWidth: 420, width: '100%', alignSelf: 'center' },
+  form: { gap: space.sm },
+  in: { borderWidth: 1, borderColor: color.line, borderRadius: radius.md, paddingHorizontal: space.md, minHeight: 48, fontFamily: font.body, fontSize: 16, color: color.ink, backgroundColor: color.surface },
 });

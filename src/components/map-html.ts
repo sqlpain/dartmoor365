@@ -36,14 +36,14 @@ function setVisited(labels){
 map.on('load', function(){
   map.addSource('sq',{type:'geojson',data:data});
   map.addLayer({id:'sq-fill',type:'fill',source:'sq',paint:{
-    'fill-color':['case',['get','visited'],'#2f8f3a',['get','bonus'],'#e0a82e','#3b6ea8'],
+    'fill-color':['case',['get','visited'],'#4E8B43',['get','bonus'],'#B97C12','#35603A'],
     'fill-opacity':['case',['get','visited'],0.55,0.2]}});
-  map.addLayer({id:'sq-line',type:'line',source:'sq',paint:{'line-color':'#234','line-width':0.8}});
+  map.addLayer({id:'sq-line',type:'line',source:'sq',paint:{'line-color':'#27472B','line-width':0.8}});
   map.addLayer({id:'sq-label',type:'symbol',source:'sq',minzoom:10,
-    layout:{'text-field':['get','label'],'text-size':12},paint:{'text-color':'#123','text-halo-color':'#fff','text-halo-width':1.2}});
+    layout:{'text-field':['get','label'],'text-size':12},paint:{'text-color':'#1E2A21','text-halo-color':'#fff','text-halo-width':1.2}});
   map.addSource('parking',{type:'geojson',data:carParks});
   map.addLayer({id:'parking',type:'circle',source:'parking',minzoom:9,paint:{'circle-radius':['interpolate',['linear'],['zoom'],9,3,14,8],
-    'circle-color':'#1b5fbf','circle-stroke-color':'#fff','circle-stroke-width':1.5}});
+    'circle-color':'#3F5F7A','circle-stroke-color':'#fff','circle-stroke-width':1.5}});
   map.addLayer({id:'parking-label',type:'symbol',source:'parking',minzoom:12,layout:{'text-field':'P','text-size':11},paint:{'text-color':'#fff'}});
   map.on('click','parking',function(e){ var p=e.features[0].properties;
     new mapboxgl.Popup().setLngLat(e.features[0].geometry.coordinates).setText(p.name+(p.fee==='yes'?' (pay)':p.fee==='no'?' (free)':'')).addTo(map); });
