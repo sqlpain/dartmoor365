@@ -5,51 +5,188 @@
   },
   "summaries": [
     {
-      "label": "L18",
-      "title": "Haytor Rocks",
-      "summary": "A square dominated by one of the park's best-known granite outcrops, a pair of rounded masses that rise abruptly from the eastern edge of the high moor. Beside it lie the remains of the 19th-century granite quarries, whose horse-drawn tramway ran on granite rails to a canal many miles away.",
-      "look_out_for": "The granite tramway rails set into the turf; the quarry hollows below the rocks.",
+      "label": "A7",
+      "title": "Okehampton Castle",
+      "summary": "The north-western corner of the grid sits on the edge of Okehampton, where the East and West Okement rivers meet below the moor. A ruined Norman castle, enlarged by the Courtenay family in the 14th century, stands on a wooded ridge above the river.",
+      "look_out_for": "The keep on its mound and the ruined great hall; woodland paths beside the river.",
       "features": [
-        "Haytor Rocks",
-        "Haytor granite tramway",
-        "Haytor quarries"
+        "Okehampton Castle",
+        "East Okement River",
+        "West Okement River"
       ],
       "confidence": "inferred",
       "status": "draft"
     },
     {
-      "label": "L9",
-      "title": "Wistman's Wood",
-      "summary": "A tiny, ancient woodland of stunted oaks growing among moss-covered granite boulders above the West Dart. It is one of the highest oak woods in Britain and a famous example of upland woodland that has survived on the moor.",
-      "look_out_for": "Lichen- and moss-draped oaks; the boulder-strewn slope beneath them.",
+      "label": "A8",
+      "title": "Okehampton Camp and Station",
+      "summary": "East of the town, the square holds the railway station that reopened the line to the moor, and the long-established army camp at the foot of the northern ranges. Roads and the A30 corridor cut across a landscape of enclosed fields.",
+      "look_out_for": "The station and its heritage railway; red flags and warning signs on the moor beyond.",
       "features": [
-        "Wistman's Wood",
-        "West Dart River"
+        "Okehampton railway station",
+        "Okehampton Camp"
       ],
       "confidence": "inferred",
       "status": "draft"
     },
     {
-      "label": "K11",
-      "title": "Postbridge",
-      "summary": "A square centred on the old crossing of the East Dart, where a medieval clapper bridge of huge granite slabs still spans the river. The village grew up around the routes that crossed the central moor, and the square mixes river, farmland and forest edge.",
-      "look_out_for": "The clapper bridge beside the modern road bridge.",
+      "label": "A9",
+      "title": "Okehampton Hamlets farmland",
+      "summary": "Mostly enclosed pasture on the northern fringe of the park, with a scatter of farms and sunken lanes between the town and Belstone Common. Little is mapped here that stands out, so the square rewards a quiet lane walk more than a landmark.",
+      "look_out_for": "Hedgebanks and old farm gateways.",
       "features": [
-        "Postbridge clapper bridge",
-        "East Dart River"
+        "Okehampton Hamlets"
+      ],
+      "confidence": "guess",
+      "status": "draft"
+    },
+    {
+      "label": "A10",
+      "title": "Skaigh and the Taw's northern bank",
+      "summary": "Farmland and lanes above the River Taw, falling toward the northern boundary where the moor gives way to Devon farmland. It forms the approach to Belstone from the north.",
+      "look_out_for": "Lane-side hedges and views south to the tors.",
+      "features": [
+        "River Taw",
+        "Skaigh"
+      ],
+      "confidence": "guess",
+      "status": "draft"
+    },
+    {
+      "label": "A11",
+      "title": "Sticklepath",
+      "summary": "A small village strung along the old road beneath the northern edge of the moor, with the Taw tumbling past. Its water-powered edge-tool forge, now preserved, is one of the area's best industrial survivals.",
+      "look_out_for": "The forge and its waterwheel; the stream running through the village.",
+      "features": [
+        "Sticklepath",
+        "Finch Foundry",
+        "River Taw"
       ],
       "confidence": "inferred",
       "status": "draft"
     },
     {
-      "label": "I15",
-      "title": "Grimspound",
-      "summary": "A square holding a late Bronze Age enclosure, a walled ring of stone around a score or more of hut circles on a sheltered hillside above a stream. It is among the most complete prehistoric settlements on the moor.",
-      "look_out_for": "The entrance with its paved approach; the hut circle foundations inside the wall.",
+      "label": "A12",
+      "title": "Taw valley and South Zeal fringe",
+      "summary": "The northern edge of the park near the A30, with enclosed land and old routes running toward South Zeal. The moor proper begins just to the south.",
+      "look_out_for": "The line of the old road; views to Cosdon Hill.",
       "features": [
-        "Grimspound",
-        "Hookney Tor",
-        "Challacombe"
+        "South Zeal",
+        "A30"
+      ],
+      "confidence": "guess",
+      "status": "draft"
+    },
+    {
+      "label": "B6",
+      "title": "Meldon Viaduct and Quarry",
+      "summary": "A square cut by the West Okement valley, with a tall railway viaduct crossing it and a large quarry that supplied railway ballast. Industrial heritage and river scenery sit side by side.",
+      "look_out_for": "The viaduct high above the valley; the quarry rim and the old railway line now used as a path.",
+      "features": [
+        "Meldon Viaduct",
+        "Meldon Quarry",
+        "West Okement River"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "B7",
+      "title": "West Okement slopes",
+      "summary": "Open ground between the Meldon valley and the moor edge, with grassy slopes, scattered thorn and glimpses of Okehampton and the high northern tors.",
+      "look_out_for": "Long views along the Okement valley.",
+      "features": [
+        "West Okement River",
+        "Okehampton Common"
+      ],
+      "confidence": "guess",
+      "status": "draft"
+    },
+    {
+      "label": "B8",
+      "title": "Okehampton Common",
+      "summary": "Rough common land climbing from the town edge toward the military training area, crossed by tracks used by walkers heading for the high ground.",
+      "look_out_for": "Track junctions and boundary markers; notices about live firing.",
+      "features": [
+        "Okehampton Common",
+        "Dartmoor Training Area"
+      ],
+      "confidence": "guess",
+      "status": "draft"
+    },
+    {
+      "label": "B9",
+      "title": "Belstone Tor and the Nine Stones",
+      "summary": "A tor-topped ridge rising above the River Taw, with a small stone circle of rough granite pillars on the moor edge below it. The circle is the subject of old local legend, though its stones are modest in height.",
+      "look_out_for": "Belstone Tor's rocks; the Nine Stones circle; the long Irishman's Wall on the common.",
+      "features": [
+        "Belstone Tor",
+        "Nine Stones",
+        "Oke Tor",
+        "Irishman's Wall"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "B10",
+      "title": "Belstone",
+      "summary": "A compact moorland-edge village of granite cottages around a green, with old stocks and a church in the centre. The Taw runs through a wooded cleave just below it and walkers set out from here onto the tors.",
+      "look_out_for": "The village green and stocks; the cleave footpath beside the river.",
+      "features": [
+        "Belstone village",
+        "River Taw",
+        "Belstone Cleave"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "B11",
+      "title": "Taw valley below Belstone",
+      "summary": "The Taw turns north and east through steep wooded ground and small fields, past old farms and stone bridges. It is the quiet middle section between the village and Sticklepath.",
+      "look_out_for": "Riverside woodland and moss-covered stone walls.",
+      "features": [
+        "River Taw",
+        "Belstone Cleave"
+      ],
+      "confidence": "guess",
+      "status": "draft"
+    },
+    {
+      "label": "B12",
+      "title": "South Zeal",
+      "summary": "A long main-street village laid out in medieval times beside an old coaching road, with a granite market cross and a chapel. The open moor and Cosdon Hill rise immediately to the south.",
+      "look_out_for": "The village street; Cosdon Hill above.",
+      "features": [
+        "South Zeal",
+        "Cosdon Hill",
+        "Raybarrow Pool"
+      ],
+      "confidence": "guess",
+      "status": "draft"
+    },
+    {
+      "label": "B13",
+      "title": "Whiddon Down fringes",
+      "summary": "Gently rolling enclosed land on the northern boundary where moor and farmland meet. Lanes run south toward Throwleigh and the quieter eastern parishes.",
+      "look_out_for": "Quiet lanes and farm gateways.",
+      "features": [
+        "Whiddon Down",
+        "Throwleigh"
+      ],
+      "confidence": "guess",
+      "status": "draft"
+    },
+    {
+      "label": "E12",
+      "title": "Scorhill and Gidleigh Common",
+      "summary": "Open moorland above the North Teign with a prominent Bronze Age stone circle and the neighbouring commons. The circle's upright granite stones are set in a ring on a gentle slope with wide views.",
+      "look_out_for": "Scorhill stone circle; the clapper at Teignhead below.",
+      "features": [
+        "Scorhill stone circle",
+        "North Teign River",
+        "Gidleigh Common"
       ],
       "confidence": "inferred",
       "status": "draft"
@@ -68,27 +205,63 @@
       "status": "draft"
     },
     {
-      "label": "E12",
-      "title": "Scorhill and Gidleigh Common",
-      "summary": "Open moorland above the North Teign with a prominent Bronze Age stone circle and the neighbouring commons. The circle's upright granite stones are set in a ring on a gentle slope with wide views.",
-      "look_out_for": "Scorhill stone circle; the clapper at Teignhead below.",
+      "label": "I15",
+      "title": "Grimspound",
+      "summary": "A square holding a late Bronze Age enclosure, a walled ring of stone around a score or more of hut circles on a sheltered hillside above a stream. It is among the most complete prehistoric settlements on the moor.",
+      "look_out_for": "The entrance with its paved approach; the hut circle foundations inside the wall.",
       "features": [
-        "Scorhill stone circle",
-        "North Teign River",
-        "Gidleigh Common"
+        "Grimspound",
+        "Hookney Tor",
+        "Challacombe"
       ],
       "confidence": "inferred",
       "status": "draft"
     },
     {
-      "label": "N13",
-      "title": "Dartmeet",
-      "summary": "Where the East and West Dart meet and run on together in a steep, wooded gorge. A medieval bridge site and a busy road make this one of the most visited spots in the park, though the surrounding slopes are quieter.",
-      "look_out_for": "The confluence below the bridge; the stepping stones downstream.",
+      "label": "K11",
+      "title": "Postbridge",
+      "summary": "A square centred on the old crossing of the East Dart, where a medieval clapper bridge of huge granite slabs still spans the river. The village grew up around the routes that crossed the central moor, and the square mixes river, farmland and forest edge.",
+      "look_out_for": "The clapper bridge beside the modern road bridge.",
       "features": [
-        "Dartmeet",
-        "East Dart River",
+        "Postbridge clapper bridge",
+        "East Dart River"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "K17",
+      "title": "Hound Tor",
+      "summary": "A craggy tor rising above a high pasture, with the footings of a deserted medieval hamlet a short walk below it. The ruined longhouses and fields give a rare view of daily upland life in the Middle Ages.",
+      "look_out_for": "The long houses and corn-drying kiln among the bracken; the tor's tumbled rocks.",
+      "features": [
+        "Hound Tor",
+        "Hound Tor medieval settlement"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "L9",
+      "title": "Wistman's Wood",
+      "summary": "A tiny, ancient woodland of stunted oaks growing among moss-covered granite boulders above the West Dart. It is one of the highest oak woods in Britain and a famous example of upland woodland that has survived on the moor.",
+      "look_out_for": "Lichen- and moss-draped oaks; the boulder-strewn slope beneath them.",
+      "features": [
+        "Wistman's Wood",
         "West Dart River"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "L18",
+      "title": "Haytor Rocks",
+      "summary": "A square dominated by one of the park's best-known granite outcrops, a pair of rounded masses that rise abruptly from the eastern edge of the high moor. Beside it lie the remains of the 19th-century granite quarries, whose horse-drawn tramway ran on granite rails to a canal many miles away.",
+      "look_out_for": "The granite tramway rails set into the turf; the quarry hollows below the rocks.",
+      "features": [
+        "Haytor Rocks",
+        "Haytor granite tramway",
+        "Haytor quarries"
       ],
       "confidence": "inferred",
       "status": "draft"
@@ -107,13 +280,14 @@
       "status": "draft"
     },
     {
-      "label": "K17",
-      "title": "Hound Tor",
-      "summary": "A craggy tor rising above a high pasture, with the footings of a deserted medieval hamlet a short walk below it. The ruined longhouses and fields give a rare view of daily upland life in the Middle Ages.",
-      "look_out_for": "The long houses and corn-drying kiln among the bracken; the tor's tumbled rocks.",
+      "label": "N13",
+      "title": "Dartmeet",
+      "summary": "Where the East and West Dart meet and run on together in a steep, wooded gorge. A medieval bridge site and a busy road make this one of the most visited spots in the park, though the surrounding slopes are quieter.",
+      "look_out_for": "The confluence below the bridge; the stepping stones downstream.",
       "features": [
-        "Hound Tor",
-        "Hound Tor medieval settlement"
+        "Dartmeet",
+        "East Dart River",
+        "West Dart River"
       ],
       "confidence": "inferred",
       "status": "draft"
