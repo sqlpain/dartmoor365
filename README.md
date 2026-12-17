@@ -3,11 +3,7 @@
 Companion app (web, iOS, Android) for the book *Dartmoor 365*. One Expo (React Native) codebase, Supabase backend.
 
 ## Setup
-<<<<<<< HEAD
-1. Create a Supabase project, then run `supabase/migrations/0001_init.sql`, `0003_real_squares.sql` and `supabase/seed.sql`.
-=======
-1. The Supabase project `dartmoor365` (eu-west-2) already has the migrations and placeholder seed applied. For a fresh project, run `supabase/migrations/*.sql` then `supabase/seed.sql`.
->>>>>>> origin/claude/project-thread-1euop4
+1. The Supabase project `dartmoor365` (eu-west-2) has the scaffold migrations and the placeholder seed applied. Still to apply: `supabase/migrations/0003_real_squares.sql`, then the regenerated `supabase/seed.sql` (it overwrites the placeholders). For a fresh project, run `supabase/migrations/*.sql` then `supabase/seed.sql`.
 2. `cp .env.example .env` and fill in the project URL and publishable key.
 3. `npm install && npx expo start` (press `w` for web).
 
