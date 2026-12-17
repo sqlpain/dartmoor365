@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dartmoor 365 companion</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+ html,body{margin:0;height:100%;font:15px system-ui,sans-serif}
+ #map{position:absolute;inset:0 340px 0 0}
+ #side{position:absolute;top:0;right:0;bottom:0;width:340px;box-sizing:border-box;padding:14px;overflow:auto;background:#fafaf7;border-left:1px solid #ccc}
+ h1{font-size:18px;margin:0 0 4px} .muted{color:#666;font-size:13px}
+ button{padding:6px 10px;margin:4px 4px 4px 0;cursor:pointer}
+ #gallery{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
+ #gallery img{width:100%;border-radius:4px}
+ @media(max-width:700px){#map{inset:0 0 45% 0}#side{top:55%;width:auto;left:0;border-left:0;border-top:1px solid #ccc}}
+</style></head><body>
+<div id="map"></div>
+<div id="side">
+ <h1>Dartmoor 365</h1>
+ <div class="muted" id="stats"></div>
+ <hr>
+ <div id="panel" class="muted">Tap a square on the map.</div>
+ <p class="muted">Prototype: ticks and photos are stored only in this browser. Grid origin is fitted, not official.</p>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const KEY='d365-visited', visited=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'));
+const photos={}; // label -> [objectURL] (session only until Supabase storage is wired up)
+const map=L.map('map').setView([50.58,-3.95],10);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
+const layers={};let selected=null;
+const style=f=>({weight:selected===f.id?3:1,color:selected===f.id?'#c00':'#1b5e20',
+  fillColor:visited.has(f.id)?'#2e7d32':'#ffffff',fillOpacity:visited.has(f.id)?.55:.08});
+function stats(){document.getElementById('stats').textContent=`${visited.size} of ${Object.keys(layers).length} squares visited`}
+function show(f){
+  selected=f.id;Object.values(layers).forEach(l=>l.setStyle(style(l.feature)));
+  const p=document.getElementById('panel'),v=visited.has(f.id);
+  p.innerHTML=`<h1>Square ${f.id}${f.properties.bonus?' (bonus)':''}</h1>
+   <div class="muted">SW corner ${f.properties.sw_grid_ref}</div>
+   <button id="tick">${v?'Mark not visited':'Mark visited'}</button>
+   <label><button onclick="this.nextElementSibling.click()">Add photo</button><input type="file" accept="image/*" hidden></label>
+   <div class="muted">Summary: coming soon.</div><div id="gallery"></div>`;
+  document.getElementById('tick').onclick=()=>{visited.has(f.id)?visited.delete(f.id):visited.add(f.id);
+    localStorage.setItem(KEY,JSON.stringify([...visited]));layers[f.id].setStyle(style(f));stats();show(f)};
+  p.querySelector('input').onchange=e=>{for(const file of e.target.files)(photos[f.id]??=[]).push(URL.createObjectURL(file));show(f)};
+  document.getElementById('gallery').innerHTML=(photos[f.id]||[]).map(u=>`<img src="${u}">`).join('');
+}
+fetch('squares.geojson').then(r=>r.json()).then(g=>{
+  L.geoJSON(g,{style,onEachFeature:(f,l)=>{layers[f.id]=l;l.on('click',()=>show(f))}}).addTo(map);
+  map.fitBounds(L.featureGroup(Object.values(layers)).getBounds());stats();
+});
+</script></body></html>
