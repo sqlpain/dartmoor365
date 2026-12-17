@@ -105,7 +105,7 @@ export default function SquareScreen() {
         <View style={s.row}>
           <Text style={type.body}>Make new photos public</Text>
           <Switch value={makePublic} onValueChange={setMakePublic}
-            trackColor={{ true: color.visited, false: color.line }} thumbColor={color.surface} activeThumbColor={color.surface} />
+            trackColor={{ true: color.visited, false: color.line }} thumbColor={color.surface} {...({ activeThumbColor: color.surface } as object)} />
         </View>
         <Button title="Upload a photo" variant="secondary" onPress={upload} />
         {photos.length === 0 ? <Text style={type.small}>No photos for this square yet. Be the first.</Text> : null}
