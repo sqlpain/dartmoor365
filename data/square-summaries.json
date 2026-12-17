@@ -4,7 +4,7 @@
   "sources": "Site per square and its OS ref come from the community Dartmoor 365 log book (Facebook group resource). Summary wording is original, written from general knowledge; no text from the book or the cards was used.",
   "caveat": "No entry has been checked against an authoritative record yet. 'inferred' means the site is well known and the description is from general knowledge; 'guess' means little is known about the site beyond its name. Needs review before publishing.",
   "count": 369,
-  "verification": "A9, B8, B11, I5, J3, C5, C18, C19, D5, D13 checked by web search or Dartefacts (names/locations only). Many Dartefacts pages hide detail behind a subscription. Eighteen entries gained a listing fact from Historic England's National Heritage List open data (name match within 600 m of the site grid reference)."
+  "verification": "A9, B8, B11, I5, J3, C5, C18, C19, D5, D13 checked by web search or Dartefacts (names/locations only). Many Dartefacts pages hide detail behind a subscription. Eighteen entries gained a listing fact from Historic England's National Heritage List open data (name match within 600 m of the site grid reference). 71 more entries rewritten from Historic England's scheduled monuments open data (monument names within 600 m of the site)."
  },
  "summaries": [
   {
@@ -228,14 +228,15 @@
   {
    "label": "C7",
    "title": "Red-a-Ven Dip",
-   "summary": "A hollow and brook on the northern moor, on the route into the high tors of the military range. Boggy ground and a feeling of being on the edge of the wilderness.",
+   "summary": "Part of the Okehampton range's 20th-century target railway, a scheduled monument, runs through this stretch of northern moor. Check firing times before visiting.",
    "features": [
     "Red-a-Ven Brook"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX581912"
+   "site_ref": "SX581912",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "C8",
@@ -253,15 +254,16 @@
   {
    "label": "C9",
    "title": "Cullever Steps",
-   "summary": "A set of stepping stones across the River Taw on the edge of Belstone Common, reached by track from the village or from White Bridge. A good riverside picnic spot.",
+   "summary": "A moorland edge square with a ring cairn close to the Cullever Steps and a round cairn nearer East Okement Farm, both scheduled prehistoric burial monuments.",
    "features": [
     "Cullever Steps",
     "River Taw"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX606921"
+   "site_ref": "SX606921",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "C10",
@@ -291,14 +293,15 @@
   {
    "label": "C12",
    "title": "Shilley Pool",
-   "summary": "A small pool in a hollow on the northern moor, reached by a rough track from a lane below. Quiet open country with distant views toward Cosdon.",
+   "summary": "A stretch of northern moor around Shilley Pool with scheduled prehistoric remains close by: a cairnfield, an enclosed settlement and a round cairn, all west of Stoneyhurst.",
    "features": [
     "Shilley Pool"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX653912"
+   "site_ref": "SX653912",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "C13",
@@ -427,14 +430,15 @@
   {
    "label": "D8",
    "title": "Pixie's Pool",
-   "summary": "A moorland pool among peat and heather, associated with local pixie tales. Remote country below the northern summits.",
+   "summary": "A boggy hollow below the northern summits. The nearby tops of High Willhays and Yes Tor carry scheduled Bronze Age summit cairns and a cairn with a shelter.",
    "features": [
     "Pixie's Pool"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX585897"
+   "site_ref": "SX585897",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "D9",
@@ -564,14 +568,15 @@
   {
    "label": "D19",
    "title": "Teign woods walk (2)",
-   "summary": "The next stretch of the Teign gorge path, running through mixed woodland. A continuation of the riverside route.",
+   "summary": "A wooded stretch of the Teign gorge below Wooston Castle, an Iron Age hillfort on the ridge above the river.",
    "features": [
     "Teign Gorge woods"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX773898"
+   "site_ref": "SX773898",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "D20",
@@ -661,14 +666,15 @@
   {
    "label": "E9",
    "title": "Knack Mine ford",
-   "summary": "A ford near the remains of a small mine on the upper Taw region. Wild open moorland with old workings.",
+   "summary": "Remote ground on the upper Taw moor, with a partly enclosed prehistoric hut circle settlement not far from the ford and old mine workings.",
    "features": [
     "Knack Mine"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX615886"
+   "site_ref": "SX615886",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "E10",
@@ -685,14 +691,15 @@
   {
    "label": "E11",
    "title": "The Walla Brook",
-   "summary": "A moorland stream running through peat country toward the Teign. Simple, wild open ground.",
+   "summary": "A moorland stream above the Teign. Scheduled hut circle settlements and a cairn with an enclosure lie on the slopes south of Hound Tor and nearby.",
    "features": [
     "Walla Brook"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX635875"
+   "site_ref": "SX635875",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "E12",
@@ -918,14 +925,15 @@
   {
    "label": "F11",
    "title": "Manga Rock",
-   "summary": "A rocky outcrop on the moor near the upper Teign. Quiet open ground.",
+   "summary": "A rocky outcrop above the North Teign with a scheduled prehistoric hut circle settlement to its south-east and a large coaxial field system spreading across the slopes.",
    "features": [
     "Manga Rock"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX636858"
+   "site_ref": "SX636858",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "F12",
@@ -968,26 +976,28 @@
   {
    "label": "F15",
    "title": "Week Down",
-   "summary": "A down above the lower valleys with wide views over farmland. Open grass and hedges.",
+   "summary": "Open down near Chagford. A scheduled wayside cross, Week Down cross, stands south-west of Yellam, with another named cross, Shorter Cross, beside a minor road.",
    "features": [
     "Week Down"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX712865"
+   "site_ref": "SX712865",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "F16",
    "title": "Middlecott",
-   "summary": "A small farm hamlet in the lanes south of Chagford. A pastoral square with old granite buildings.",
+   "summary": "A small farm group near Chagford. The scheduled Week Down cross and Shorter Cross, both wayside crosses, stand on the nearby lanes.",
    "features": [
     "Middlecott"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX715861"
+   "site_ref": "SX715861",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "F17",
@@ -1017,14 +1027,15 @@
   {
    "label": "F19",
    "title": "Hingston Rock",
-   "summary": "A rocky outcrop on the eastern moor edge with pasture around. A small tor-like feature on farmland.",
+   "summary": "A rocky outcrop above the Moretonhampstead farmland, with a scheduled enclosure south-west of Hingston Rocks.",
    "features": [
     "Hingston Rock"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX769858"
+   "site_ref": "SX769858",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "F20",
@@ -1164,14 +1175,15 @@
   {
    "label": "G10",
    "title": "Great Varracombe",
-   "summary": "A moorland hollow and prehistoric remains on the high ground west of Fernworthy. Windy, open land.",
+   "summary": "A moorland hollow on the high ground west of Fernworthy, close to Quintin's Man, a scheduled round cairn.",
    "features": [
     "Great Varracombe"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX627842"
+   "site_ref": "SX627842",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "G11",
@@ -1238,26 +1250,28 @@
   {
    "label": "G16",
    "title": "Hele Cross",
-   "summary": "A wayside cross on the lanes near the moor edge. A small granite landmark.",
+   "summary": "A wayside cross on a lane south-east of Wormhill. The cross is a scheduled monument.",
    "features": [
     "Hele Cross"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX721841"
+   "site_ref": "SX721841",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "G17",
    "title": "Bovey Cross",
-   "summary": "A cross on the lanes near North Bovey. A quiet roadside granite marker.",
+   "summary": "A wayside cross at Bovey Cross, north-north-east of North Bovey, known as Horspit or Hospit Cross. It is a scheduled monument.",
    "features": [
     "Bovey Cross"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX743847"
+   "site_ref": "SX743847",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "G18",
@@ -1347,14 +1361,15 @@
   {
    "label": "H3",
    "title": "Roadside information",
-   "summary": "A roadside spot west of the moor with a view across the Tavy valley. Simple pull-in and notice.",
+   "summary": "A roadside spot in the Willsworthy area, with a scheduled ring cairn south of Willsworthy Camp.",
    "features": [
     "roadside"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX518834"
+   "site_ref": "SX518834",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "H4",
@@ -1384,14 +1399,15 @@
   {
    "label": "H6",
    "title": "Watern Oak",
-   "summary": "A boundary tree site on the high western moor. Remote and bleak country.",
+   "summary": "A remote square of high western moor around Watern Oak, with scheduled prehistoric hut circles south-west of Deadlake Foot and near Western Red Lake.",
    "features": [
     "Watern Oak"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX564835"
+   "site_ref": "SX564835",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "H7",
@@ -1468,14 +1484,15 @@
   {
    "label": "H13",
    "title": "Hurston Row",
-   "summary": "A prehistoric stone row on the moor near Chagford, with low stones set in a line. Open moorland.",
+   "summary": "A prehistoric landscape near Chagford, with a stone alignment, cairns and enclosed settlement, plus enclosures containing hut circles, all scheduled.",
    "features": [
     "Hurston Ridge stone row"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX673824"
+   "site_ref": "SX673824",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "H14",
@@ -1542,26 +1559,28 @@
   {
    "label": "H19",
    "title": "Sanduck",
-   "summary": "A farm and woodland location east of the moor. Mixed farmland.",
+   "summary": "A farm in the lanes east of the moor. Sanduck Cross, a scheduled wayside cross, stands at the roadside nearby.",
    "features": [
     "Sanduck"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX768836"
+   "site_ref": "SX768836",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "H20",
    "title": "Elsford",
-   "summary": "A hamlet in the Teign valley's eastern side. A pastoral square.",
+   "summary": "A hamlet in the Teign valley. Lower Elsford cross, a scheduled wayside cross, stands opposite a farm entrance.",
    "features": [
     "Elsford"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX792829"
+   "site_ref": "SX792829",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "H21",
@@ -1614,14 +1633,15 @@
   {
    "label": "I2",
    "title": "Gibbet Hill",
-   "summary": "A hill near Lydford with a name linked to old gallows. Open views toward the western plain.",
+   "summary": "A hill near Lydford. Close by stands the Wheal Betsy pumping house, a scheduled engine house from an old lead and silver mine.",
    "features": [
     "Gibbet Hill"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX504812"
+   "site_ref": "SX504812",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "I3",
@@ -1722,26 +1742,28 @@
   {
    "label": "I11",
    "title": "The Sheepfold",
-   "summary": "An old stone sheepfold on the central moor, built to gather flocks. Granite walls and the surrounding bog.",
+   "summary": "A sheepfold on the central moor surrounded by scheduled coaxial fields and prehistoric settlements.",
    "features": [
     "Sheepfold"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX645808"
+   "site_ref": "SX645808",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "I12",
    "title": "Walls-End",
-   "summary": "A moorland spot near Hartland's end with old walls. A quiet, open square.",
+   "summary": "A moorland square with a rich prehistoric landscape: scheduled agglomerated enclosures, a round cairn, a stone alignment and coaxial fields.",
    "features": [
     "Walls-End"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX656815"
+   "site_ref": "SX656815",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "I13",
@@ -1758,14 +1780,15 @@
   {
    "label": "I14",
    "title": "The Four Aces",
-   "summary": "A group of tin-working or boundary features on the central moor, with local nicknames. Open ground.",
+   "summary": "A spot on the Postbridge moor road close to Bennett's Cross, a scheduled wayside cross, with scheduled tinworks, field systems, a warren and cairns nearby.",
    "features": [
     "Four Aces"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX684813"
+   "site_ref": "SX684813",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "I15",
@@ -1783,14 +1806,15 @@
   {
    "label": "I16",
    "title": "The Heathercombe Fishes",
-   "summary": "Moorland features near Heathercombe on the eastern slope. A quiet area of fields and moor.",
+   "summary": "A moorland slope near Heathercombe with scheduled hut circles on Heatree Down and three more at the north end of Vogwell Down.",
    "features": [
     "Heathercombe"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX725808"
+   "site_ref": "SX725808",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "I17",
@@ -1988,26 +2012,28 @@
   {
    "label": "J10",
    "title": "Rowter Moor",
-   "summary": "Open moor near the central plateau. Large views and few paths.",
+   "summary": "Open central moor with a scheduled cairnfield and field system north-west of Archerton.",
    "features": [
     "Rowter Moor"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX623799"
+   "site_ref": "SX623799",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "J11",
    "title": "William Donaghy",
-   "summary": "A memorial stone or reference on the central moor. A quiet moorland place.",
+   "summary": "A moorland spot near Archerton on the central moor, with scheduled cairns and cists on Chittaford Down and a prehistoric enclosure with a cairn at Roundy Park.",
    "features": [
     "William Donaghy memorial"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX640800"
+   "site_ref": "SX640800",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "J12",
@@ -2144,14 +2170,15 @@
   {
    "label": "K4",
    "title": "Stephen's Grave",
-   "summary": "A lonely grave beside a track on the western moor, said to be a suicide's burial. A wild memorial on open ground.",
+   "summary": "A lonely roadside grave below White Tor, where the scheduled White Tor camp, a hillfort, crowns the ridge with a summit cairn and hut circles on its slopes.",
    "features": [
     "Stephen's Grave"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX536781"
+   "site_ref": "SX536781",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "K5",
@@ -2180,26 +2207,28 @@
   {
    "label": "K7",
    "title": "Two Tracks",
-   "summary": "A crossing of two old tracks on the western moor. A simple moor junction.",
+   "summary": "A crossing of old tracks on the western moor close to a scheduled stone alignment on Conies Down.",
    "features": [
     "Two Tracks"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX580790"
+   "site_ref": "SX580790",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "K8",
    "title": "Travellers' Ford",
-   "summary": "A ford on the moor where tracks cross a stream. A little crossing point.",
+   "summary": "A ford on the western moor with scheduled enclosed stone hut circle settlements on the slopes close by.",
    "features": [
     "Travellers' Ford"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX592785"
+   "site_ref": "SX592785",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "K9",
@@ -2253,14 +2282,15 @@
   {
    "label": "K13",
    "title": "Ephraim's Pinch",
-   "summary": "A steep part of a lane on the moor edge. A local name for a hill.",
+   "summary": "A steep bend of lane on the moor edge near Cator Common, where two scheduled cairns lie.",
    "features": [
     "Ephraim's Pinch"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX677785"
+   "site_ref": "SX677785",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "K14",
@@ -2289,14 +2319,15 @@
   {
    "label": "K16",
    "title": "Miolstone",
-   "summary": "A moorland and lane location with a local stone name. A quiet area of farmland.",
+   "summary": "A moorland and lane location near Widecombe, with scheduled hut circles on Bonehill Down.",
    "features": [
     "Miolstone"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX722779"
+   "site_ref": "SX722779",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "K17",
@@ -2326,14 +2357,15 @@
   {
    "label": "K19",
    "title": "Bound stones on Haytor Down",
-   "summary": "Boundary markers on Haytor Down with initials of old estates. Open down with grazing ponies.",
+   "summary": "Open Haytor Down, with five scheduled round barrows on nearby Black Hill.",
    "features": [
     "Haytor Down"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX764786"
+   "site_ref": "SX764786",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "K20",
@@ -2362,14 +2394,15 @@
   {
    "label": "L2",
    "title": "Wilminstone",
-   "summary": "A hamlet and fields on the western boundary near Tavistock, where hedgerow flowers and old lanes mark the edge of the park.",
+   "summary": "A hamlet on the edge of Tavistock, with the scheduled Trendle earthwork north-east of Kelly College nearby.",
    "features": [
     "Wilminstone"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX495752"
+   "site_ref": "SX495752",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "L3",
@@ -2616,14 +2649,15 @@
   {
    "label": "M4",
    "title": "Wheelwright's Stone",
-   "summary": "A roadside stone near Merrivale with a local name. Open moor near the road.",
+   "summary": "A roadside stone near Merrivale. Windy Post, a scheduled wayside cross, stands on the open moor to the north, with a reave and round cairn nearby.",
    "features": [
     "Wheelwright's Stone"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX536748"
+   "site_ref": "SX536748",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "M5",
@@ -2665,26 +2699,28 @@
   {
    "label": "M8",
    "title": "Leat meet",
-   "summary": "A junction of leats in the moor near Princetown, channels carrying water across the hills. Man-made waterways.",
+   "summary": "A junction of leats near Princetown, with a scheduled rabbit warren near Beardown Farm.",
    "features": [
     "Devonport Leat"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX598753"
+   "site_ref": "SX598753",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "M9",
    "title": "Three Bridges",
-   "summary": "A group of small bridges near Princetown on the moor road. A stream crossing.",
+   "summary": "A group of small bridges near Princetown, with a scheduled rabbit warren near Beardown Farm.",
    "features": [
     "Three Bridges"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX602753"
+   "site_ref": "SX602753",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "M10",
@@ -2713,26 +2749,28 @@
   {
    "label": "M12",
    "title": "Winford Steps",
-   "summary": "A set of stepping stones across a stream. A little crossing.",
+   "summary": "A set of steps near the Dart with scheduled field systems, settlements and Brimpts Mine in the surrounding moor.",
    "features": [
     "Winford"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX662757"
+   "site_ref": "SX662757",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "M13",
    "title": "Sherwell",
-   "summary": "A hamlet and farm on lanes near Dartmeet. Granite buildings and hedges.",
+   "summary": "A farm hamlet near Dartmeet with a scheduled enclosure and fields north of Yar Tor.",
    "features": [
     "Sherwell"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX679749"
+   "site_ref": "SX679749",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "M14",
@@ -2773,14 +2811,15 @@
   {
    "label": "M17",
    "title": "Blackslade Manor",
-   "summary": "A manor on the lanes below Rippon Tor. Old estate land.",
+   "summary": "A manor on the lanes below Rippon Tor, near Blackslade Down where scheduled monuments include Foale's Arrishes (huts and fields), a burial chamber and stone hut circles.",
    "features": [
     "Blackslade"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX740756"
+   "site_ref": "SX740756",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "M18",
@@ -2797,14 +2836,15 @@
   {
    "label": "M19",
    "title": "Bagtor Mill",
-   "summary": "A restored mill beside a stream near Ilsington. A little riverside history.",
+   "summary": "A mill near Ilsington, with a scheduled cairn north of Crownley Parks close by.",
    "features": [
     "Bagtor Mill"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX768755"
+   "site_ref": "SX768755",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "M20",
@@ -2833,14 +2873,15 @@
   {
    "label": "N2",
    "title": "Pixie's Cross",
-   "summary": "A wayside cross on the western lanes. A granite marker in fields.",
+   "summary": "A wayside cross on the western lanes, Pixies' Cross, a scheduled monument with an earthwork enclosure beside it.",
    "features": [
     "Pixie's Cross"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX501736"
+   "site_ref": "SX501736",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "N3",
@@ -2893,14 +2934,15 @@
   {
    "label": "N7",
    "title": "Devil's Elbow",
-   "summary": "A sharp bend on the road near Princetown with a name from local lore. A roadside spot.",
+   "summary": "A sharp bend on the road near Princetown, with a scheduled settlement of thirty-six stone hut circles and a field system beside Hart Tor.",
    "features": [
     "Devil's Elbow"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX581729"
+   "site_ref": "SX581729",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "N8",
@@ -2929,38 +2971,41 @@
   {
    "label": "N10",
    "title": "Prince Hall Bridge",
-   "summary": "A bridge on the lane near Prince Hall, over the West Dart. A pleasant river crossing.",
+   "summary": "A bridge on the West Dart near Prince Hall, with a scheduled hut circle north-east of Moorlands Farm.",
    "features": [
     "Prince Hall Bridge"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX626738"
+   "site_ref": "SX626738",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "N11",
    "title": "Gobbet Mine",
-   "summary": "Remains of a small tin mine near the East Dart. A ruin in the heather.",
+   "summary": "The remains of a small tin works near the East Dart, with a scheduled blowing house and mill at Gobbet and hut circles near Swincombe.",
    "features": [
     "Gobbet Mine"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX647727"
+   "site_ref": "SX647727",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "N12",
    "title": "Jolly Lane Cot",
-   "summary": "A small cottage by the road near Dartmeet. A rural lane.",
+   "summary": "A small cottage by the road near Dartmeet, with a scheduled hut circle and field system and the Week Ford blowing houses nearby.",
    "features": [
     "Jolly Lane Cot"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX656727"
+   "site_ref": "SX656727",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "N13",
@@ -2977,14 +3022,15 @@
   {
    "label": "N14",
    "title": "The Money Pit",
-   "summary": "A moorland hollow near Dartmeet with a local name. A quiet spot.",
+   "summary": "A moorland hollow near Dartmeet, with the scheduled Yar Tor stone row and cist and a cairn on Corndon Tor nearby.",
    "features": [
     "Money Pit"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX682738"
+   "site_ref": "SX682738",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "N15",
@@ -3121,14 +3167,15 @@
   {
    "label": "O7",
    "title": "Black Tor Falls",
-   "summary": "A waterfall on the Meavy near Burrator on the south-western moor. A small cascade among rocks.",
+   "summary": "A cascade on the Meavy near Burrator, with scheduled cairns on Raddick Hill and below Black Tor.",
    "features": [
     "Black Tor Falls"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX575716"
+   "site_ref": "SX575716",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "O8",
@@ -3169,39 +3216,42 @@
   {
    "label": "O11",
    "title": "John Bishop and Dolly Trebble",
-   "summary": "Names of moorland legends near the East Dart. A remote area.",
+   "summary": "Moorland near Swincombe with scheduled hut circles and a hut circle village to the south-east and a blowing house on Down Ridge.",
    "features": [
     "John Bishop",
     "Dolly Trebble"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX641725"
+   "site_ref": "SX641725",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "O12",
    "title": "Beara House and the mill",
-   "summary": "An old house and mill by the Dart near Dartmeet. Wooded river scenery.",
+   "summary": "A house and mill by the Dart near Dartmeet, with scheduled hut circles, a field system and the Week Ford blowing houses nearby.",
    "features": [
     "Beara House"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX662723"
+   "site_ref": "SX662723",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "O13",
    "title": "Hangman's Pit",
-   "summary": "A hollow in the moor with a grim name. Remote heathland.",
+   "summary": "A hollow in the moor near Combestone, with scheduled hut circles and a field system, Horn's Cross, and a cairn cemetery on Holne Ridge.",
    "features": [
     "Hangman's Pit"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX672715"
+   "site_ref": "SX672715",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "O14",
@@ -3243,14 +3293,15 @@
   {
    "label": "O17",
    "title": "Welstor Cross",
-   "summary": "A cross on the road near Welstor. A granite marker in the lanes.",
+   "summary": "A cross on the road near Welstor, close to two scheduled cairns at Ausewell Rocks.",
    "features": [
     "Welstor Cross"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX739721"
+   "site_ref": "SX739721",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "O18",
@@ -3342,14 +3393,15 @@
   {
    "label": "P5",
    "title": "Walkhampton Church House",
-   "summary": "An old building beside the church in the village of Walkhampton. A historic village centre.",
+   "summary": "A church house beside the church in Walkhampton, with a scheduled wayside cross close by on the east side.",
    "features": [
     "Walkhampton Church House"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX537702"
+   "site_ref": "SX537702",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "P6",
@@ -3378,14 +3430,15 @@
   {
    "label": "P8",
    "title": "Cramber Pool",
-   "summary": "A small pool and stream near Crazywell on the south-western moor. A bit of wet ground.",
+   "summary": "A small pool on the south-western moor, with scheduled enclosures and a cairnfield north-east of Crazywell Pool and tinworks in the Meavy valley.",
    "features": [
     "Cramber Pool"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX589711"
+   "site_ref": "SX589711",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "P9",
@@ -3414,38 +3467,41 @@
   {
    "label": "P11",
    "title": "Ter Hill",
-   "summary": "A hill on the southern moor with old tin works and bog. A quiet summit.",
+   "summary": "A hill on the southern moor with a scheduled stone cross on its slopes and a second wayside cross to the east-north-east of Childe's Tomb.",
    "features": [
     "Ter Hill"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX642706"
+   "site_ref": "SX642706",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "P12",
    "title": "Hooten Wheals",
-   "summary": "The remains of an old mine in the southern moor with spoil heaps. A little industrial relic.",
+   "summary": "The remains of an old mine on the southern moor, with a scheduled cist and cairn south-south-east of Skir Ford.",
    "features": [
     "Hooten Wheals"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX656707"
+   "site_ref": "SX656707",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "P13",
    "title": "Horn's Cross",
-   "summary": "A hamlet and cross on the lanes near the Dart. A quiet spot.",
+   "summary": "A hamlet and wayside cross on the lanes near the Dart. Horn's Cross is scheduled, with four cairns to its south.",
    "features": [
     "Horn's Cross"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX669711"
+   "site_ref": "SX669711",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "P14",
@@ -3462,14 +3518,15 @@
   {
    "label": "P15",
    "title": "Deeper Marsh",
-   "summary": "A marshy spot on the southern slopes of the moor. A name for wet ground.",
+   "summary": "Wet ground on the southern slopes of the moor, with a scheduled pound at Newbridge.",
    "features": [
     "Deeper Marsh"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX714712"
+   "site_ref": "SX714712",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "P16",
@@ -3570,14 +3627,15 @@
   {
    "label": "Q7",
    "title": "Cuckoo Rock",
-   "summary": "A tor-like outcrop near Burrator. A small rock on open moorland.",
+   "summary": "A small outcrop below Down Tor, with scheduled stone hut circles and a round cairn on the slopes immediately south.",
    "features": [
     "Cuckoo Rock"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX585687"
+   "site_ref": "SX585687",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "Q8",
@@ -3594,14 +3652,15 @@
   {
    "label": "Q9",
    "title": "Plym Ford",
-   "summary": "A ford across the Plym on the southern moor, in wild ground. A remote crossing.",
+   "summary": "A ford across the Plym on the southern moor, with scheduled cairns and a cist on Great Gnats' Head's slope and the Wheal Katherine tin workings.",
    "features": [
     "Plym Ford"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX610684"
+   "site_ref": "SX610684",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "Q10",
@@ -3762,14 +3821,15 @@
   {
    "label": "R9",
    "title": "Deadman's Bottom",
-   "summary": "A hollow on the moor with a grim name. Open boggy ground.",
+   "summary": "A hollow on the moor south of Langcombe Brook, with scheduled cairns containing cists close by.",
    "features": [
     "Deadman's Bottom"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX607666"
+   "site_ref": "SX607666",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "R10",
@@ -3810,14 +3870,15 @@
   {
    "label": "R13",
    "title": "Keble Martin's chapel",
-   "summary": "A small stone chapel near Huntingdon Warren. A simple moorland building.",
+   "summary": "A small stone chapel near Huntingdon Warren, with scheduled enclosures, hut circles and hut groups near Huntingdon Ford.",
    "features": [
     "Keble Martin chapel"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX666666"
+   "site_ref": "SX666666",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "R14",
@@ -3883,14 +3944,15 @@
   {
    "label": "S5",
    "title": "China clay pools",
-   "summary": "Disused clay pits filled with water on the southern moor. Pale blue pools in the heath.",
+   "summary": "Disused clay pits on Wigford Down, with scheduled hut circles, a settlement and four round barrows beside them.",
    "features": [
     "China clay pools"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX553652"
+   "site_ref": "SX553652",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "S6",
@@ -3931,14 +3993,15 @@
   {
    "label": "S9",
    "title": "Grim's Grave",
-   "summary": "A lonely grave on the southern moor. A grassy mound with legend.",
+   "summary": "A lonely grave on the southern moor, with scheduled cairns and cists south of Langcombe Brook close by.",
    "features": [
     "Grim's Grave"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX612664"
+   "site_ref": "SX612664",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "S10",
@@ -3967,14 +4030,15 @@
   {
    "label": "S12",
    "title": "Boundary crosses",
-   "summary": "Old crosses marking boundaries on the southern moor. A line of markers.",
+   "summary": "Old crosses marking boundaries on the southern moor, with the scheduled Western White Barrow close by.",
    "features": [
     "boundary crosses"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX653654"
+   "site_ref": "SX653654",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "S13",
@@ -4112,14 +4176,15 @@
   {
    "label": "T10",
    "title": "Yealm Steps",
-   "summary": "Stepping stones across the Yealm. A moor crossing.",
+   "summary": "Stepping stones across the Yealm, with a scheduled blowing house to the north and huts and fields on Penn Moor.",
    "features": [
     "Yealm Steps"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX617636"
+   "site_ref": "SX617636",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "T11",
@@ -4160,14 +4225,15 @@
   {
    "label": "T14",
    "title": "Brentmoor House",
-   "summary": "A ruined or old house on the Brent Moor edge. A small building near the moor.",
+   "summary": "A house on the edge of Brent Moor, with a scheduled enclosure south-east of Dockwell Hole.",
    "features": [
     "Brentmoor House"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX693635"
+   "site_ref": "SX693635",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "T15",
@@ -4220,14 +4286,15 @@
   {
    "label": "U9",
    "title": "High House Waste",
-   "summary": "A moorland waste on the south side. Open rough land.",
+   "summary": "A waste on the southern moor, with scheduled hut circles and fields on Dendles Waste and a kerbed cairn with a cist.",
    "features": [
     "High House Waste"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX611632"
+   "site_ref": "SX611632",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "U10",
@@ -4268,14 +4335,15 @@
   {
    "label": "U13",
    "title": "Henchertraw",
-   "summary": "A rocky and old farm area on the southern moor. A little hill.",
+   "summary": "A rocky area on the southern moor with scheduled hut enclosures north of Old Hill and enclosures and hut circles at Petre's Pits Bottom.",
    "features": [
     "Henchertraw"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX669627"
+   "site_ref": "SX669627",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "U14",
@@ -4304,14 +4372,15 @@
   {
    "label": "U16",
    "title": "Harbourneford",
-   "summary": "A bridge and hamlet near South Brent. Riverside lanes.",
+   "summary": "A bridge and hamlet near South Brent, with a scheduled round barrow north-west of Harbourneford.",
    "features": [
     "Harbourneford"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX718623"
+   "site_ref": "SX718623",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "V9",
@@ -4340,14 +4409,15 @@
   {
    "label": "V11",
    "title": "Tristis Rock",
-   "summary": "A rocky outcrop on the southern moor. A small crag.",
+   "summary": "A small crag on the southern moor, with a scheduled agglomerated enclosure of hut circles, a cairn west of the rock and a stone alignment on Burford Down.",
    "features": [
     "Tristis Rock"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX639601"
+   "site_ref": "SX639601",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "V12",
@@ -4364,14 +4434,15 @@
   {
    "label": "V13",
    "title": "Corringdon Ball Gate",
-   "summary": "A gate and barrow on the southern moor. A gate onto the common.",
+   "summary": "A gate and barrow on the southern moor, with scheduled cists, kerbs and stone hut circles north of Corringdon Ball.",
    "features": [
     "Corringdon Ball"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
-   "site_ref": "SX670613"
+   "site_ref": "SX670613",
+   "source": "Historic England scheduled monuments open data"
   },
   {
    "label": "V14",
