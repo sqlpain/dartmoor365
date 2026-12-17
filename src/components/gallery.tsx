@@ -3,7 +3,7 @@ import { FlatList, Image, Pressable, StyleSheet, Text, View, type NativeScrollEv
 
 import { color, font, radius, space, type } from '@/theme';
 
-const HEIGHT = 300;
+const HEIGHT = 320; // matches the map beside it
 export type GalleryItem = { id: string; url?: string | null; caption?: string };
 
 // Swipeable (touch) or arrow-driven (web) strip of a square's photos, one per page.
@@ -54,6 +54,6 @@ const g = StyleSheet.create({
   arrow: { position: 'absolute', top: '50%', marginTop: -22, width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(24,36,27,0.55)' },
   arrowText: { color: color.onMoss, fontSize: 28, lineHeight: 30 },
   count: { position: 'absolute', top: space.md, right: space.md, paddingHorizontal: space.sm, paddingVertical: 2, borderRadius: radius.pill, backgroundColor: 'rgba(24,36,27,0.6)', color: color.onMoss, fontFamily: font.bodyMedium, fontSize: 12, overflow: 'hidden' },
-  empty: { height: 160, borderRadius: radius.md, borderWidth: 1, borderStyle: 'dashed', borderColor: color.line, backgroundColor: color.surface, alignItems: 'center', justifyContent: 'center', gap: space.xs, padding: space.lg },
+  empty: { height: HEIGHT, borderRadius: radius.md, borderWidth: 1, borderStyle: 'dashed', borderColor: color.line, backgroundColor: color.surface, alignItems: 'center', justifyContent: 'center', gap: space.xs, padding: space.lg },
   emptyTitle: { fontFamily: font.display, fontSize: 18, color: color.ink },
 });

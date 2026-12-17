@@ -233,15 +233,20 @@ export default function SquareScreen() {
         <Button title={visited ? 'Undo visited' : 'Mark as visited'} variant={visited ? 'secondary' : 'primary'} onPress={toggleVisit} />
       </View>
 
+      <View style={[s.media, wide && s.mediaWide]}>
+        <View style={[s.mediaItem, wide && { flex: 1 }]}>
       <Gallery
         items={photos.filter((p) => p.url && !p.hidden).map((p) => ({ id: p.id, url: p.url, caption: `${p.is_public ? 'Public' : 'Private'}${p.author && p.user_id !== session?.user.id ? `, by ${p.author}` : ''}` }))}
         onAdd={upload} emptyText="Tap to add the first one. Photos you upload appear here and can be swiped through."
       />
-
+        </View>
+        <View style={[s.mediaItem, wide && { flex: 1 }]}>
       <View style={s.map}>
         {MAPBOX_TOKEN && geo
           ? <MiniMap token={MAPBOX_TOKEN} geo={geo} parking={markers} />
           : <Text style={[type.small, { padding: space.lg }]}>The map needs a Mapbox token (EXPO_PUBLIC_MAPBOX_TOKEN).</Text>}
+      </View>
+        </View>
       </View>
 
       <View style={[s.cols, wide && s.colsWide]}>
@@ -280,6 +285,9 @@ const s = StyleSheet.create({
   page: { padding: space.lg, gap: space.xl, maxWidth: 1100, width: '100%', alignSelf: 'center', paddingBottom: space.xxl },
   head: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', gap: space.lg },
   badge: { alignSelf: 'flex-start', marginTop: space.sm, paddingHorizontal: space.md, paddingVertical: space.xs, borderRadius: radius.pill, backgroundColor: color.visitedSoft, color: color.moss, fontFamily: font.bodyStrong, fontSize: 13 },
+  media: { gap: space.lg },
+  mediaWide: { flexDirection: 'row', alignItems: 'stretch' },
+  mediaItem: { minWidth: 0 },
   map: { height: 320, borderRadius: radius.md, overflow: 'hidden', backgroundColor: color.line, borderWidth: 1, borderColor: color.line },
   cols: { gap: space.xl },
   colsWide: { flexDirection: 'row', alignItems: 'flex-start' },
