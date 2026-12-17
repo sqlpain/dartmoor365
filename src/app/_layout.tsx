@@ -8,6 +8,7 @@ export default function RootLayout() {
       <Stack>
         <Stack.Screen name="index" options={{ title: 'Dartmoor 365' }} />
         <Stack.Screen name="square/[number]" options={{ title: 'Square' }} />
+        <Stack.Screen name="profile" options={{ title: 'Profile' }} />
         <Stack.Screen name="login" options={{ title: 'Sign in', presentation: 'modal' }} />
       </Stack>
     </SessionProvider>
