@@ -2,6 +2,7 @@ import { Link, router } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
 import { Button, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
+import { ProgressBar } from '@/components/progress-bar';
 import { SquareMap } from '@/components/square-map';
 import { useSession } from '@/lib/session';
 import { supabase, type Square } from '@/lib/supabase';
@@ -37,9 +38,11 @@ export default function Home() {
 
   const bar = (
       <View style={s.bar}>
-        <Text style={s.count}>{session ? `${visited.size} / ${squares.length || 365} visited` : 'Browse the squares'}</Text>
         {session
-          ? <Button title="Sign out" onPress={() => supabase.auth.signOut()} />
+          ? <View style={{ flex: 1, marginRight: 12 }}><ProgressBar done={visited.size} total={squares.length || 365} /></View>
+          : <Text style={s.count}>Browse the squares</Text>}
+        {session
+          ? <Link href="/profile" asChild><Button title="Profile" /></Link>
           : <Link href="/login" asChild><Button title="Sign in" /></Link>}
       </View>
   );
