@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "schema": "label-keyed; confidence: verified|inferred|guess; status: draft|reviewed",
+    "note": "Original text from open facts; no wording from the book. Square positions come from a fitted grid so feature-to-square matches are approximate. Placeholder batch to check tone; features are named from general knowledge and need verifying against OS/Historic England records."
+  },
+  "summaries": [
+    {
+      "label": "L18",
+      "title": "Haytor Rocks",
+      "summary": "A square dominated by one of the park's best-known granite outcrops, a pair of rounded masses that rise abruptly from the eastern edge of the high moor. Beside it lie the remains of the 19th-century granite quarries, whose horse-drawn tramway ran on granite rails to a canal many miles away.",
+      "look_out_for": "The granite tramway rails set into the turf; the quarry hollows below the rocks.",
+      "features": [
+        "Haytor Rocks",
+        "Haytor granite tramway",
+        "Haytor quarries"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "L9",
+      "title": "Wistman's Wood",
+      "summary": "A tiny, ancient woodland of stunted oaks growing among moss-covered granite boulders above the West Dart. It is one of the highest oak woods in Britain and a famous example of upland woodland that has survived on the moor.",
+      "look_out_for": "Lichen- and moss-draped oaks; the boulder-strewn slope beneath them.",
+      "features": [
+        "Wistman's Wood",
+        "West Dart River"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "K11",
+      "title": "Postbridge",
+      "summary": "A square centred on the old crossing of the East Dart, where a medieval clapper bridge of huge granite slabs still spans the river. The village grew up around the routes that crossed the central moor, and the square mixes river, farmland and forest edge.",
+      "look_out_for": "The clapper bridge beside the modern road bridge.",
+      "features": [
+        "Postbridge clapper bridge",
+        "East Dart River"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "I15",
+      "title": "Grimspound",
+      "summary": "A square holding a late Bronze Age enclosure, a walled ring of stone around a score or more of hut circles on a sheltered hillside above a stream. It is among the most complete prehistoric settlements on the moor.",
+      "look_out_for": "The entrance with its paved approach; the hut circle foundations inside the wall.",
+      "features": [
+        "Grimspound",
+        "Hookney Tor",
+        "Challacombe"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "F9",
+      "title": "Cranmere Pool",
+      "summary": "A remote square of blanket bog on the northern moor, where the headwaters of several rivers rise. The 'pool' is a peaty hollow that gave its name to the earliest letterbox, the start of a long tradition of leaving cards in hidden boxes.",
+      "look_out_for": "Peat hags and wide empty horizons; take care with navigation and the firing range notices to the north.",
+      "features": [
+        "Cranmere Pool",
+        "Taw Head",
+        "Dart Head"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "E12",
+      "title": "Scorhill and Gidleigh Common",
+      "summary": "Open moorland above the North Teign with a prominent Bronze Age stone circle and the neighbouring commons. The circle's upright granite stones are set in a ring on a gentle slope with wide views.",
+      "look_out_for": "Scorhill stone circle; the clapper at Teignhead below.",
+      "features": [
+        "Scorhill stone circle",
+        "North Teign River",
+        "Gidleigh Common"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "N13",
+      "title": "Dartmeet",
+      "summary": "Where the East and West Dart meet and run on together in a steep, wooded gorge. A medieval bridge site and a busy road make this one of the most visited spots in the park, though the surrounding slopes are quieter.",
+      "look_out_for": "The confluence below the bridge; the stepping stones downstream.",
+      "features": [
+        "Dartmeet",
+        "East Dart River",
+        "West Dart River"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "M6",
+      "title": "Merrivale",
+      "summary": "A square with some of the most striking prehistoric ritual landscape on the moor: parallel stone rows, a stone circle and cairns, set beside a working tradition of granite quarrying on the hillside.",
+      "look_out_for": "The double stone rows; the blocking stone; the nearby standing stone.",
+      "features": [
+        "Merrivale stone rows",
+        "Merrivale quarries",
+        "Prehistoric hut circles"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "K17",
+      "title": "Hound Tor",
+      "summary": "A craggy tor rising above a high pasture, with the footings of a deserted medieval hamlet a short walk below it. The ruined longhouses and fields give a rare view of daily upland life in the Middle Ages.",
+      "look_out_for": "The long houses and corn-drying kiln among the bracken; the tor's tumbled rocks.",
+      "features": [
+        "Hound Tor",
+        "Hound Tor medieval settlement"
+      ],
+      "confidence": "inferred",
+      "status": "draft"
+    },
+    {
+      "label": "P10",
+      "title": "Fox Tor Mires",
+      "summary": "A wild southern bog, famous in local lore and in the fiction it inspired, where streams gather out of sodden ground. The square offers little in the way of paths and a great deal of wet moss.",
+      "look_out_for": "Mire and rush ground; keep to the higher edges.",
+      "features": [
+        "Fox Tor",
+        "Fox Tor Mires",
+        "Childe's Tomb"
+      ],
+      "confidence": "guess",
+      "status": "draft"
+    }
+  ]
+}
