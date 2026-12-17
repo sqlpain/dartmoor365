@@ -4,7 +4,7 @@
   "sources": "Site per square and its OS ref come from the community Dartmoor 365 log book (Facebook group resource). Summary wording is original, written from general knowledge; no text from the book or the cards was used.",
   "caveat": "No entry has been checked against an authoritative record yet. 'inferred' means the site is well known and the description is from general knowledge; 'guess' means little is known about the site beyond its name. Needs review before publishing.",
   "count": 369,
-  "verification": "A9, B8, B11, J3, I5 checked by web search (names/locations only). Others unchanged."
+  "verification": "A9, B8, B11, I5, J3, C5, C18, C19, D5, D13 checked by web search or Dartefacts (names/locations only). Many Dartefacts pages hide detail behind a subscription."
  },
  "summaries": [
   {
@@ -201,11 +201,12 @@
   {
    "label": "C5",
    "title": "Sourton Down Cross",
-   "summary": "A roadside granite cross on Sourton Down on the north-western edge of the moor, close to the old Okehampton road. Open pasture and wide skies.",
+   "summary": "A wayside granite cross on Sourton Down, close to the road on the north-western edge of the moor near Okehampton and Sourton. One of the guide markers that line the old routes round the moor.",
    "features": [
-    "Sourton Down Cross"
+    "Sourton Down Cross",
+    "Sourton Down"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
    "site_ref": "SX547917"
@@ -361,11 +362,13 @@
   {
    "label": "C18",
    "title": "Greystone",
-   "summary": "A lane-side hamlet and bridge area in the upper Teign valley, with farmland and river meadows. A quiet square without major sights.",
+   "summary": "A farm of granite buildings in farmland near Drewsteignton, with Honeyford and Burrow Farm close by. Quiet lanes and hedged fields on the north-eastern side.",
    "features": [
-    "Greystone"
+    "Greystone",
+    "Honeyford",
+    "Burrow Farm"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
    "site_ref": "SX749915"
@@ -373,23 +376,25 @@
   {
    "label": "C19",
    "title": "Woodbrooke",
-   "summary": "A small place on the north-eastern boundary of the grid in rolling lanes and woods. Mostly woodland and farmland.",
+   "summary": "A small hamlet recorded on 19th-century maps, in wooded country near Clifford Bridge and Upperton. A ford, footbridge and boundary stone lie nearby.",
    "features": [
-    "Woodbrooke"
+    "Woodbrooke",
+    "Clifford Bridge"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
    "site_ref": "SX776908"
   },
   {
    "label": "D5",
-   "title": "Sourton Down Cross (west)",
-   "summary": "Open grassy upland on the north-western edge with the same roadside cross area. Part of the high ground that leads to the military range.",
+   "title": "Sourton",
+   "summary": "A village on the north-western edge of the moor, with the old railway and Sourton Tors above it. Old mine and quarry workings lie in the surrounding ground.",
    "features": [
-    "Sourton Down"
+    "Sourton",
+    "Sourton Tors"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
    "site_ref": "SX535903"
@@ -481,11 +486,11 @@
   {
    "label": "D13",
    "title": "Wonson",
-   "summary": "A hamlet in the valley south of Throwleigh with farms and a clapper-style bridge on lanes. Old ground with hedgebanks.",
+   "summary": "A farm hamlet in the lanes north of the moor, with a Victorian letterbox and a tree planted in 1897 still to be seen. Most of its older farm features have gone.",
    "features": [
     "Wonson"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
    "site_ref": "SX674897"
