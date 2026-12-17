@@ -59,7 +59,13 @@ export default function SquareScreen() {
   return (
     <ScrollView contentContainerStyle={s.page}>
       <Stack.Screen options={{ title: square?.name ?? `Square ${n}` }} />
+      {square?.title ? <Text style={s.title}>{square.title}</Text> : null}
       <Text style={s.sum}>{square?.summary || 'Summary coming soon.'}</Text>
+      {square?.summary && square.summary_status !== 'reviewed' ? (
+        <Text style={s.tag}>
+          Draft summary{square.confidence === 'guess' ? ' (little is known about this site)' : ''}: not yet checked.
+        </Text>
+      ) : null}
       <Button title={visited ? '✓ Visited (tap to undo)' : 'Mark as visited'} onPress={toggleVisit} />
       <View style={s.row}>
         <Text>Make new photo public</Text>
@@ -79,6 +85,7 @@ export default function SquareScreen() {
 }
 const s = StyleSheet.create({
   page: { padding: 16, gap: 12, maxWidth: 700, width: '100%', alignSelf: 'center' },
+  title: { fontSize: 20, fontWeight: '600' },
   sum: { fontSize: 16, lineHeight: 22 },
   row: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
