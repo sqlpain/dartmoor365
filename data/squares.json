@@ -3,7 +3,7 @@
   "grid": "regular 1 mile, fitted (see scripts/build_squares.py)",
   "origin_sx_e": 45550,
   "origin_sx_n_top": 95300,
-  "count": 370
+  "count": 369
  },
  "squares": [
   {
@@ -409,33 +409,6 @@
     50.722183
    ],
    "site_ref": "SX753924",
-   "site_inside_square": true
-  },
-  {
-   "label": "B19",
-   "row": "B",
-   "col": 19,
-   "bonus": true,
-   "sw_grid_ref": "SX 76128 92081",
-   "sw_easting": 76128,
-   "sw_northing": 92081,
-   "bbox_osgb": [
-    76128,
-    92081,
-    77737,
-    93691
-   ],
-   "bbox_wgs84": [
-    -3.755974,
-    50.715123,
-    -3.733723,
-    50.72993
-   ],
-   "centre": [
-    -3.744851,
-    50.722527
-   ],
-   "site_ref": "SX773930",
    "site_inside_square": true
   },
   {

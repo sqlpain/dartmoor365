@@ -14,7 +14,7 @@ from pyproj import Transformer
 MILE = 1609.344
 ORIGIN_E = 45550   # easting of west edge of column 0 (SX, metres, relative to SX origin)
 ORIGIN_N = 95300   # northing of north edge of row A
-BONUS = {"K21", "B18", "B19", "P1"}  # B19 added: source page also marks it bonus
+BONUS = {"K21", "B18", "P1"}  # B19 dropped: not a square on the book map
 to_ll = Transformer.from_crs("EPSG:27700", "EPSG:4326", always_xy=True)
 # SX 100km square origin is E 200000, N 000000 in the national grid
 SX_E, SX_N = 200000, 0
