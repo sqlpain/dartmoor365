@@ -20,7 +20,8 @@ export default function RootLayout() {
           contentStyle: { backgroundColor: color.paper },
         }}
       >
-        <Stack.Screen name="index" options={{ title: 'Dartmoor 365' }} />
+        <Stack.Screen name="index" options={{ title: "Dartmoor 365" }} />
+        <Stack.Screen name="map" options={{ title: "Map" }} />
         <Stack.Screen name="square/[number]" options={{ title: 'Square' }} />
         <Stack.Screen name="profile" options={{ title: 'Profile' }} />
         <Stack.Screen name="login" options={{ title: 'Sign in', presentation: 'modal' }} />
