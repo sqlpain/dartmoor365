@@ -6,9 +6,68 @@ import { Alert, Image, Linking, Platform, ScrollView, StyleSheet, Switch, Text, 
 import { Button } from '@/components/ui';
 import { color, font, radius, space, type } from '@/theme';
 
+import { directionsUrl, formatDistance, nearestFacilities, openUrl, torsNear, w3wUrl, type Facility, type Kind } from '@/lib/nearby';
 import { useSession } from '@/lib/session';
 import { resizeForUpload } from '@/lib/images';
 import { supabase, type Photo, type Square, type Walk } from '@/lib/supabase';
+
+const SECTIONS: { kind: Kind; title: string; empty: string }[] = [
+  { kind: 'car_park', title: 'Nearest car parks', empty: 'No mapped car parks.' },
+  { kind: 'toilets', title: 'Nearest public toilets', empty: 'No mapped toilets.' },
+  { kind: 'pub', title: 'Nearest pubs', empty: 'No mapped pubs.' },
+  { kind: 'cafe', title: 'Nearest cafes', empty: 'No mapped cafes.' },
+];
+const FALLBACK: Record<Kind, string> = { car_park: 'Car park', toilets: 'Public toilets', pub: 'Pub', cafe: 'Cafe' };
+
+function Place({ f, metres }: { f: Facility; metres: number }) {
+  const bits = [
+    formatDistance(metres) + ' away (straight line)',
+    f.fee === 'yes' ? 'pay' : f.fee === 'no' ? 'free' : null,
+    f.capacity ? `${f.capacity} spaces` : null,
+    f.opening_hours,
+  ].filter(Boolean);
+  return (
+    <View style={s.place}>
+      <Text style={s.placeName}>{f.name ?? FALLBACK[f.kind]}</Text>
+      <Text style={type.small}>{bits.join(', ')}</Text>
+      <View style={s.linkRow}>
+        <Text style={s.link} onPress={() => openUrl(directionsUrl(f))}>Directions</Text>
+        {f.w3w ? <Text style={s.link} onPress={() => openUrl(w3wUrl(f.w3w!))}>///{f.w3w}</Text> : null}
+      </View>
+    </View>
+  );
+}
+
+function Nearby({ lat, lng }: { lat: number; lng: number }) {
+  const here = { lat, lng };
+  const tors = torsNear(here);
+  return (
+    <View style={s.nearby}>
+      {SECTIONS.map(({ kind, title, empty }) => {
+        const list = nearestFacilities(here, kind);
+        return (
+          <View key={kind} style={s.group}>
+            <Text style={s.h2}>{title}</Text>
+            {list.length ? list.map((f) => <Place key={f.osm_id} f={f} metres={f.metres} />) : <Text style={type.small}>{empty}</Text>}
+          </View>
+        );
+      })}
+      {tors.length ? (
+        <View style={s.group}>
+          <Text style={s.h2}>Tors in or near this square</Text>
+          {tors.map((t) => (
+            <View key={t.grid_ref} style={s.place}>
+              <Text style={s.placeName}>{t.name}</Text>
+              <Text style={type.small}>{t.grid_ref}</Text>
+              {t.w3w ? <Text style={s.link} onPress={() => openUrl(w3wUrl(t.w3w!))}>///{t.w3w}</Text> : null}
+            </View>
+          ))}
+        </View>
+      ) : null}
+      <Text style={type.small}>Facility data © OpenStreetMap contributors. Distances are straight-line from the centre of the square; check access and opening times before you travel.</Text>
+    </View>
+  );
+}
 
 type ShownPhoto = Photo & { url?: string | null; author?: string | null };
 
@@ -103,6 +162,7 @@ export default function SquareScreen() {
       ) : null}
       <Button title={visited ? 'Undo visited' : 'Mark as visited'} variant={visited ? 'secondary' : 'primary'} onPress={toggleVisit} />
 
+      {square ? <Nearby lat={square.lat} lng={square.lng} /> : null}
       {walks.length ? (
         <View style={s.section}>
           <Text style={type.heading} accessibilityRole="header">Suggested walks</Text>
@@ -161,4 +221,10 @@ const s = StyleSheet.create({
   walk: { gap: space.xs, paddingVertical: space.md, borderTopWidth: 1, borderTopColor: color.line },
   walkName: { fontFamily: font.display, fontSize: 18, color: color.ink },
   link: { ...type.small, color: color.moss, textDecorationLine: 'underline' },
+  nearby: { gap: space.lg, marginTop: space.lg, paddingTop: space.xl, borderTopWidth: 1, borderTopColor: color.line },
+  group: { gap: space.sm },
+  h2: { fontFamily: font.display, fontSize: 18, lineHeight: 24, color: color.ink },
+  place: { gap: 2 },
+  placeName: { ...type.body },
+  linkRow: { flexDirection: 'row', gap: space.lg },
 });
