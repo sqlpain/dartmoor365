@@ -2,10 +2,12 @@ import { Link, router } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
 import { Button, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
+import { SquareMap } from '@/components/square-map';
 import { useSession } from '@/lib/session';
 import { supabase, type Square } from '@/lib/supabase';
 
 const CELL = 34;
+const MAPBOX_TOKEN = process.env.EXPO_PUBLIC_MAPBOX_TOKEN;
 
 // First version: a schematic grid of the squares (no tile map yet).
 export default function Home() {
@@ -23,17 +25,38 @@ export default function Home() {
   }, [session]);
   useEffect(() => { load(); }, [load]);
 
+  const labelToNumber = new Map(squares.map((q) => [q.label, q.number]));
+  const visitedLabels = squares.filter((q) => visited.has(q.number)).map((q) => q.label!);
+  const onSelect = useCallback(
+    (label: string) => { const n = labelToNumber.get(label); if (n) router.push(`/square/${n}`); },
+    [squares], // eslint-disable-line react-hooks/exhaustive-deps
+  );
+
   const maxCol = Math.max(0, ...squares.map((q) => q.col));
   const maxRow = Math.max(0, ...squares.map((q) => q.row));
 
-  return (
-    <ScrollView contentContainerStyle={s.page}>
+  const bar = (
       <View style={s.bar}>
         <Text style={s.count}>{session ? `${visited.size} / ${squares.length || 365} visited` : 'Browse the squares'}</Text>
         {session
           ? <Button title="Sign out" onPress={() => supabase.auth.signOut()} />
           : <Link href="/login" asChild><Button title="Sign in" /></Link>}
       </View>
+  );
+
+  if (MAPBOX_TOKEN) {
+    return (
+      <View style={{ flex: 1 }}>
+        <View style={{ padding: 12 }}>{bar}</View>
+        <SquareMap token={MAPBOX_TOKEN} visitedLabels={visitedLabels} onSelect={onSelect} />
+      </View>
+    );
+  }
+
+  // Fallback without a Mapbox token: schematic grid.
+  return (
+    <ScrollView contentContainerStyle={s.page}>
+      {bar}
       <ScrollView horizontal>
         <View style={{ width: (maxCol + 1) * CELL, height: (maxRow + 1) * CELL }}>
           {squares.map((q) => (
