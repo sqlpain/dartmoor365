@@ -22,6 +22,11 @@ export type Square = {
   title: string | null; confidence: 'verified' | 'inferred' | 'guess' | null;
   summary_status: 'draft' | 'reviewed' | null;
 };
+export type Walk = {
+  id: string; name: string; summary: string; source: string; source_url: string;
+  distance_km: number | null; difficulty: 'easy' | 'moderate' | 'hard' | null;
+  start_name: string | null; start_ref: string | null;
+};
 export type Photo = {
   id: string; user_id: string; square_number: number; storage_path: string;
   caption: string | null; is_public: boolean; created_at: string;
