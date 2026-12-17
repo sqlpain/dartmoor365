@@ -14,7 +14,7 @@ export function Credit({ photo, onDark }: { photo: Photo; onDark?: boolean }) {
       </Text>
       {', '}
       <Text accessibilityRole="link" style={{ color: c, textDecorationLine: 'underline' }} onPress={() => Linking.openURL(photo.source)}>
-        Wikimedia Commons
+        {photo.sourceLabel ?? 'Wikimedia Commons'}
       </Text>
     </Text>
   );

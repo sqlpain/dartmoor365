@@ -13,7 +13,8 @@ async function openSquare(label: string) {
   router.push(data ? `/square/${data.number}` : '/map');
 }
 
-const hero = PHOTOS.wistmans_wood;
+const hero = PHOTOS.ian_tor_valley;
+const moor = [PHOTOS.ian_tor_hawthorn, PHOTOS.ian_tor_spring];
 const places = [PHOTOS.grimspound, PHOTOS.postbridge, PHOTOS.bowermans_nose];
 
 export default function Landing() {
@@ -41,12 +42,24 @@ export default function Landing() {
         <View style={s.cards}>
           {places.map((p) => (
             <View key={p.id} style={s.card}>
-              <Pressable accessibilityRole="link" accessibilityLabel={`${p.place}, square ${p.square}`} onPress={() => openSquare(p.square)}>
+              <Pressable accessibilityRole="link" accessibilityLabel={`${p.place}, square ${p.square}`} onPress={() => p.square && openSquare(p.square)}>
                 <Image source={{ uri: p.url }} style={s.cardImg} />
               </Pressable>
               <Text style={s.cardTitle}>{p.place}</Text>
               <Text style={type.label}>Square {p.square}</Text>
               <Text style={type.body}>{p.caption}</Text>
+              <Credit photo={p} />
+            </View>
+          ))}
+        </View>
+      </View>
+
+      <View style={[s.inner, { marginTop: space.xl }]}>
+        <Text style={type.heading} accessibilityRole="header">On the moor</Text>
+        <View style={s.cards}>
+          {moor.map((p) => (
+            <View key={p.id} style={s.card}>
+              <Image source={{ uri: p.url }} style={s.cardImg} accessibilityLabel={p.place} />
               <Credit photo={p} />
             </View>
           ))}
