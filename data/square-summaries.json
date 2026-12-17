@@ -3,7 +3,8 @@
   "schema": "keyed by label; confidence: verified|inferred|guess; status: draft|reviewed",
   "sources": "Site per square and its OS ref come from the community Dartmoor 365 log book (Facebook group resource). Summary wording is original, written from general knowledge; no text from the book or the cards was used.",
   "caveat": "No entry has been checked against an authoritative record yet. 'inferred' means the site is well known and the description is from general knowledge; 'guess' means little is known about the site beyond its name. Needs review before publishing.",
-  "count": 369
+  "count": 369,
+  "verification": "B8, B11, J3, I5 checked by web search (names/locations only). Others unchanged."
  },
  "summaries": [
   {
@@ -108,12 +109,13 @@
   },
   {
    "label": "B8",
-   "title": "Fitz's Well and cross",
-   "summary": "A roadside spring and granite cross on the Okehampton side of the moor, linked in local tradition to the Fitz family. A small, easily reached curiosity on the old route onto the common.",
+   "title": "Fice's (Fitz's) Well and cross",
+   "summary": "A roadside spring and granite cross on the edge of Okehampton Common, both listed monuments. The name is often written Fitz's Well, though Fice's is the older form.",
    "features": [
-    "Fitz's Well"
+    "Fice's Well",
+    "Fice's Well cross"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
    "site_ref": "SX592938"
@@ -146,11 +148,13 @@
   {
    "label": "B11",
    "title": "Foxes' Holt",
-   "summary": "Farmland and hedged lanes between Belstone and Sticklepath on the northern edge of the park. A quiet square with a local place name and little else marked.",
+   "summary": "A moorland-edge spot above South Tawton with two prehistoric hut circles and a small cave or rock shelter that gives the place its name. A quiet corner of old settlement.",
    "features": [
-    "Foxes' Holt"
+    "Foxes' Holt",
+    "hut circles",
+    "rock shelter"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
    "site_ref": "SX640924"
@@ -1628,11 +1632,11 @@
   {
    "label": "I5",
    "title": "Cataloo Steps",
-   "summary": "A set of stepping stones across a stream on the western moor. A little crossing in open country.",
+   "summary": "A set of stepping stones across a stream on the western moor near Peter Tavy, on the old route between the village and the open moor.",
    "features": [
     "Cataloo Steps"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
    "site_ref": "SX540812"
@@ -1882,11 +1886,11 @@
   {
    "label": "J3",
    "title": "The Elephant's Nest",
-   "summary": "A pub and lane location near Horndon. A friendly inn on the western edge.",
+   "summary": "An inn at Horndon, near Mary Tavy, on the western edge of the moor. A friendly stop below the high ground.",
    "features": [
     "Elephant's Nest"
    ],
-   "confidence": "guess",
+   "confidence": "inferred",
    "status": "draft",
    "bonus": false,
    "site_ref": "SX517800"
