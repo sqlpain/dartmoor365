@@ -15,3 +15,6 @@ Companion app (web, iOS, Android) for the book *Dartmoor 365*. One Expo (React N
 
 ## Privacy
 Photos live in a private bucket; row-level security shows public photos to everyone and private ones only to the owner. Images are served via signed URLs.
+
+## Map
+Set `EXPO_PUBLIC_MAPBOX_TOKEN` (a public `pk.` token) in `.env`. The map is Mapbox GL JS in an iframe (web) or WebView (iOS/Android) and draws `src/lib/squares-geo.json` (a copy of `data/squares.geojson`; keep in sync when rebuilding). Without a token the home screen falls back to a plain grid.
