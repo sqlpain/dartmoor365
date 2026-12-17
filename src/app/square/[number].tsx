@@ -6,10 +6,11 @@ import { Alert, Image, Linking, Platform, ScrollView, StyleSheet, Switch, Text, 
 import { Gallery } from '@/components/gallery';
 import { MiniMap } from '@/components/mini-map';
 import { Button } from '@/components/ui';
-import { directionsUrl, formatDistance, nearestFacilities, openUrl, torsNear, w3wUrl, type Facility, type Kind } from '@/lib/nearby';
+import { directionsUrl, formatDistance, nearestFacilities, openUrl, poisInBounds, torsNear, w3wUrl, type Facility, type Kind } from '@/lib/nearby';
 import { resizeForUpload } from '@/lib/images';
 import { useSession } from '@/lib/session';
-import { pointInSquare, squareFeatures, squareGeo } from '@/lib/square-geo';
+import { POI_STYLE } from '@/lib/poi-style';
+import { contextBounds, pointInSquare, squareFeatures, squareGeo } from '@/lib/square-geo';
 import { supabase, type Photo, type Square, type Walk } from '@/lib/supabase';
 import { color, font, radius, space, type } from '@/theme';
 
@@ -184,7 +185,7 @@ export default function SquareScreen() {
   const geo = useMemo(() => squareGeo(square?.label), [square?.label]);
   const parks = useMemo(() => (square ? nearestFacilities({ lat: square.lat, lng: square.lng }, 'car_park', 4) : []), [square]);
   const inSquare = !!(geo && parks.some((p) => pointInSquare(geo, p)));
-  const markers = useMemo(() => parks.map((p) => ({ lat: p.lat, lng: p.lng, name: p.name ?? 'Car park' })), [parks]);
+  const pois = useMemo(() => (geo ? poisInBounds(contextBounds(geo)) : []), [geo]);
 
   const story = (
     <>
@@ -243,8 +244,16 @@ export default function SquareScreen() {
         <View style={[s.mediaItem, wide && { flex: 1 }]}>
       <View style={s.map}>
         {MAPBOX_TOKEN && geo
-          ? <MiniMap token={MAPBOX_TOKEN} geo={geo} parking={markers} />
+          ? <MiniMap token={MAPBOX_TOKEN} geo={geo} pois={pois} />
           : <Text style={[type.small, { padding: space.lg }]}>The map needs a Mapbox token (EXPO_PUBLIC_MAPBOX_TOKEN).</Text>}
+      </View>
+      <View style={s.legend}>
+        {Object.values(POI_STYLE).map((k) => (
+          <View key={k.label} style={s.legendItem}>
+            <View style={[s.dot, { backgroundColor: k.colour }]}><Text style={s.dotText}>{k.letter}</Text></View>
+            <Text style={type.small}>{k.label}</Text>
+          </View>
+        ))}
       </View>
         </View>
       </View>
@@ -288,6 +297,10 @@ const s = StyleSheet.create({
   media: { gap: space.lg },
   mediaWide: { flexDirection: 'row', alignItems: 'stretch' },
   mediaItem: { minWidth: 0 },
+  legend: { flexDirection: 'row', flexWrap: 'wrap', gap: space.md, paddingTop: space.sm },
+  legendItem: { flexDirection: 'row', alignItems: 'center', gap: space.xs },
+  dot: { width: 18, height: 18, borderRadius: 9, alignItems: 'center', justifyContent: 'center' },
+  dotText: { color: color.onMoss, fontFamily: font.bodyStrong, fontSize: 10 },
   map: { height: 320, borderRadius: radius.md, overflow: 'hidden', backgroundColor: color.line, borderWidth: 1, borderColor: color.line },
   cols: { gap: space.xl },
   colsWide: { flexDirection: 'row', alignItems: 'flex-start' },

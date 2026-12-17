@@ -43,3 +43,16 @@ export const directionsUrl = (p: { lat: number; lng: number }) =>
   `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}&travelmode=driving`;
 export const w3wUrl = (words: string) => `https://w3w.co/${words}`;
 export const openUrl = (url: string) => Linking.openURL(url);
+
+export type PoiKind = Kind | 'tor';
+export type Poi = { kind: PoiKind; name: string; lat: number; lng: number };
+
+/** Points of interest (car parks, toilets, pubs, cafes, tors) inside [west, south, east, north]. */
+export function poisInBounds([w, s, e, n]: [number, number, number, number]): Poi[] {
+  const inside = (p: { lat: number; lng: number }) => p.lng >= w && p.lng <= e && p.lat >= s && p.lat <= n;
+  const label: Record<Kind, string> = { car_park: 'Car park', toilets: 'Public toilets', pub: 'Pub', cafe: 'Cafe' };
+  return [
+    ...facilities.filter(inside).map((f) => ({ kind: f.kind as PoiKind, name: f.name ?? label[f.kind], lat: f.lat, lng: f.lng })),
+    ...tors.filter(inside).map((t) => ({ kind: 'tor' as PoiKind, name: t.name, lat: t.lat, lng: t.lng })),
+  ];
+}

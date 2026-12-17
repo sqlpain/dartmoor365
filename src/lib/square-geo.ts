@@ -23,3 +23,9 @@ export function pointInSquare(g: SquareGeo, p: Pt): boolean {
 export function squareFeatures(label: string | null | undefined): string[] {
   return (label && (features as Record<string, { features: string[] }>)[label]?.features) || [];
 }
+
+/** The area the context map shows: the square plus about one square's width of surroundings each way. */
+export function contextBounds(g: SquareGeo): [number, number, number, number] {
+  const [w, s, e, n] = g.bbox; const dw = e - w, dn = n - s;
+  return [w - dw * 0.9, s - dn * 0.9, e + dw * 0.9, n + dn * 0.9];
+}
