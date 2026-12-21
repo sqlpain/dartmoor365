@@ -1,6 +1,6 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { Alert, ImageBackground, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { ImageBackground, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 
 import { Credit } from '@/components/credit';
 import { Button, Eyebrow, Field, Rule, Scrim } from '@/components/ui';
@@ -17,16 +17,42 @@ export default function Login() {
   const { width } = useWindowDimensions();
   const wide = width >= 860;
 
+  const [msg, setMsg] = useState<{ text: string; error: boolean } | null>(null);
+  const [needsConfirm, setNeedsConfirm] = useState(false);
+
   async function go(kind: 'in' | 'up') {
-    setBusy(true);
+    setMsg(null);
+    setNeedsConfirm(false);
     const creds = { email: email.trim(), password };
-    const { error, data } = kind === 'in'
-      ? await supabase.auth.signInWithPassword(creds)
-      : await supabase.auth.signUp(creds);
-    setBusy(false);
-    if (error) return Alert.alert('Error', error.message);
-    if (kind === 'up' && !data.session) return Alert.alert('Check your email to confirm your account.');
-    router.back();
+    if (!creds.email || !creds.password) return setMsg({ text: 'Enter your email and password.', error: true });
+    if (kind === 'up' && creds.password.length < 6) return setMsg({ text: 'Password must be at least 6 characters.', error: true });
+    setBusy(true);
+    try {
+      const { error, data } = kind === 'in'
+        ? await supabase.auth.signInWithPassword(creds)
+        : await supabase.auth.signUp(creds);
+      if (error) {
+        if (/confirm/i.test(error.message)) setNeedsConfirm(true);
+        return setMsg({ text: error.message, error: true });
+      }
+      if (kind === 'up' && !data.session) {
+        if (data.user && data.user.identities?.length === 0) {
+          return setMsg({ text: 'That email is already registered. Try signing in.', error: true });
+        }
+        setNeedsConfirm(true);
+        return setMsg({ text: 'Account created. Check your email and click the confirmation link, then sign in.', error: false });
+      }
+      router.back();
+    } catch (e) {
+      setMsg({ text: e instanceof Error ? e.message : 'Something went wrong. Check your connection.', error: true });
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function resend() {
+    const { error } = await supabase.auth.resend({ type: 'signup', email: email.trim() });
+    setMsg(error ? { text: error.message, error: true } : { text: 'Confirmation email sent again.', error: false });
   }
 
   return (
@@ -50,8 +76,10 @@ export default function Login() {
             <Field label="Email" autoCapitalize="none" autoComplete="email" keyboardType="email-address" value={email} onChangeText={setEmail} />
             <Field label="Password" secureTextEntry autoComplete="current-password" value={password} onChangeText={setPassword} onSubmitEditing={() => go('in')} />
           </View>
+          {msg && <Text accessibilityRole="alert" style={[type.body, { color: msg.error ? color.danger : color.moss }]}>{msg.text}</Text>}
           <Button title="Sign in" onPress={() => go('in')} busy={busy} />
           <Button title="Create account" variant="secondary" onPress={() => go('up')} disabled={busy} />
+          {needsConfirm && <Button title="Resend confirmation email" variant="quiet" onPress={resend} disabled={busy || !email.trim()} />}
         </View>
       </View>
     </View>
