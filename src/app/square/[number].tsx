@@ -7,6 +7,7 @@ import { Gallery } from '@/components/gallery';
 import { MiniMap } from '@/components/mini-map';
 import { Button, Eyebrow, Rule } from '@/components/ui';
 import { directionsUrl, formatDistance, nearestFacilities, openUrl, poisInBounds, torsNear, w3wUrl, type Facility, type Kind } from '@/lib/nearby';
+import directionsData from '@/lib/directions.json';
 import { resizeForUpload } from '@/lib/images';
 import { useSession } from '@/lib/session';
 import { POI_STYLE } from '@/lib/poi-style';
@@ -48,18 +49,40 @@ function Place({ f, metres }: { f: Facility; metres: number }) {
   );
 }
 
+type Directions = {
+  in_square: boolean; from: string; drive_miles: number; drive_minutes: number; steps: string[];
+  park: { name: string | null; lat: number; lng: number };
+  walk: { compass: string; straight_miles: number } | null; flags: string[];
+};
+const DIRECTIONS = directionsData as unknown as Record<string, Directions>;
+
 function HowToGetHere({ square, inSquare }: { square: Square; inSquare: boolean }) {
   const here = { lat: square.lat, lng: square.lng };
-  const parks = nearestFacilities(here, 'car_park', 3);
+  const d = DIRECTIONS[square.label];
+  // The first car park is the one the directions lead to; show the others as alternatives.
+  const parks = nearestFacilities(here, 'car_park', 4).filter((f) => !d || f.lat !== d.park.lat || f.lng !== d.park.lng).slice(0, 3);
   return (
     <Panel title="How to get here">
-      <Text style={type.body}>
-        {inSquare
-          ? 'There is a car park inside this square.'
-          : parks.length
-            ? 'There is no mapped car park inside this square. These are the nearest options; the rest of the way is on foot.'
-            : 'No mapped car parks nearby.'}
-      </Text>
+      {d ? (
+        <>
+          <Text style={type.body}>
+            {d.in_square
+              ? 'There is a car park inside this square.'
+              : `There is no mapped car park inside this square. Drive to the nearest one, then walk roughly ${d.walk?.compass} for about ${d.walk?.straight_miles} miles in a straight line.`}
+          </Text>
+          <Text style={s.h3}>By road, about {d.drive_miles} miles ({d.drive_minutes} min) from the main road</Text>
+          {d.steps.map((t, i) => <Text key={i} style={type.body}>{i + 1}. {t}</Text>)}
+          <View style={s.linkRow}>
+            <Text style={s.link} accessibilityRole="link" onPress={() => openUrl(directionsUrl(d.park))}>Open in maps</Text>
+          </View>
+          {d.flags.length ? <Text style={type.small}>Check the route before you go: {d.flags.join('; ')}.</Text> : null}
+          {parks.length ? <Text style={s.h3}>Other car parks nearby</Text> : null}
+        </>
+      ) : (
+        <Text style={type.body}>
+          {inSquare ? 'There is a car park inside this square.' : parks.length ? 'There is no mapped car park inside this square. These are the nearest options; the rest of the way is on foot.' : 'No mapped car parks nearby.'}
+        </Text>
+      )}
       {parks.map((f) => <Place key={f.osm_id} f={f} metres={f.metres} />)}
       <Text style={type.small}>Distances are straight-line from the centre of the square. Check access and any charges before you travel.</Text>
     </Panel>
