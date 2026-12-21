@@ -10,7 +10,7 @@ export const POI_STYLE: Record<Poi['kind'], { label: string; colour: string; let
 };
 
 /** Mapbox GL JS code that adds a circle and a letter layer for each kind from a FeatureCollection named `pois`. */
-export function poiLayersJs(minzoom: number): string {
+export function poiLayersJs(minzoom: number, popup = true): string {
   const colour = ['match', ['get', 'kind'], ...Object.entries(POI_STYLE).flatMap(([k, v]) => [k, v.colour]), '#566358'];
   const letter = ['match', ['get', 'kind'], ...Object.entries(POI_STYLE).flatMap(([k, v]) => [k, v.letter]), ''];
   return `
@@ -18,8 +18,8 @@ export function poiLayersJs(minzoom: number): string {
   map.addLayer({id:'poi',type:'circle',source:'poi',minzoom:${minzoom},paint:{'circle-radius':['interpolate',['linear'],['zoom'],9,3,14,9],
     'circle-color':${JSON.stringify(colour)},'circle-stroke-color':'#fff','circle-stroke-width':1.5}});
   map.addLayer({id:'poi-label',type:'symbol',source:'poi',minzoom:${minzoom + 3},layout:{'text-field':${JSON.stringify(letter)},'text-size':11,'text-allow-overlap':true},paint:{'text-color':'#fff'}});
-  map.on('click','poi',function(e){ var p=e.features[0].properties;
-    new mapboxgl.Popup().setLngLat(e.features[0].geometry.coordinates).setText(p.name).addTo(map); });`;
+${popup ? `  map.on('click','poi',function(e){ var p=e.features[0].properties;
+    new mapboxgl.Popup().setLngLat(e.features[0].geometry.coordinates).setText(p.name).addTo(map); });` : ''}`;
 }
 
 export function poiCollection(pois: Poi[]) {
