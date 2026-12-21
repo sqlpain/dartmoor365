@@ -18,7 +18,7 @@ export function Gallery({ items, onAdd, emptyText }: { items: GalleryItem[]; onA
     return (
       <Pressable accessibilityRole="button" accessibilityLabel="Add the first photo of this square" onPress={onAdd} style={g.empty}>
         <Text style={g.emptyTitle}>No photos yet</Text>
-        <Text style={type.small}>{emptyText}</Text>
+        <Text style={[type.small, { textAlign: 'center', maxWidth: 360 }]}>{emptyText}</Text>
       </Pressable>
     );
   }
@@ -50,10 +50,10 @@ export function Gallery({ items, onAdd, emptyText }: { items: GalleryItem[]; onA
 const g = StyleSheet.create({
   wrap: { height: HEIGHT, borderRadius: radius.md, overflow: 'hidden', backgroundColor: color.line },
   img: { width: '100%', height: '100%', backgroundColor: color.line },
-  caption: { position: 'absolute', left: 0, bottom: 0, right: 0, paddingHorizontal: space.md, paddingVertical: space.sm, backgroundColor: 'rgba(24,36,27,0.6)', color: color.onMoss, fontFamily: font.body, fontSize: 13 },
-  arrow: { position: 'absolute', top: '50%', marginTop: -22, width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(24,36,27,0.55)' },
+  caption: { position: 'absolute', left: 0, bottom: 0, right: 0, paddingHorizontal: space.md, paddingVertical: space.sm, backgroundColor: 'rgba(15,25,18,0.62)', color: color.onMoss, fontFamily: font.body, fontSize: 13 },
+  arrow: { position: 'absolute', top: '50%', marginTop: -22, width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(15,25,18,0.55)' },
   arrowText: { color: color.onMoss, fontSize: 28, lineHeight: 30 },
-  count: { position: 'absolute', top: space.md, right: space.md, paddingHorizontal: space.sm, paddingVertical: 2, borderRadius: radius.pill, backgroundColor: 'rgba(24,36,27,0.6)', color: color.onMoss, fontFamily: font.bodyMedium, fontSize: 12, overflow: 'hidden' },
-  empty: { height: HEIGHT, borderRadius: radius.md, borderWidth: 1, borderStyle: 'dashed', borderColor: color.line, backgroundColor: color.surface, alignItems: 'center', justifyContent: 'center', gap: space.xs, padding: space.lg },
-  emptyTitle: { fontFamily: font.display, fontSize: 18, color: color.ink },
+  count: { position: 'absolute', top: space.md, right: space.md, paddingHorizontal: space.sm, paddingVertical: 2, borderRadius: radius.pill, backgroundColor: 'rgba(15,25,18,0.62)', color: color.onMoss, fontFamily: font.bodyMedium, fontSize: 12, overflow: 'hidden' },
+  empty: { height: HEIGHT, borderRadius: radius.md, borderWidth: 1, borderStyle: 'solid', borderColor: color.line, backgroundColor: color.surface, alignItems: 'center', justifyContent: 'center', gap: space.xs, padding: space.lg },
+  emptyTitle: { fontFamily: font.displayLight, fontSize: 24, color: color.ink },
 });

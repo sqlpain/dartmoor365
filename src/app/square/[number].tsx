@@ -1,18 +1,18 @@
-import { Stack, router, useLocalSearchParams } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import * as ImagePicker from 'expo-image-picker';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Alert, Image, Linking, Platform, ScrollView, StyleSheet, Switch, Text, useWindowDimensions, View } from 'react-native';
 
 import { Gallery } from '@/components/gallery';
 import { MiniMap } from '@/components/mini-map';
-import { Button } from '@/components/ui';
+import { Button, Eyebrow, Rule } from '@/components/ui';
 import { directionsUrl, formatDistance, nearestFacilities, openUrl, poisInBounds, torsNear, w3wUrl, type Facility, type Kind } from '@/lib/nearby';
 import { resizeForUpload } from '@/lib/images';
 import { useSession } from '@/lib/session';
 import { POI_STYLE } from '@/lib/poi-style';
 import { contextBounds, pointInSquare, squareFeatures, squareGeo } from '@/lib/square-geo';
 import { supabase, type Photo, type Square, type Walk } from '@/lib/supabase';
-import { color, font, radius, space, type } from '@/theme';
+import { COLUMN, color, font, radius, space, type } from '@/theme';
 
 const MAPBOX_TOKEN = process.env.EXPO_PUBLIC_MAPBOX_TOKEN;
 const WIDE = 900;
@@ -22,6 +22,7 @@ const FALLBACK: Record<Kind, string> = { car_park: 'Car park', toilets: 'Public 
 function Panel({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <View style={s.panel}>
+      <Rule />
       <Text style={s.h2} accessibilityRole="header">{title}</Text>
       {children}
     </View>
@@ -224,11 +225,12 @@ export default function SquareScreen() {
 
   return (
     <ScrollView contentContainerStyle={s.page}>
-      <Stack.Screen options={{ title: square?.name ?? `Square ${n}` }} />
       <View style={s.head}>
-        <View style={{ flex: 1, gap: space.xs }}>
-          {square?.grid_ref ? <Text style={type.label}>{square.grid_ref}</Text> : null}
-          {square?.title ? <Text style={type.title} accessibilityRole="header">{square.title}</Text> : null}
+        <View style={{ flex: 1, flexBasis: 320, gap: space.sm }}>
+          <Eyebrow>
+            {square?.bonus ? 'Bonus square' : 'Square'} {square?.label ?? n}{square?.grid_ref ? `  ·  ${square.grid_ref}` : ''}
+          </Eyebrow>
+          <Text style={s.title} accessibilityRole="header">{square?.title ?? square?.name ?? ' '}</Text>
           {visited ? <Text style={s.badge}>Visited</Text> : null}
         </View>
         <Button title={visited ? 'Undo visited' : 'Mark as visited'} variant={visited ? 'secondary' : 'primary'} onPress={toggleVisit} />
@@ -260,7 +262,7 @@ export default function SquareScreen() {
 
       <View style={[s.cols, wide && s.colsWide]}>
         <View style={[s.col, wide && { flex: 3 }]}>{story}</View>
-        <View style={[s.col, wide && { flex: 2 }]}>{practical}</View>
+        <View style={[s.col, s.side, wide && { flex: 2 }]}>{practical}</View>
       </View>
 
       <View style={s.photos}>
@@ -291,9 +293,11 @@ export default function SquareScreen() {
   );
 }
 const s = StyleSheet.create({
-  page: { padding: space.lg, gap: space.xl, maxWidth: 1100, width: '100%', alignSelf: 'center', paddingBottom: space.xxl },
-  head: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', gap: space.lg },
-  badge: { alignSelf: 'flex-start', marginTop: space.sm, paddingHorizontal: space.md, paddingVertical: space.xs, borderRadius: radius.pill, backgroundColor: color.visitedSoft, color: color.moss, fontFamily: font.bodyStrong, fontSize: 13 },
+  page: { padding: space.lg, paddingTop: space.xl, gap: space.xl, maxWidth: COLUMN, width: '100%', alignSelf: 'center', paddingBottom: space.huge },
+  head: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', gap: space.lg, paddingBottom: space.lg, borderBottomWidth: 1, borderBottomColor: color.line },
+  title: { fontFamily: font.displayLight, fontSize: 48, lineHeight: 54, letterSpacing: -1, color: color.ink },
+  side: { backgroundColor: color.surface, borderWidth: 1, borderColor: color.line, borderRadius: radius.sm, padding: space.xl },
+  badge: { alignSelf: 'flex-start', marginTop: space.sm, paddingHorizontal: space.md, paddingVertical: space.xs, borderRadius: radius.sm, backgroundColor: color.visitedSoft, color: color.moss, fontFamily: font.bodyStrong, fontSize: 11, letterSpacing: 1.8, textTransform: 'uppercase', overflow: 'hidden' },
   media: { gap: space.lg },
   mediaWide: { flexDirection: 'row', alignItems: 'stretch' },
   mediaItem: { minWidth: 0 },
@@ -306,19 +310,19 @@ const s = StyleSheet.create({
   colsWide: { flexDirection: 'row', alignItems: 'flex-start' },
   col: { gap: space.xl, minWidth: 0 },
   panel: { gap: space.md },
-  h2: { fontFamily: font.display, fontSize: 22, lineHeight: 28, color: color.ink, paddingBottom: space.xs, borderBottomWidth: 1, borderBottomColor: color.line },
-  h3: { fontFamily: font.bodyStrong, fontSize: 15, color: color.ink },
+  h2: { fontFamily: font.displayLight, fontSize: 28, lineHeight: 34, letterSpacing: -0.4, color: color.ink },
+  h3: { ...type.eyebrow, color: color.muted },
   group: { gap: space.sm },
-  sum: { ...type.body, fontSize: 17, lineHeight: 27, maxWidth: 640 },
+  sum: { fontFamily: font.displayLight, fontSize: 21, lineHeight: 33, color: color.ink, maxWidth: 660 },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
-  chip: { ...type.body, fontSize: 15, paddingHorizontal: space.md, paddingVertical: space.xs, borderRadius: radius.pill, backgroundColor: color.surface, borderWidth: 1, borderColor: color.line },
-  place: { gap: 2 },
-  placeName: { ...type.body },
+  chip: { fontFamily: font.bodyMedium, fontSize: 13, color: color.ink, paddingHorizontal: space.md + 2, paddingVertical: space.sm - 1, borderRadius: radius.pill, borderWidth: 1, borderColor: '#BDB8A6' },
+  place: { gap: 2, paddingBottom: space.sm, borderBottomWidth: 1, borderBottomColor: color.line },
+  placeName: { ...type.body, fontFamily: font.bodyMedium },
   linkRow: { flexDirection: 'row', gap: space.lg },
-  link: { ...type.small, color: color.moss, textDecorationLine: 'underline' },
-  walk: { gap: space.xs, paddingBottom: space.md },
-  walkName: { fontFamily: font.display, fontSize: 18, color: color.ink },
-  photos: { gap: space.md, paddingTop: space.xl, borderTopWidth: 1, borderTopColor: color.line },
+  link: { ...type.small, fontFamily: font.bodyMedium, color: color.moss, textDecorationLine: 'underline' },
+  walk: { gap: space.xs, paddingBottom: space.lg, borderBottomWidth: 1, borderBottomColor: color.line },
+  walkName: { fontFamily: font.display, fontSize: 22, color: color.ink },
+  photos: { gap: space.md, paddingTop: space.xxl, borderTopWidth: 1, borderTopColor: color.line },
   row: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: space.md },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.md, marginTop: space.sm },
   photo: { width: 168, gap: space.xs },
