@@ -9,6 +9,8 @@ import { Button, Eyebrow, Rule } from '@/components/ui';
 import { directionsUrl, formatDistance, nearestFacilities, openUrl, poisInBounds, torsNear, w3wUrl, type Facility, type Kind } from '@/lib/nearby';
 import directionsData from '@/lib/directions.json';
 import { resizeForUpload } from '@/lib/images';
+import { useEntitlement } from '@/lib/entitlement';
+import { offlineSquare, offlineWalks } from '@/lib/offline';
 import { useSession } from '@/lib/session';
 import { POI_STYLE } from '@/lib/poi-style';
 import { contextBounds, pointInSquare, squareFeatures, squareGeo } from '@/lib/square-geo';
@@ -132,6 +134,7 @@ type ShownPhoto = Photo & { url?: string | null; author?: string | null };
 export default function SquareScreen() {
   const n = Number(useLocalSearchParams<{ number: string }>().number);
   const { session } = useSession();
+  const { explorer } = useEntitlement();
   const [square, setSquare] = useState<Square | null>(null);
   const [visited, setVisited] = useState(false);
   const [photos, setPhotos] = useState<ShownPhoto[]>([]);
@@ -140,6 +143,10 @@ export default function SquareScreen() {
 
   const load = useCallback(async () => {
     const sq = await supabase.from('squares').select('*').eq('number', n).single();
+    if (sq.error && explorer) {
+      // Explorer: no signal, so show the copy saved on the device.
+      setSquare(await offlineSquare(n)); setWalks(((await offlineWalks(n)) ?? []) as Walk[]); return;
+    }
     setSquare(sq.data as Square);
     if (session) {
       const v = await supabase.from('visits').select('square_number').eq('square_number', n);
@@ -158,7 +165,7 @@ export default function SquareScreen() {
     const pr = ids.length ? await supabase.from('profiles').select('id, display_name').in('id', ids) : { data: [] };
     const names = new Map((pr.data ?? []).map((x) => [x.id, x.display_name]));
     setPhotos(rows.map((r) => ({ ...r, url: urls.get(r.storage_path), author: names.get(r.user_id) })));
-  }, [n, session]);
+  }, [n, session, explorer]);
   useEffect(() => { load(); }, [load]);
 
   async function toggleVisit() {

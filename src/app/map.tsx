@@ -1,8 +1,12 @@
 import { router } from 'expo-router';
+import { Alert } from 'react-native';
 import { useCallback, useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { ProgressBar } from '@/components/ui';
+import { Button, ProgressBar } from '@/components/ui';
+import { useAutoTick } from '@/lib/auto-tick';
+import { useEntitlement } from '@/lib/entitlement';
+import { offlineSquares, saveOffline } from '@/lib/offline';
 import { SquareMap } from '@/components/square-map';
 import { useSession } from '@/lib/session';
 import { supabase, type Square } from '@/lib/supabase';
@@ -16,16 +20,29 @@ export default function Home() {
   const { session } = useSession();
   const [squares, setSquares] = useState<Square[]>([]);
   const [visited, setVisited] = useState<Set<number>>(new Set());
+  const { explorer } = useEntitlement();
+  const [tracking, setTracking] = useState(false);
 
   const load = useCallback(async () => {
-    const { data } = await supabase.from('squares').select('*').order('number');
-    setSquares((data as Square[]) ?? []);
+    const { data, error } = await supabase.from('squares').select('*').order('number');
+    // Explorer: fall back to the copy saved on the device when there is no signal.
+    setSquares(((error || !data) && explorer ? await offlineSquares() : (data as Square[])) ?? []);
     if (session) {
       const v = await supabase.from('visits').select('square_number');
       setVisited(new Set((v.data ?? []).map((r) => r.square_number)));
     } else setVisited(new Set());
-  }, [session]);
+  }, [session, explorer]);
   useEffect(() => { load(); }, [load]);
+  useEffect(() => { if (explorer && squares.length) saveOffline().catch(() => {}); }, [explorer, squares.length]);
+
+  useAutoTick(explorer && tracking && !!session, squares, visited, (q) =>
+    Alert.alert(`You are in square ${q.label ?? q.number}`, `${q.title ?? q.name}\n\nMark it as visited?`, [
+      { text: 'Not now', style: 'cancel' },
+      { text: 'Mark visited', onPress: async () => {
+        const { error } = await supabase.from('visits').insert({ user_id: session!.user.id, square_number: q.number });
+        if (!error) setVisited((v) => new Set(v).add(q.number));
+      } },
+    ]));
 
   const labelToNumber = new Map(squares.map((q) => [q.label, q.number]));
   const visitedLabels = squares.filter((q) => visited.has(q.number)).map((q) => q.label!);
@@ -44,6 +61,14 @@ export default function Home() {
           ? <ProgressBar done={visited.size} total={squares.length || 365} compact />
           : <Text style={type.label}>Select a square to read about it</Text>}
       </View>
+      {session ? (
+        <Button
+          title={!explorer ? 'Auto tick-off ★' : tracking ? 'Auto tick-off: on' : 'Auto tick-off: off'}
+          variant="quiet"
+          accessibilityLabel="Auto tick-off from your GPS position, an Explorer feature"
+          onPress={() => (explorer ? setTracking((t) => !t) : router.push('/explorer'))}
+        />
+      ) : null}
     </View>
   );
 

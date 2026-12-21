@@ -31,3 +31,10 @@ The same Expo codebase builds the website and the native apps (bundle id / packa
 Build and submit with EAS: `npx eas-cli@latest build --platform all --profile production`, then
 `npx eas-cli@latest submit --platform ios|android`. Set the real store URLs in `src/lib/app-links.ts`
 and the Mapbox/Supabase `EXPO_PUBLIC_*` values as EAS environment variables.
+
+## Explorer unlock (in-app purchase)
+
+Free: map, summaries, directions, ticking off squares, photos. **Explorer** is a one-off purchase that adds offline squares and GPS auto tick-off.
+Bought in the iOS/Android apps via RevenueCat; the website only points to the app. Entitlement lives in `public.entitlements` (migration `0008`), written by the `revenuecat-webhook` edge function, so web and apps agree.
+
+Setup still needed (nothing is hardcoded): create the non-consumable product (suggested id `uk.co.dartmoor365.app.explorer`) in App Store Connect and Play Console; in RevenueCat add the entitlement `explorer`, attach the product to the default offering as the Lifetime package, copy the iOS/Android public SDK keys into `EXPO_PUBLIC_REVENUECAT_IOS_KEY` / `_ANDROID_KEY` (and EAS env), deploy the function and set the `REVENUECAT_WEBHOOK_AUTH` secret, then point the RevenueCat webhook at it. RevenueCat needs a development build (not Expo Go). Until keys exist, a dev build shows a "simulate purchase" button.
