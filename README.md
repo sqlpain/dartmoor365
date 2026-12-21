@@ -24,3 +24,10 @@ Set `EXPO_PUBLIC_MAPBOX_TOKEN` (a public `pk.` token) in `.env`. The map is Mapb
 - `python3 scripts/build_tors.py "<Log Book xlsx>"` builds `data/tors.json` (315 tors with grid refs and what3words from the community log book sheet) plus `supabase/tors_seed.sql`.
 - Each square page lists the 3 nearest of each facility kind (straight-line distance from the square centre, Directions link, what3words when known) and tors within about 1.2 km. The map shows car parks as blue dots.
 - what3words for car parks is empty until a what3words API key is used to fill it; never commit the key.
+
+## Mobile apps (iOS and Android)
+
+The same Expo codebase builds the website and the native apps (bundle id / package `uk.co.dartmoor365.app`).
+Build and submit with EAS: `npx eas-cli@latest build --platform all --profile production`, then
+`npx eas-cli@latest submit --platform ios|android`. Set the real store URLs in `src/lib/app-links.ts`
+and the Mapbox/Supabase `EXPO_PUBLIC_*` values as EAS environment variables.

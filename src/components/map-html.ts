@@ -24,6 +24,10 @@ body{font-family:Inter,system-ui,sans-serif;color:#141F18}
 .sw{flex:none;width:14px;height:14px;box-sizing:border-box}
 .dot{border-radius:50%;border:1.5px solid #fff;box-shadow:0 0 0 1px rgba(20,31,24,.25);color:#fff;font:600 8px/11px Inter,sans-serif;text-align:center}
 .note{margin-top:8px;font-size:12px;line-height:17px;color:#5B645C}
+.me{width:16px;height:16px;border-radius:50%;background:#2563EB;border:3px solid #fff;box-shadow:0 0 0 1px rgba(20,31,24,.3),0 0 0 9px rgba(37,99,235,.18)}
+#locbtn .locico{display:block;width:16px;height:16px;margin:auto;border:2px solid #141F18;border-radius:50%;position:relative;box-sizing:border-box}
+#locbtn .locico:after{content:'';position:absolute;left:3px;top:3px;width:6px;height:6px;background:#141F18;border-radius:50%}
+#locbtn.on .locico,#locbtn.on .locico:after{border-color:#2563EB;background-color:transparent}#locbtn.on .locico:after{background:#2563EB}
 .tip.mapboxgl-popup{pointer-events:none;z-index:3}
 .tip .mapboxgl-popup-content{background:#FCFBF7;color:#141F18;border:1px solid #DEDACC;border-radius:2px;box-shadow:0 2px 8px rgba(15,25,18,.28);padding:7px 11px;font:400 15px/1.2 Fraunces,Georgia,serif}
 .tip .mapboxgl-popup-content small{display:block;margin-top:3px;font:600 10px/1 Inter,sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:#80601E}
@@ -42,8 +46,8 @@ ${LEGEND_ROWS}
 </div></div><script>`;
 
 // Self-contained Mapbox GL JS page. Talks to the host via postMessage:
-//   page -> host: {type:'select', label}
-//   host -> page: {type:'visited', labels:[...]}
+//   page -> host: {type:'select', label} | {type:'locate'}
+//   host -> page: {type:'visited', labels:[...]} | {type:'me', lng, lat, acc} | {type:'me', error}
 export function buildMapHtml(token: string): string {
   return `<!doctype html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
@@ -56,6 +60,19 @@ var pois = ${JSON.stringify(pois)};
 var map = new mapboxgl.Map({container:'map', style:'mapbox://styles/mapbox/outdoors-v12',
   bounds:[-4.2,50.42,-3.68,50.78], fitBoundsOptions:{padding:20}});
 map.addControl(new mapboxgl.NavigationControl({showCompass:false}));
+var meMarker = null, meFirst = true;
+function showMe(m){
+  if (m.error){ var b=document.getElementById('locbtn'); b.title=m.error; b.classList.remove('on'); return; }
+  var ll=[m.lng,m.lat];
+  if (!meMarker){ var el=document.createElement('div'); el.className='me'; el.setAttribute('aria-label','You are here');
+    meMarker=new mapboxgl.Marker({element:el}).setLngLat(ll).addTo(map); } else meMarker.setLngLat(ll);
+  document.getElementById('locbtn').classList.add('on');
+  if (meFirst){ meFirst=false; map.flyTo({center:ll,zoom:Math.max(map.getZoom(),13)}); }
+}
+(function(){ var g=document.createElement('div'); g.className='mapboxgl-ctrl mapboxgl-ctrl-group';
+  g.innerHTML='<button id="locbtn" type="button" title="Show my location" aria-label="Show my location"><span class="locico"></span></button>';
+  g.firstChild.onclick=function(){ meFirst=true; send({type:'locate'}); };
+  map.addControl({onAdd:function(){return g;},onRemove:function(){g.remove();}},'top-right'); })();
 function send(m){ var s=JSON.stringify(m);
   if (window.ReactNativeWebView) window.ReactNativeWebView.postMessage(s); else window.parent.postMessage(s,'*'); }
 var pending = null;
@@ -113,7 +130,7 @@ ${poiLayersJs(10, false)}
   map.on('mouseleave','sq-fill',function(){map.getCanvas().style.cursor='';map.setFilter('sq-hover',['==',['get','label'],'']);tip.remove();});
   if (pending) setVisited(pending);
 });
-function onMsg(ev){ try{ var m=JSON.parse(ev.data); if(m.type==='visited'){ pending=m.labels; if(map.loaded()) setVisited(m.labels);} }catch(e){} }
+function onMsg(ev){ try{ var m=JSON.parse(ev.data); if(m.type==='visited'){ pending=m.labels; if(map.loaded()) setVisited(m.labels);} else if(m.type==='me') showMe(m); }catch(e){} }
 window.addEventListener('message',onMsg); document.addEventListener('message',onMsg);
 </script></body></html>`;
 }
