@@ -65,13 +65,13 @@ function HowToGetHere({ square, inSquare }: { square: Square; inSquare: boolean 
     <Panel title="How to get here">
       {d ? (
         <>
-          <Text style={type.body}>
-            {d.in_square
-              ? 'There is a car park inside this square.'
-              : `There is no mapped car park inside this square. Drive to the nearest one, then walk roughly ${d.walk?.compass} for about ${d.walk?.straight_miles} miles in a straight line.`}
-          </Text>
+          {d.in_square ? null : (
+            <Text style={type.body}>
+              {`There is no mapped car park inside this square. Drive to the nearest one, then walk roughly ${d.walk?.compass} for about ${d.walk?.straight_miles} miles in a straight line.`}
+            </Text>
+          )}
           <Text style={s.h3}>By road, about {d.drive_miles} miles ({d.drive_minutes} min) from the main road</Text>
-          {d.steps.map((t, i) => <Text key={i} style={type.body}>{i + 1}. {t}</Text>)}
+          <Text style={type.body}>{d.steps.join(' ')}</Text>
           <View style={s.linkRow}>
             <Text style={s.link} accessibilityRole="link" onPress={() => openUrl(directionsUrl(d.park))}>Open in maps</Text>
           </View>
