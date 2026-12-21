@@ -1,16 +1,21 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { StyleSheet, Text, TextInput, View } from 'react-native';
+import { ImageBackground, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 
-import { Button } from '@/components/ui';
-import { color, font, radius, space, type } from '@/theme';
-
+import { Credit } from '@/components/credit';
+import { Button, Eyebrow, Field, Rule, Scrim } from '@/components/ui';
+import { PHOTOS } from '@/data/photos';
 import { supabase } from '@/lib/supabase';
+import { color, font, space, type } from '@/theme';
+
+const photo = PHOTOS.ian_tor_hawthorn;
 
 export default function Login() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [busy, setBusy] = useState(false);
+  const { width } = useWindowDimensions();
+  const wide = width >= 860;
 
   const [msg, setMsg] = useState<{ text: string; error: boolean } | null>(null);
   const [needsConfirm, setNeedsConfirm] = useState(false);
@@ -51,24 +56,42 @@ export default function Login() {
   }
 
   return (
-    <View style={s.wrap}>
-      <Text style={type.title} accessibilityRole="header">Keep your own record</Text>
-      <Text style={type.body}>Tick off the squares you have visited and keep your photos, private or public.</Text>
-      <View style={s.form}>
-        <Text style={type.label}>Email</Text>
-        <TextInput style={s.in} autoCapitalize="none" autoComplete="email" keyboardType="email-address" value={email} onChangeText={setEmail} />
-        <Text style={type.label}>Password</Text>
-        <TextInput style={s.in} secureTextEntry autoComplete="current-password" value={password} onChangeText={setPassword} />
+    <View style={[s.root, wide && { flexDirection: 'row' }]}>
+      {wide ? (
+        <ImageBackground source={{ uri: photo.url }} style={s.photo} accessibilityLabel={photo.caption}>
+          <Scrim />
+          <View style={s.photoText}>
+            <Text style={s.quote}>Every square has{'\n'}something worth finding.</Text>
+            <Credit photo={photo} onDark />
+          </View>
+        </ImageBackground>
+      ) : null}
+      <View style={s.side}>
+        <View style={s.wrap}>
+          <Rule />
+          <Eyebrow>Your Dartmoor</Eyebrow>
+          <Text style={s.title} accessibilityRole="header">Keep your own record</Text>
+          <Text style={[type.body, { color: color.muted }]}>Tick off the squares you have visited and keep your photos, private or public.</Text>
+          <View style={s.form}>
+            <Field label="Email" autoCapitalize="none" autoComplete="email" keyboardType="email-address" value={email} onChangeText={setEmail} />
+            <Field label="Password" secureTextEntry autoComplete="current-password" value={password} onChangeText={setPassword} onSubmitEditing={() => go('in')} />
+          </View>
+          {msg && <Text accessibilityRole="alert" style={[type.body, { color: msg.error ? color.danger : color.moss }]}>{msg.text}</Text>}
+          <Button title="Sign in" onPress={() => go('in')} busy={busy} />
+          <Button title="Create account" variant="secondary" onPress={() => go('up')} disabled={busy} />
+          {needsConfirm && <Button title="Resend confirmation email" variant="quiet" onPress={resend} disabled={busy || !email.trim()} />}
+        </View>
       </View>
-      {msg && <Text accessibilityRole="alert" style={[type.body, { color: msg.error ? '#b00020' : '#1b5e20' }]}>{msg.text}</Text>}
-      <Button title="Sign in" onPress={() => go('in')} busy={busy} />
-      <Button title="Create account" variant="secondary" onPress={() => go('up')} disabled={busy} />
-      {needsConfirm && <Button title="Resend confirmation email" variant="secondary" onPress={resend} disabled={busy || !email.trim()} />}
     </View>
   );
 }
 const s = StyleSheet.create({
-  wrap: { padding: space.xl, gap: space.lg, maxWidth: 420, width: '100%', alignSelf: 'center' },
-  form: { gap: space.sm },
-  in: { borderWidth: 1, borderColor: color.line, borderRadius: radius.md, paddingHorizontal: space.md, minHeight: 48, fontFamily: font.body, fontSize: 16, color: color.ink, backgroundColor: color.surface },
+  root: { flex: 1, backgroundColor: color.paper },
+  photo: { flex: 1, backgroundColor: color.night, justifyContent: 'flex-end' },
+  photoText: { padding: space.xxl, gap: space.md },
+  quote: { fontFamily: font.displayLight, fontSize: 44, lineHeight: 50, color: color.onMoss, letterSpacing: -0.8 },
+  side: { flex: 1, justifyContent: 'center', padding: space.xl },
+  wrap: { gap: space.lg, maxWidth: 420, width: '100%', alignSelf: 'center' },
+  title: { fontFamily: font.displayLight, fontSize: 38, lineHeight: 44, letterSpacing: -0.6, color: color.ink },
+  form: { gap: space.lg, marginVertical: space.sm },
 });

@@ -1,9 +1,9 @@
 import * as ImagePicker from 'expo-image-picker';
-import { Stack, router } from 'expo-router';
+import { router } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
-import { Alert, Image, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Alert, Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { Button, ProgressBar } from '@/components/ui';
+import { Button, Eyebrow, Field, ProgressBar, Rule } from '@/components/ui';
 import { resizeForUpload } from '@/lib/images';
 import { useSession } from '@/lib/session';
 import { supabase, type Profile } from '@/lib/supabase';
@@ -68,7 +68,7 @@ export default function ProfileScreen() {
 
   return (
     <ScrollView contentContainerStyle={s.page}>
-      <Stack.Screen options={{ title: 'Profile' }} />
+      <View style={{ gap: space.md }}><Rule /><Eyebrow>Your profile</Eyebrow><Text style={type.title} accessibilityRole="header">{name || 'Your progress'}</Text></View>
       <View style={s.center}>
         {avatarUrl ? <Image source={{ uri: avatarUrl }} style={s.avatar} /> : <View style={[s.avatar, s.blank]}><Text style={s.initial}>{(name || '?')[0].toUpperCase()}</Text></View>}
         <Button title="Change picture" variant="quiet" onPress={changeAvatar} disabled={busy} />
@@ -78,8 +78,7 @@ export default function ProfileScreen() {
         <Text style={type.small}>{photoCount} photo{photoCount === 1 ? '' : 's'} uploaded</Text>
       </View>
       <View style={{ gap: space.sm }}>
-        <Text style={type.label}>Display name, shown next to your public photos</Text>
-        <TextInput style={s.input} value={name} onChangeText={setName} maxLength={40} />
+        <Field label="Display name, shown beside your public photos" value={name} onChangeText={setName} maxLength={40} />
         <Button title="Save name" variant="secondary" onPress={saveName} disabled={busy || name.trim() === (profile?.display_name ?? '')} />
       </View>
       <Button title="Sign out" variant="danger" onPress={async () => { await supabase.auth.signOut(); router.replace('/'); }} />
@@ -87,11 +86,10 @@ export default function ProfileScreen() {
   );
 }
 const s = StyleSheet.create({
-  page: { padding: space.lg, gap: space.xl, maxWidth: 500, width: '100%', alignSelf: 'center' },
-  center: { alignItems: 'center', gap: space.xs },
+  page: { padding: space.xl, paddingTop: space.xxl, gap: space.xl, maxWidth: 540, width: '100%', alignSelf: 'center' },
+  center: { alignItems: 'flex-start', gap: space.xs },
   avatar: { width: 96, height: 96, borderRadius: 48 },
   blank: { backgroundColor: color.visitedSoft, alignItems: 'center', justifyContent: 'center' },
   initial: { fontFamily: font.display, fontSize: 40, color: color.moss },
   panel: { padding: space.lg, borderRadius: radius.md, backgroundColor: color.surface, borderWidth: 1, borderColor: color.line, gap: space.xs },
-  input: { borderWidth: 1, borderColor: color.line, borderRadius: radius.md, paddingHorizontal: space.md, minHeight: 48, fontFamily: font.body, fontSize: 16, color: color.ink, backgroundColor: color.surface },
 });

@@ -1,8 +1,8 @@
-import { Link, router } from 'expo-router';
+import { router } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { Button, ProgressBar } from '@/components/ui';
+import { ProgressBar } from '@/components/ui';
 import { SquareMap } from '@/components/square-map';
 import { useSession } from '@/lib/session';
 import { supabase, type Square } from '@/lib/supabase';
@@ -42,11 +42,8 @@ export default function Home() {
       <View style={{ flex: 1 }}>
         {session
           ? <ProgressBar done={visited.size} total={squares.length || 365} compact />
-          : <Text style={type.label}>Tap a square to read about it</Text>}
+          : <Text style={type.label}>Select a square to read about it</Text>}
       </View>
-      {session
-        ? <Link href="/profile" asChild><Button title="Profile" variant="secondary" style={s.barBtn} /></Link>
-        : <Link href="/login" asChild><Button title="Sign in" style={s.barBtn} /></Link>}
     </View>
   );
 
@@ -78,9 +75,8 @@ export default function Home() {
 }
 const s = StyleSheet.create({
   page: { paddingBottom: space.xl },
-  barWrap: { paddingHorizontal: space.lg, paddingVertical: space.md, borderBottomWidth: 1, borderBottomColor: color.line },
+  barWrap: { paddingHorizontal: space.lg, paddingVertical: space.sm, borderBottomWidth: 1, borderBottomColor: color.line, backgroundColor: color.surface },
   bar: { flexDirection: 'row', alignItems: 'center', gap: space.lg },
-  barBtn: { minHeight: 40, paddingHorizontal: space.lg },
   cell: { position: 'absolute', width: CELL - 3, height: CELL - 3, backgroundColor: color.surface, borderWidth: 1, borderColor: color.line, alignItems: 'center', justifyContent: 'center', borderRadius: 4 },
   bonus: { backgroundColor: color.gorseSoft, borderColor: color.gorse },
   done: { backgroundColor: color.visited, borderColor: color.visited },
