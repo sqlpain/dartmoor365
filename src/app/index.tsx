@@ -1,7 +1,8 @@
 import { Link, router } from 'expo-router';
-import { Image, ImageBackground, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { Image, ImageBackground, Platform, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 
 import { Credit } from '@/components/credit';
+import { StoreBadges } from '@/components/store-badges';
 import { Button, Eyebrow, Rule, Scrim } from '@/components/ui';
 import { PHOTOS, type Photo } from '@/data/photos';
 import { useSession } from '@/lib/session';
@@ -132,6 +133,32 @@ export default function Landing() {
         </View>
       </View>
 
+      {Platform.OS === 'web' && (
+        <View style={[s.col, { paddingTop: space.huge }]}>
+          <View style={[s.appRow, s.appPanel, wide && { flexDirection: 'row', alignItems: 'center', gap: space.huge }]}>
+            <View style={[{ gap: space.lg }, wide && { flex: 1.3 }]}>
+              <Rule onDark />
+              <Eyebrow onDark>Companion app</Eyebrow>
+              <Text style={[s.h2, { color: color.onMoss }]} accessibilityRole="header">Take the moor with you</Text>
+              <Text style={[s.prose, { color: color.onDarkMuted }]}>
+                The Dartmoor 365 app for iPhone and Android puts the same map, summaries and your progress in your pocket.
+                Tap the locate button to see which square you are standing in, and add photographs on the spot.
+              </Text>
+              <StoreBadges />
+            </View>
+            <View style={[s.phone, !wide && { alignSelf: 'flex-start' }]} accessibilityElementsHidden>
+              <Text style={s.phoneMark}>DARTMOOR <Text style={{ color: color.gorse }}>365</Text></Text>
+              <View style={s.phoneGrid}>
+                {Array.from({ length: 35 }, (_, i) => (
+                  <View key={i} style={[s.phoneCell, [2, 3, 9, 10, 16, 22, 23, 29].includes(i) && { backgroundColor: color.visited }, i === 17 && { backgroundColor: '#2563EB' }]} />
+                ))}
+              </View>
+              <Text style={s.phoneCap}>You are in square J17</Text>
+            </View>
+          </View>
+        </View>
+      )}
+
       <View style={[s.col, s.section, wide && { flexDirection: 'row', gap: space.huge }]}>
         <View style={[{ gap: space.md }, wide && { flex: 1 }]}>
           <Rule />
@@ -197,6 +224,13 @@ const s = StyleSheet.create({
   placeTitle: { fontFamily: font.display, fontSize: 24, lineHeight: 30, color: color.ink },
   dark: { backgroundColor: color.night, marginTop: space.huge, paddingVertical: space.huge },
   moor: { gap: space.xl },
+  appRow: { gap: space.xxl },
+  appPanel: { backgroundColor: color.night, borderRadius: 4, padding: space.xl, paddingVertical: space.xxl },
+  phone: { width: 240, padding: space.lg, gap: space.md, borderRadius: 28, borderWidth: 1, borderColor: color.nightLine, backgroundColor: '#16241A' },
+  phoneMark: { fontFamily: font.display, fontSize: 12, letterSpacing: 2.6, color: color.onMoss },
+  phoneGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: 4 },
+  phoneCell: { width: 38, height: 38, borderRadius: 2, backgroundColor: 'rgba(252,251,247,0.1)' },
+  phoneCap: { fontFamily: font.bodyMedium, fontSize: 12, color: color.onDarkMuted },
   moorImg: { width: '100%', aspectRatio: 3 / 2, backgroundColor: '#1d2a21', borderRadius: 2 },
   prose: { fontFamily: font.body, fontSize: 18, lineHeight: 30, color: color.ink, maxWidth: 640 },
   footer: { gap: space.xl, paddingVertical: 0 },
