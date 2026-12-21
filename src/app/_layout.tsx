@@ -5,6 +5,7 @@ import { useFonts } from 'expo-font';
 import { View } from 'react-native';
 
 import { SiteHeader } from '@/components/site-header';
+import { EntitlementProvider } from '@/lib/entitlement';
 import { SessionProvider } from '@/lib/session';
 import { color } from '@/theme';
 
@@ -13,6 +14,7 @@ export default function RootLayout() {
   if (!loaded) return null;
   return (
     <SessionProvider>
+      <EntitlementProvider>
       <View style={{ flex: 1, backgroundColor: color.paper }}>
         <SiteHeader />
         <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: color.paper } }}>
@@ -20,9 +22,11 @@ export default function RootLayout() {
           <Stack.Screen name="map" />
           <Stack.Screen name="square/[number]" />
           <Stack.Screen name="profile" />
+          <Stack.Screen name="explorer" />
           <Stack.Screen name="login" />
         </Stack>
       </View>
+      </EntitlementProvider>
     </SessionProvider>
   );
 }

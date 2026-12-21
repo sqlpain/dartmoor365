@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { Alert, Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { Button, Eyebrow, Field, ProgressBar, Rule } from '@/components/ui';
+import { useEntitlement } from '@/lib/entitlement';
 import { resizeForUpload } from '@/lib/images';
 import { useSession } from '@/lib/session';
 import { supabase, type Profile } from '@/lib/supabase';
@@ -17,6 +18,7 @@ export default function ProfileScreen() {
   const [total, setTotal] = useState(0);
   const [photoCount, setPhotoCount] = useState(0);
   const [busy, setBusy] = useState(false);
+  const { explorer } = useEntitlement();
 
   const load = useCallback(async () => {
     if (!session) return;
@@ -76,6 +78,10 @@ export default function ProfileScreen() {
       <View style={s.panel}>
         <ProgressBar done={visited} total={total} />
         <Text style={type.small}>{photoCount} photo{photoCount === 1 ? '' : 's'} uploaded</Text>
+      </View>
+      <View style={s.panel}>
+        <Text style={type.small}>{explorer ? 'Explorer unlocked. Thank you for supporting the app.' : 'Unlock Explorer for offline squares and GPS auto tick-off.'}</Text>
+        <Button title={explorer ? 'Explorer features' : 'See Explorer'} variant="secondary" onPress={() => router.push('/explorer')} />
       </View>
       <View style={{ gap: space.sm }}>
         <Field label="Display name, shown beside your public photos" value={name} onChangeText={setName} maxLength={40} />
